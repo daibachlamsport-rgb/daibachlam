@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đại Bách Lâm | Hệ sinh thái phân phối thể thao chính hãng & Ứng dụng AI</title>
+  <meta name="description" content="Công ty TNHH Đầu tư Thương mại Đại Bách Lâm – Phân phối đa kênh (Omni-channel) hàng thể thao chính hãng Li-Ning, Adidas, Nike, Puma, ASICS, 361°, Le Coq Sportif, PING, Grendene (Rider, Ipanema, Zaxy, Grendha). Tiên phong ứng dụng AI vào vận hành. Đăng ký đại lý, nhập sỉ toàn quốc." />
+  <meta name="keywords" content="Đại Bách Lâm, daibachlam, phân phối thể thao chính hãng, đại lý Li-Ning, đại lý ASICS, đại lý Puma, nhập sỉ đồ thể thao, Li-Ning Đông Anh, HEROSPORT, Mixsport" />
+  <meta name="author" content="Công ty TNHH Đầu tư Thương mại Đại Bách Lâm" />
+  <meta name="theme-color" content="#0F172A" />
+  <link rel="canonical" href="https://daibachlam.com.vn/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://daibachlam.com.vn/" />
+  <meta property="og:title" content="Đại Bách Lâm – Kiến tạo hệ sinh thái phân phối thể thao chính hãng" />
+  <meta property="og:description" content="Phân phối đa kênh hàng thể thao chính hãng & tiên phong ứng dụng AI vào vận hành. Hợp tác đại lý, nhập sỉ toàn quốc." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:locale" content="vi_VN" />
+
+  <!-- Favicon (SVG inline) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Cpath d='M18 16h14c10 0 16 6 16 16s-6 16-16 16H18z' fill='none' stroke='%23F97316' stroke-width='6'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'], mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'] },
+          colors: {
+            navy: '#0F172A',
+            carbon: '#1E293B',
+            brand: { DEFAULT: '#F97316', dark: '#EA580C', light: '#FDBA74' },
+            paper: '#F8FAFC'
+          },
+          boxShadow: {
+            glow: '0 10px 40px -10px rgba(249,115,22,0.55)',
+            card: '0 20px 45px -20px rgba(15,23,42,0.35)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Công ty TNHH Đầu tư Thương mại Đại Bách Lâm",
+    "alternateName": "Đại Bách Lâm",
+    "url": "https://daibachlam.com.vn",
+    "taxID": "0111577716",
+    "email": "daibachlam.sport@gmail.com",
+    "telephone": ["+84866556514", "+84971415565"],
+    "founder": { "@type": "Person", "name": "Đào Văn Công" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "SH89 (TT152.09), Khu đô thị Nam An Khánh",
+      "addressLocality": "Xã An Khánh",
+      "addressRegion": "Hà Nội",
+      "addressCountry": "VN"
+    },
+    "sameAs": ["https://liningvietnam.com.vn", "https://mixsport.vn"]
+  }
+  </script>
+
+  <style>
+    body { font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif; }
+
+    /* Scroll reveal */
+    .reveal { opacity: 0; transform: translateY(32px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+    .reveal.reveal-left { transform: translateX(-40px); }
+    .reveal.reveal-right { transform: translateX(40px); }
+    .reveal.is-visible { opacity: 1; transform: none; }
+    .delay-1 { transition-delay: .1s; } .delay-2 { transition-delay: .2s; }
+    .delay-3 { transition-delay: .3s; } .delay-4 { transition-delay: .4s; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* Hero background grid */
+    .hero-grid {
+      background-image:
+        linear-gradient(rgba(148,163,184,.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148,163,184,.08) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse at 50% 40%, #000 30%, transparent 75%);
+      -webkit-mask-image: radial-gradient(ellipse at 50% 40%, #000 30%, transparent 75%);
+    }
+
+    /* Header state */
+    #site-header.scrolled { background: rgba(15,23,42,.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 8px 30px -12px rgba(0,0,0,.5); }
+    .nav-link.active { color: #F97316; }
+    .nav-link.active::after { transform: scaleX(1); }
+    .nav-link::after { content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; background: #F97316; transform: scaleX(0); transform-origin: left; transition: transform .3s; }
+    .nav-link:hover::after { transform: scaleX(1); }
+
+    /* Card lift */
+    .lift { transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s, border-color .35s; }
+    .lift:hover { transform: translateY(-8px); box-shadow: 0 28px 50px -22px rgba(15,23,42,.45); }
+
+    /* Chat */
+    #chat-panel { transform-origin: bottom right; transition: opacity .25s, transform .25s; }
+    #chat-panel.closed { opacity: 0; transform: scale(.9) translateY(12px); pointer-events: none; }
+    .typing span { display: inline-block; width: 6px; height: 6px; border-radius: 9999px; background: #94A3B8; animation: blink 1.2s infinite both; }
+    .typing span:nth-child(2) { animation-delay: .2s; } .typing span:nth-child(3) { animation-delay: .4s; }
+    @keyframes blink { 0%, 80%, 100% { opacity: .2; } 40% { opacity: 1; } }
+    .pulse-ring::before { content: ''; position: absolute; inset: 0; border-radius: 9999px; background: #F97316; animation: ring 2.2s infinite; z-index: -1; }
+    @keyframes ring { 0% { transform: scale(1); opacity: .6; } 100% { transform: scale(1.6); opacity: 0; } }
+
+    /* Tech accents */
+    .float-y { animation: floatY 5s ease-in-out infinite; }
+    @keyframes floatY { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .sync-bar { width: 0; animation: syncFill 2.4s cubic-bezier(.2,.7,.2,1) forwards, syncPulse 4s 2.4s ease-in-out infinite; }
+    @keyframes syncFill { to { width: var(--w); } }
+    @keyframes syncPulse { 0%,100% { width: var(--w); } 50% { width: calc(var(--w) - 6%); } }
+    .forecast-line { animation: dash 1.2s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -20; } }
+    .spin-slow { animation: spin 18s linear infinite; } .spin-slow-rev { animation: spin 12s linear infinite reverse; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .flow-chip { display: inline-flex; align-items: center; border: 1px solid rgba(148,163,184,.25); background: rgba(255,255,255,.04); color: #CBD5E1; border-radius: 9999px; padding: .4rem .85rem; font-size: .8rem; font-weight: 600; }
+    .flow-line { display: block; background: linear-gradient(90deg, rgba(34,211,238,.1), #22D3EE, rgba(249,115,22,.8)); position: relative; overflow: hidden; }
+    .ai-card { position: relative; border-radius: 1.5rem; border: 1px solid rgba(255,255,255,.08); background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)); padding: 1.75rem; transition: transform .35s, border-color .35s, box-shadow .35s; }
+    .ai-card:hover { transform: translateY(-6px); border-color: rgba(34,211,238,.45); box-shadow: 0 20px 50px -25px rgba(34,211,238,.5); }
+    .ai-icon { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: .9rem; background: linear-gradient(135deg, rgba(34,211,238,.2), rgba(249,115,22,.2)); color: #67E8F9; border: 1px solid rgba(103,232,249,.25); }
+    .marquee { mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+    .marquee-track { display: flex; gap: 1rem; width: max-content; animation: marquee 45s linear infinite; }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    .marquee-item { flex: none; height: 3.5rem; width: 9.5rem; display: grid; place-items: center; padding: .5rem 1rem; border-radius: .75rem; background: #fff; }
+    .marquee-item img { max-height: 2rem; max-width: 100%; object-fit: contain; }
+    @media (prefers-reduced-motion: reduce) { .marquee-track, .float-y, .spin-slow, .spin-slow-rev, .forecast-line { animation: none !important; } .sync-bar { animation: none; width: var(--w); } }
+
+    /* Careers */
+    .job-tag { display: inline-flex; align-items: center; border-radius: 9999px; background: #F1F5F9; color: #475569; padding: .25rem .65rem; font-weight: 600; }
+    .job.open .job-chevron { transform: rotate(180deg); }
+
+    /* Logo tiles */
+    .logo-tile { position: relative; height: 4rem; display: grid; place-items: center; padding: .6rem 1rem; border-radius: .75rem; background: #fff; border: 1px solid #E2E8F0; transition: border-color .3s, transform .3s, box-shadow .3s; }
+    .logo-tile:hover { border-color: #F97316; transform: translateY(-3px); box-shadow: 0 12px 24px -14px rgba(15,23,42,.35); }
+    .logo-tile .logo-cap { position: absolute; bottom: 3px; left: 0; right: 0; text-align: center; font-size: 9px; font-weight: 700; color: #64748B; letter-spacing: .02em; }
+    .logo-tile:has(.logo-cap) img { margin-top: -10px; }
+
+    /* Modal */
+    #success-modal.hidden-modal { opacity: 0; pointer-events: none; }
+    #success-modal.hidden-modal .modal-box { transform: scale(.92); }
+    .modal-box { transition: transform .3s; }
+
+    /* Scrollbar for chat */
+    .chat-scroll::-webkit-scrollbar { width: 6px; }
+    .chat-scroll::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 6px; }
+    #quick-replies { scrollbar-width: none; }
+    #quick-replies::-webkit-scrollbar { display: none; }
+  </style>
+</head>
+
+<body class="bg-paper text-slate-800 antialiased overflow-x-hidden">
+
+  <!-- ================= HEADER ================= -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#trang-chu" class="flex items-center gap-3 group" aria-label="Đại Bách Lâm - Trang chủ">
+          <span class="relative grid place-items-center w-11 h-11 rounded-xl bg-gradient-to-br from-brand to-brand-dark shadow-glow">
+            <svg viewBox="0 0 32 32" class="w-6 h-6" fill="none" stroke="white" stroke-width="3" stroke-linejoin="round">
+              <path d="M7 6h8c6 0 10 4 10 10s-4 10-10 10H7z" />
+              <path d="M12 16h7" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="leading-tight">
+            <span class="block text-white font-extrabold tracking-wide text-lg sm:text-xl">ĐẠI BÁCH LÂM</span>
+            <span class="block text-[10px] sm:text-[11px] font-semibold tracking-[0.25em] text-brand">INVESTMENT &amp; TRADING</span>
+          </span>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden xl:flex items-center gap-5" aria-label="Menu chính">
+          <a href="#giai-phap" class="nav-link relative text-sm font-semibold text-slate-200 hover:text-white transition">Giải pháp</a>
+          <a href="#cong-nghe-ai" class="nav-link relative text-sm font-semibold text-slate-200 hover:text-white transition">Công nghệ AI</a>
+          <a href="#ve-chung-toi" class="nav-link relative text-sm font-semibold text-slate-200 hover:text-white transition">Về chúng tôi</a>
+          <a href="#hanh-trinh" class="nav-link relative text-sm font-semibold text-slate-200 hover:text-white transition">Hành trình</a>
+          <a href="#he-sinh-thai" class="nav-link relative text-sm font-semibold text-slate-200 hover:text-white transition">Hệ sinh thái</a>
+          <a href="#doi-tac" class="nav-link relative text-sm font-semibold text-slate-200 hover:text-white transition">Đối tác</a>
+          <a href="#tuyen-dung" class="nav-link relative text-sm font-semibold text-slate-200 hover:text-white transition">Tuyển dụng</a>
+          <a href="#lien-he" class="nav-link relative text-sm font-semibold text-slate-200 hover:text-white transition">Liên hệ</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#hop-tac" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-brand hover:bg-brand-dark text-white text-sm font-bold px-5 py-2.5 shadow-glow transition hover:-translate-y-0.5">
+            Nhận báo giá B2B
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg>
+          </a>
+          <!-- Hamburger -->
+          <button id="menu-toggle" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-white hover:bg-white/10 transition" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg id="icon-open" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+            <svg id="icon-close" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="xl:hidden hidden bg-navy/98 border-t border-white/10 backdrop-blur-xl">
+      <nav class="px-4 py-4 flex flex-col" aria-label="Menu di động">
+        <a href="#trang-chu" class="mobile-link py-3 px-3 rounded-lg text-slate-200 font-semibold hover:bg-white/5 hover:text-brand">Trang chủ</a>
+        <a href="#giai-phap" class="mobile-link py-3 px-3 rounded-lg text-slate-200 font-semibold hover:bg-white/5 hover:text-brand">Giải pháp</a>
+        <a href="#cong-nghe-ai" class="mobile-link py-3 px-3 rounded-lg text-slate-200 font-semibold hover:bg-white/5 hover:text-brand">Công nghệ AI</a>
+        <a href="#ve-chung-toi" class="mobile-link py-3 px-3 rounded-lg text-slate-200 font-semibold hover:bg-white/5 hover:text-brand">Về chúng tôi</a>
+        <a href="#hanh-trinh" class="mobile-link py-3 px-3 rounded-lg text-slate-200 font-semibold hover:bg-white/5 hover:text-brand">Hành trình</a>
+        <a href="#he-sinh-thai" class="mobile-link py-3 px-3 rounded-lg text-slate-200 font-semibold hover:bg-white/5 hover:text-brand">Hệ sinh thái</a>
+        <a href="#doi-tac" class="mobile-link py-3 px-3 rounded-lg text-slate-200 font-semibold hover:bg-white/5 hover:text-brand">Đối tác</a>
+        <a href="#tuyen-dung" class="mobile-link py-3 px-3 rounded-lg text-slate-200 font-semibold hover:bg-white/5 hover:text-brand">Tuyển dụng</a>
+        <a href="#lien-he" class="mobile-link py-3 px-3 rounded-lg text-slate-200 font-semibold hover:bg-white/5 hover:text-brand">Liên hệ</a>
+        <a href="#hop-tac" class="mobile-link mt-3 text-center rounded-full bg-brand text-white font-bold py-3 shadow-glow">Nhận báo giá B2B</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="trang-chu" class="relative bg-navy text-white overflow-hidden pt-28 pb-16 lg:pt-36 lg:pb-24">
+      <canvas id="hero-network" class="absolute inset-0 w-full h-full opacity-70" aria-hidden="true"></canvas>
+      <div class="absolute inset-0 hero-grid" aria-hidden="true"></div>
+      <div class="absolute -top-40 -right-40 w-[560px] h-[560px] rounded-full bg-brand/20 blur-[130px]" aria-hidden="true"></div>
+      <div class="absolute -bottom-48 -left-40 w-[520px] h-[520px] rounded-full bg-cyan-500/10 blur-[130px]" aria-hidden="true"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left: copy -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <span class="reveal inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-1.5 text-xs sm:text-sm font-semibold text-cyan-200 font-mono">
+              <span class="relative flex h-2 w-2"><span class="absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75 animate-ping"></span><span class="relative inline-flex h-2 w-2 rounded-full bg-cyan-400"></span></span>
+              AI-POWERED · OMNI-CHANNEL · B2B
+            </span>
+
+            <h1 class="reveal delay-1 mt-6 text-[2rem] leading-[1.15] sm:text-5xl lg:text-[3.4rem] font-extrabold tracking-tight">
+              KIẾN TẠO HỆ SINH THÁI
+              <span class="block bg-gradient-to-r from-brand via-orange-400 to-amber-300 bg-clip-text text-transparent">PHÂN PHỐI THỂ THAO CHÍNH HÃNG</span>
+              HÀNG ĐẦU VIỆT NAM
+            </h1>
+
+            <p class="reveal delay-2 mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              Lấy tư duy kinh doanh, sáng tạo đột phá và hợp tác cùng phát triển làm kim chỉ nam. Đại Bách Lâm ứng dụng <strong class="text-white">trí tuệ nhân tạo</strong> để tối ưu vận hành và mang lại giá trị thực cho đối tác toàn quốc.
+            </p>
+
+            <div class="reveal delay-3 mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a href="#hop-tac" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-brand hover:bg-brand-dark px-8 py-4 font-bold text-white shadow-glow transition hover:-translate-y-1">
+                Trở thành đối tác sỉ
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg>
+              </a>
+              <a href="#giai-phap" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 px-8 py-4 font-bold text-white transition hover:-translate-y-1">
+                Khám phá giải pháp B2B
+              </a>
+            </div>
+
+            <div class="reveal delay-4 mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-2 text-xs sm:text-sm">
+              <span class="text-slate-400 mr-1">Giải pháp dành cho:</span>
+              <a href="#giai-phap" class="rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-slate-200 hover:border-brand hover:text-white transition">Hệ thống bán lẻ</a>
+              <a href="#giai-phap" class="rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-slate-200 hover:border-brand hover:text-white transition">Doanh nghiệp · Quà tặng · Tài trợ</a>
+              <a href="#giai-phap" class="rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-slate-200 hover:border-brand hover:text-white transition">Cửa hàng thể thao đa kênh</a>
+              <a href="#tu-van-ai" class="rounded-full border border-cyan-400/40 bg-cyan-400/10 px-3 py-1.5 text-cyan-100 hover:border-cyan-300 hover:text-white transition">Tư vấn chuyển đổi AI</a>
+            </div>
+          </div>
+
+          <!-- Right: AI command center mock -->
+          <div class="lg:col-span-5 reveal reveal-right">
+            <div class="relative">
+              <div class="absolute -inset-6 rounded-[2rem] bg-gradient-to-br from-cyan-400/20 via-brand/20 to-transparent blur-2xl" aria-hidden="true"></div>
+              <div class="relative rounded-3xl border border-white/10 bg-carbon/80 backdrop-blur-xl shadow-2xl overflow-hidden">
+                <div class="flex items-center justify-between px-5 py-3.5 border-b border-white/10 bg-white/[0.03]">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-red-400/80"></span><span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span><span class="w-2.5 h-2.5 rounded-full bg-green-400/80"></span>
+                  </div>
+                  <p class="font-mono text-[11px] text-slate-400">DBL·AI / Trung tâm vận hành</p>
+                  <span class="flex items-center gap-1.5 font-mono text-[11px] text-green-400"><span class="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse"></span>LIVE</span>
+                </div>
+
+                <div class="p-5 space-y-5">
+                  <!-- channel sync -->
+                  <div>
+                    <div class="flex items-center justify-between text-xs"><span class="font-semibold text-slate-200">Đồng bộ tồn kho đa kênh</span><span class="font-mono text-cyan-300">auto-sync</span></div>
+                    <div class="mt-3 space-y-2.5">
+                      <div class="flex items-center gap-3 text-[11px]"><span class="w-20 text-slate-400">TikTok Shop</span><div class="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden"><div class="sync-bar h-full rounded-full bg-gradient-to-r from-brand to-amber-300" style="--w:92%"></div></div></div>
+                      <div class="flex items-center gap-3 text-[11px]"><span class="w-20 text-slate-400">Shopee</span><div class="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden"><div class="sync-bar h-full rounded-full bg-gradient-to-r from-brand to-amber-300" style="--w:84%"></div></div></div>
+                      <div class="flex items-center gap-3 text-[11px]"><span class="w-20 text-slate-400">Website</span><div class="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden"><div class="sync-bar h-full rounded-full bg-gradient-to-r from-cyan-400 to-sky-300" style="--w:76%"></div></div></div>
+                      <div class="flex items-center gap-3 text-[11px]"><span class="w-20 text-slate-400">Showroom</span><div class="flex-1 h-1.5 rounded-full bg-white/10 overflow-hidden"><div class="sync-bar h-full rounded-full bg-gradient-to-r from-cyan-400 to-sky-300" style="--w:68%"></div></div></div>
+                    </div>
+                  </div>
+
+                  <!-- forecast chart -->
+                  <div class="rounded-2xl border border-white/10 bg-navy/60 p-4">
+                    <div class="flex items-center justify-between text-xs"><span class="font-semibold text-slate-200">Dự báo nhu cầu theo mùa</span><span class="font-mono text-brand">AI forecast</span></div>
+                    <svg viewBox="0 0 300 80" class="mt-3 w-full h-20" preserveAspectRatio="none" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="fc-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F97316" stop-opacity=".35"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></linearGradient>
+                      </defs>
+                      <path d="M0 62 C30 58 45 50 70 52 S120 40 150 38 S200 30 220 22" fill="none" stroke="#94A3B8" stroke-width="2"/>
+                      <path d="M220 22 S260 10 300 8" fill="none" stroke="#F97316" stroke-width="2.5" stroke-dasharray="5 5" class="forecast-line"/>
+                      <path d="M0 62 C30 58 45 50 70 52 S120 40 150 38 S200 30 220 22 S260 10 300 8 L300 80 L0 80Z" fill="url(#fc-fill)"/>
+                      <circle cx="220" cy="22" r="4" fill="#F97316"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle>
+                    </svg>
+                    <div class="mt-1 flex justify-between font-mono text-[10px] text-slate-500"><span>T1</span><span>T4</span><span>T7</span><span>T10</span><span class="text-brand">Dự báo</span></div>
+                  </div>
+
+                  <!-- AI log -->
+                  <div class="rounded-2xl bg-black/30 border border-white/5 p-4 font-mono text-[11px] leading-relaxed h-[104px] overflow-hidden">
+                    <div id="ai-log" class="space-y-1 text-slate-300"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- floating chips -->
+              <div class="hidden sm:flex absolute -left-6 -top-6 items-center gap-2 rounded-xl bg-white text-navy px-3 py-2 shadow-card float-y">
+                <span class="grid place-items-center w-7 h-7 rounded-lg bg-brand/10 text-brand"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></span>
+                <span class="text-xs font-bold leading-tight">100% hàng<br/>chính hãng</span>
+              </div>
+              <div class="hidden sm:flex absolute -right-4 -bottom-5 items-center gap-2 rounded-xl bg-white text-navy px-3 py-2 shadow-card float-y" style="animation-delay:1.2s">
+                <span class="grid place-items-center w-7 h-7 rounded-lg bg-cyan-100 text-cyan-600"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg></span>
+                <span class="text-xs font-bold leading-tight">Trợ lý AI<br/>CSKH 24/7</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="mt-16 lg:mt-20 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div class="reveal delay-1 lift rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-5 sm:p-7 hover:border-brand/50">
+            <div class="text-3xl sm:text-4xl font-extrabold text-brand"><span class="counter" data-target="11">0</span>+ <span class="text-xl sm:text-2xl">Năm</span></div>
+            <p class="mt-2 text-sm text-slate-300">Kinh nghiệm thực chiến ngành thể thao (Từ 2015)</p>
+          </div>
+          <div class="reveal delay-2 lift rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-5 sm:p-7 hover:border-brand/50">
+            <div class="text-3xl sm:text-4xl font-extrabold text-brand">Top 3 <span class="block sm:inline text-xl sm:text-2xl">Doanh Thu</span></div>
+            <p class="mt-2 text-sm text-slate-300">Ngành hàng Thể thao Dã ngoại TikTok Shop (2024)</p>
+          </div>
+          <div class="reveal delay-3 lift rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-5 sm:p-7 hover:border-brand/50">
+            <div class="text-3xl sm:text-4xl font-extrabold text-brand"><span class="counter" data-target="13">0</span>+ <span class="block sm:inline text-xl sm:text-2xl">Thương Hiệu</span></div>
+            <p class="mt-2 text-sm text-slate-300">Phân phối chính hãng quốc tế</p>
+          </div>
+          <div class="reveal delay-4 lift rounded-2xl border border-white/10 bg-white/5 backdrop-blur p-5 sm:p-7 hover:border-brand/50">
+            <div class="text-3xl sm:text-4xl font-extrabold text-brand">Omni<span class="text-xl sm:text-2xl">-Channel</span></div>
+            <p class="mt-2 text-sm text-slate-300">Phủ sóng Showroom, Website &amp; Sàn TMĐT</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRUSTED BY (LOGO MARQUEE) ================= -->
+    <section class="bg-carbon border-y border-white/5 py-8 overflow-hidden" aria-label="Khách hàng và đối tác tiêu biểu">
+      <p class="text-center font-mono text-[11px] tracking-[0.25em] text-slate-400 uppercase">Được tin tưởng bởi doanh nghiệp &amp; thương hiệu hàng đầu</p>
+      <div class="marquee mt-6">
+        <div class="marquee-track">
+          <!-- list rendered by JS (duplicated for seamless loop) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= B2B SOLUTIONS ================= -->
+    <section id="giai-phap" class="py-20 lg:py-28 bg-paper">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="font-mono text-xs font-bold tracking-[0.25em] text-brand uppercase">B2B Solutions</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">Giải pháp cho từng đối tác doanh nghiệp</h2>
+          <p class="mt-4 text-slate-600">Một đầu mối cung ứng hàng thể thao chính hãng đa thương hiệu – kèm năng lực vận hành bằng AI – được thiết kế riêng cho từng mô hình kinh doanh.</p>
+        </div>
+
+        <div class="mt-14 grid lg:grid-cols-3 gap-6">
+          <!-- 1. Retail chains -->
+          <article class="reveal delay-1 lift group relative rounded-3xl bg-white border border-slate-200 p-7 sm:p-8 flex flex-col hover:border-brand/60">
+            <span class="font-mono text-xs text-slate-400">01</span>
+            <span class="mt-3 grid place-items-center w-14 h-14 rounded-2xl bg-navy text-white group-hover:bg-brand transition">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-4.72L4.318 3.44A1.5 1.5 0 015.378 3h13.243a1.5 1.5 0 011.06.44l1.19 1.189a3 3 0 01-.621 4.72M6.75 18h3.75a.75.75 0 00.75-.75V13.5a.75.75 0 00-.75-.75H6.75a.75.75 0 00-.75.75v3.75c0 .414.336.75.75.75z"/></svg>
+            </span>
+            <h3 class="mt-5 text-xl font-extrabold text-navy">Hệ thống bán lẻ &amp; chuỗi cửa hàng</h3>
+            <p class="mt-2 text-sm text-slate-600">Nguồn hàng ổn định cho chuỗi siêu thị, trung tâm thương mại và hệ thống bán lẻ thời trang thể thao.</p>
+            <ul class="mt-5 space-y-3 text-sm text-slate-700 flex-1">
+              <li class="flex gap-2.5"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Đa thương hiệu quốc tế chính hãng, đầy đủ hóa đơn chứng từ</li>
+              <li class="flex gap-2.5"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Chiết khấu theo sản lượng, cung ứng số lượng lớn</li>
+              <li class="flex gap-2.5"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>AI phân tích xu hướng – gợi ý nhập đúng mẫu, đúng size</li>
+            </ul>
+            <a href="#hop-tac" data-need="Hệ thống bán lẻ – Nhập sỉ số lượng lớn" class="need-link mt-7 inline-flex items-center justify-center gap-2 rounded-xl border-2 border-navy text-navy font-bold py-3 hover:bg-navy hover:text-white transition">
+              Nhận bảng giá sỉ
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg>
+            </a>
+          </article>
+
+          <!-- 2. Corporate -->
+          <article class="reveal delay-2 lift group relative rounded-3xl bg-navy text-white p-7 sm:p-8 flex flex-col overflow-hidden lg:-translate-y-4 ring-1 ring-brand/40">
+            <div class="absolute -top-20 -right-20 w-60 h-60 rounded-full bg-brand/30 blur-3xl" aria-hidden="true"></div>
+            <div class="relative flex items-center justify-between">
+              <span class="font-mono text-xs text-slate-400">02</span>
+              <span class="rounded-full bg-brand px-3 py-1 text-[11px] font-bold">Doanh nghiệp lớn</span>
+            </div>
+            <span class="relative mt-3 grid place-items-center w-14 h-14 rounded-2xl bg-brand text-white">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg>
+            </span>
+            <h3 class="relative mt-5 text-xl font-extrabold">Doanh nghiệp: Tài trợ · Quà tặng · Đồng phục</h3>
+            <p class="relative mt-2 text-sm text-slate-300">Giải pháp trọn gói cho giải đấu nội bộ, team building, quà tặng đối tác và đồng phục thể thao.</p>
+            <ul class="relative mt-5 space-y-3 text-sm text-slate-200 flex-1">
+              <li class="flex gap-2.5"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Tư vấn bộ quà tặng &amp; trang phục theo ngân sách, số lượng lớn</li>
+              <li class="flex gap-2.5"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Xuất hóa đơn VAT, hợp đồng rõ ràng, giao hàng toàn quốc</li>
+              <li class="flex gap-2.5"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Đã phục vụ Hòa Phát, Techcombank, VPBank, VietinBank…</li>
+            </ul>
+            <a href="#hop-tac" data-need="Doanh nghiệp – Tài trợ, quà tặng, đồng phục" class="need-link relative mt-7 inline-flex items-center justify-center gap-2 rounded-xl bg-brand hover:bg-brand-dark font-bold py-3 shadow-glow transition">
+              Nhận báo giá doanh nghiệp
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg>
+            </a>
+          </article>
+
+          <!-- 3. Omni-channel stores -->
+          <article class="reveal delay-3 lift group relative rounded-3xl bg-white border border-slate-200 p-7 sm:p-8 flex flex-col hover:border-brand/60">
+            <span class="font-mono text-xs text-slate-400">03</span>
+            <span class="mt-3 grid place-items-center w-14 h-14 rounded-2xl bg-navy text-white group-hover:bg-brand transition">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"/></svg>
+            </span>
+            <h3 class="mt-5 text-xl font-extrabold text-navy">Cửa hàng thể thao đa kênh</h3>
+            <p class="mt-2 text-sm text-slate-600">Dành cho cửa hàng muốn bán hiệu quả cả offline lẫn TikTok Shop, Shopee và website.</p>
+            <ul class="mt-5 space-y-3 text-sm text-slate-700 flex-1">
+              <li class="flex gap-2.5"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Chính sách đại lý minh bạch, hỗ trợ trưng bày</li>
+              <li class="flex gap-2.5"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Chuyển giao quy trình vận hành của shop Top 3 TikTok Shop</li>
+              <li class="flex gap-2.5"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Bộ công cụ AI: nội dung, CSKH, báo cáo quảng cáo</li>
+            </ul>
+            <a href="#hop-tac" data-need="Cửa hàng đa kênh – Mở đại lý" class="need-link mt-7 inline-flex items-center justify-center gap-2 rounded-xl border-2 border-navy text-navy font-bold py-3 hover:bg-navy hover:text-white transition">
+              Đăng ký đại lý
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AI PLATFORM ================= -->
+    <section id="cong-nghe-ai" class="relative py-20 lg:py-28 bg-navy text-white overflow-hidden">
+      <div class="absolute inset-0 hero-grid opacity-70" aria-hidden="true"></div>
+      <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[640px] h-[640px] rounded-full bg-cyan-500/10 blur-[140px]" aria-hidden="true"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="font-mono text-xs font-bold tracking-[0.25em] text-cyan-300 uppercase">AI Operations Platform</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold">Đối tác nhận hàng chính hãng – <span class="bg-gradient-to-r from-cyan-300 to-brand bg-clip-text text-transparent">và cả năng lực vận hành AI</span></h2>
+          <p class="mt-4 text-slate-300">Trí tuệ nhân tạo được ứng dụng trực tiếp vào từng khâu: từ dự báo nhập hàng, đồng bộ tồn kho, quảng cáo đến chăm sóc khách hàng.</p>
+        </div>
+
+        <!-- Flow diagram -->
+        <div class="reveal mt-14 grid md:grid-cols-[1fr_auto_1fr] items-center gap-6 md:gap-4">
+          <div class="space-y-2.5">
+            <p class="font-mono text-[11px] tracking-widest text-slate-400 uppercase text-center md:text-right mb-3">Thương hiệu quốc tế</p>
+            <div class="flex flex-wrap md:justify-end justify-center gap-2">
+              <span class="flow-chip">Li-Ning</span><span class="flow-chip">adidas</span><span class="flow-chip">Nike</span><span class="flow-chip">ASICS</span><span class="flow-chip">Puma</span><span class="flow-chip">361°</span><span class="flow-chip">PING</span><span class="flow-chip">Grendene</span>
+            </div>
+          </div>
+
+          <div class="relative mx-auto flex md:flex-row flex-col items-center gap-3">
+            <span class="flow-line md:w-16 md:h-px w-px h-10"></span>
+            <div class="relative grid place-items-center w-40 h-40 rounded-full">
+              <div class="absolute inset-0 rounded-full border border-cyan-400/30 spin-slow"></div>
+              <div class="absolute inset-3 rounded-full border border-dashed border-brand/40 spin-slow-rev"></div>
+              <div class="absolute inset-6 rounded-full bg-gradient-to-br from-brand to-orange-600 shadow-glow"></div>
+              <div class="relative text-center">
+                <p class="font-mono text-[10px] tracking-widest text-orange-100">DBL</p>
+                <p class="text-2xl font-extrabold leading-none">AI Core</p>
+              </div>
+            </div>
+            <span class="flow-line md:w-16 md:h-px w-px h-10"></span>
+          </div>
+
+          <div class="space-y-2.5">
+            <p class="font-mono text-[11px] tracking-widest text-slate-400 uppercase text-center md:text-left mb-3">Kênh phân phối</p>
+            <div class="flex flex-wrap md:justify-start justify-center gap-2">
+              <span class="flow-chip">TikTok Shop</span><span class="flow-chip">Shopee</span><span class="flow-chip">Website</span><span class="flow-chip">Showroom</span><span class="flow-chip !border-brand/60 !text-white">Đại lý B2B</span><span class="flow-chip !border-brand/60 !text-white">Doanh nghiệp</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Capabilities -->
+        <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="reveal delay-1 ai-card">
+            <div class="ai-icon"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg></div>
+            <h3 class="mt-4 font-bold text-lg">Dự báo nhu cầu &amp; nhập hàng</h3>
+            <p class="mt-2 text-sm text-slate-400">Phân tích dữ liệu bán hàng theo mùa, khu vực, size để đề xuất số lượng nhập tối ưu – giảm tồn kho chết.</p>
+          </div>
+          <div class="reveal delay-2 ai-card">
+            <div class="ai-icon"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"/></svg></div>
+            <h3 class="mt-4 font-bold text-lg">Đồng bộ tồn kho đa kênh</h3>
+            <p class="mt-2 text-sm text-slate-400">Tồn kho showroom, website, TikTok Shop, Shopee được cập nhật tự động – hạn chế bán vượt, sai lệch.</p>
+          </div>
+          <div class="reveal delay-3 ai-card">
+            <div class="ai-icon"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.34 15.84c-.688-.06-1.386-.09-2.09-.09H7.5a4.5 4.5 0 110-9h.75c.704 0 1.402-.03 2.09-.09m0 9.18c.253.962.584 1.892.985 2.783.247.55.06 1.21-.463 1.511l-.657.38c-.551.318-1.26.117-1.527-.461a20.845 20.845 0 01-1.44-4.282m3.102.069a18.03 18.03 0 01-.59-4.59c0-1.586.205-3.124.59-4.59m0 9.18a23.848 23.848 0 018.835 2.535M10.34 6.66a23.847 23.847 0 008.835-2.535m0 0A23.74 23.74 0 0018.795 3m.38 1.125a23.91 23.91 0 011.014 5.395m-1.014 8.855c-.118.38-.245.754-.38 1.125m.38-1.125a23.91 23.91 0 001.014-5.395m0-3.46c.495.413.811 1.035.811 1.73 0 .695-.316 1.317-.811 1.73m0-3.46a24.347 24.347 0 010 3.46"/></svg></div>
+            <h3 class="mt-4 font-bold text-lg">Tối ưu quảng cáo</h3>
+            <p class="mt-2 text-sm text-slate-400">Theo dõi ROAS, ngân sách TikTok Ads &amp; GMV Max hằng ngày, cảnh báo sớm chiến dịch kém hiệu quả.</p>
+          </div>
+          <div class="reveal delay-1 ai-card">
+            <div class="ai-icon"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 01-.825-.242m9.345-8.334a2.126 2.126 0 00-.476-.095 48.64 48.64 0 00-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0011.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155"/></svg></div>
+            <h3 class="mt-4 font-bold text-lg">Trợ lý CSKH AI 24/7</h3>
+            <p class="mt-2 text-sm text-slate-400">Tự động phản hồi tin nhắn, bình luận theo kịch bản chuẩn – khách được tư vấn ngay cả ngoài giờ.</p>
+          </div>
+          <div class="reveal delay-2 ai-card">
+            <div class="ai-icon"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg></div>
+            <h3 class="mt-4 font-bold text-lg">Phân tích dữ liệu khách hàng</h3>
+            <p class="mt-2 text-sm text-slate-400">Phân nhóm khách VIP, trung thành, có nguy cơ rời bỏ – xây dựng chiến dịch kéo khách quay lại.</p>
+          </div>
+          <div class="reveal delay-3 ai-card">
+            <div class="ai-icon"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z"/></svg></div>
+            <h3 class="mt-4 font-bold text-lg">Nội dung &amp; SEO tự động</h3>
+            <p class="mt-2 text-sm text-slate-400">AI hỗ trợ viết mô tả sản phẩm chuẩn SEO, kịch bản video, bài blog – đồng bộ lên website và sàn.</p>
+          </div>
+          <div class="reveal delay-1 ai-card ring-1 ring-brand/40">
+            <div class="ai-icon !text-brand-light"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.020-.398-1.110-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+            <h3 class="mt-4 font-bold text-lg">Tự động hóa quy trình vận hành</h3>
+            <p class="mt-2 text-sm text-slate-400">Trợ lý AI tự chạy các tác vụ lặp lại: xử lý đơn, cập nhật sản phẩm, đối soát, nhắc việc – giảm thao tác thủ công, giảm sai sót.</p>
+          </div>
+          <div class="reveal delay-2 ai-card">
+            <div class="ai-icon"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg></div>
+            <h3 class="mt-4 font-bold text-lg">Báo cáo tự động mỗi sáng</h3>
+            <p class="mt-2 text-sm text-slate-400">Doanh thu, quảng cáo, tồn kho các kênh được tổng hợp và gửi tự động trước 8:00 – ra quyết định nhanh trên số liệu thật.</p>
+          </div>
+        </div>
+
+        <!-- AI consulting -->
+        <div id="tu-van-ai" class="reveal mt-16 relative rounded-[2rem] overflow-hidden border border-brand/40 bg-gradient-to-br from-carbon via-navy to-[#1a1033]">
+          <div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-brand/25 blur-[100px]" aria-hidden="true"></div>
+          <div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-cyan-400/15 blur-[100px]" aria-hidden="true"></div>
+          <div class="relative grid lg:grid-cols-5 gap-10 p-7 sm:p-10 lg:p-14">
+            <div class="lg:col-span-2">
+              <span class="inline-flex items-center gap-2 rounded-full bg-brand/15 border border-brand/40 px-3 py-1 font-mono text-[11px] font-bold tracking-widest text-brand-light uppercase">AI Transformation</span>
+              <h3 class="mt-4 text-2xl sm:text-3xl font-extrabold leading-tight">Tư vấn chuyển đổi &amp; nâng cao năng lực doanh nghiệp bằng AI</h3>
+              <p class="mt-4 text-slate-300 leading-relaxed">Từ kinh nghiệm thực chiến tự động hóa vận hành bán lẻ đa kênh, <strong class="text-white">CEO Đào Văn Công</strong> trực tiếp cố vấn, đồng hành cùng doanh nghiệp ứng dụng AI vào quy trình – để đội ngũ làm việc nhanh hơn, chính xác hơn và tăng trưởng bền vững.</p>
+              <div class="mt-6 flex flex-wrap gap-2 text-xs">
+                <span class="flow-chip">Doanh nghiệp bán lẻ</span><span class="flow-chip">Thương mại điện tử</span><span class="flow-chip">Phân phối &amp; bán sỉ</span><span class="flow-chip">Doanh nghiệp SME</span>
+              </div>
+              <a href="#hop-tac" data-need="Tư vấn chuyển đổi AI cho doanh nghiệp" class="need-link mt-8 inline-flex items-center gap-2 rounded-full bg-brand hover:bg-brand-dark px-7 py-3.5 font-bold shadow-glow transition hover:-translate-y-0.5">
+                Đặt lịch tư vấn AI
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M6 12h12"/></svg>
+              </a>
+            </div>
+            <ol class="lg:col-span-3 grid sm:grid-cols-2 gap-4">
+              <li class="rounded-2xl bg-white/5 border border-white/10 p-5 hover:border-cyan-400/50 transition">
+                <span class="font-mono text-sm font-bold text-cyan-300">01 · Đánh giá</span>
+                <h4 class="mt-2 font-bold">Khảo sát hiện trạng</h4>
+                <p class="mt-1.5 text-sm text-slate-400">Rà soát quy trình, dữ liệu, công cụ đang dùng – xác định khâu tốn thời gian và dễ sai sót nhất.</p>
+              </li>
+              <li class="rounded-2xl bg-white/5 border border-white/10 p-5 hover:border-cyan-400/50 transition">
+                <span class="font-mono text-sm font-bold text-cyan-300">02 · Lộ trình</span>
+                <h4 class="mt-2 font-bold">Thiết kế lộ trình AI</h4>
+                <p class="mt-1.5 text-sm text-slate-400">Ưu tiên các bài toán mang lại hiệu quả nhanh, đo lường được: bán hàng, CSKH, kho, báo cáo, nội dung.</p>
+              </li>
+              <li class="rounded-2xl bg-white/5 border border-white/10 p-5 hover:border-cyan-400/50 transition">
+                <span class="font-mono text-sm font-bold text-cyan-300">03 · Triển khai</span>
+                <h4 class="mt-2 font-bold">Xây trợ lý AI &amp; tự động hóa</h4>
+                <p class="mt-1.5 text-sm text-slate-400">Triển khai trợ lý AI, quy trình tự động kết nối website, sàn TMĐT, Google Sheets và phần mềm bán hàng.</p>
+              </li>
+              <li class="rounded-2xl bg-white/5 border border-white/10 p-5 hover:border-cyan-400/50 transition">
+                <span class="font-mono text-sm font-bold text-cyan-300">04 · Nâng tầm</span>
+                <h4 class="mt-2 font-bold">Đào tạo &amp; đồng hành</h4>
+                <p class="mt-1.5 text-sm text-slate-400">Đào tạo đội ngũ làm chủ công cụ AI, theo dõi hiệu quả và tối ưu liên tục cùng doanh nghiệp.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT & VISION ================= -->
+    <section id="ve-chung-toi" class="py-20 lg:py-28 bg-paper">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <!-- Image -->
+        <div class="reveal reveal-left relative">
+          <div class="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-brand/30 to-transparent blur-2xl" aria-hidden="true"></div>
+          <div class="relative rounded-3xl overflow-hidden shadow-card aspect-[4/5] sm:aspect-[4/3] lg:aspect-[4/5]">
+            <img src="assets/showroom-lining-dong-anh-giay.jpg" alt="Không gian trưng bày giày tại showroom Li-Ning Đông Anh" class="w-full h-full object-cover" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/10 to-transparent"></div>
+            <div class="absolute bottom-5 left-5 right-5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 p-4 text-white flex items-center gap-4">
+              <div class="grid place-items-center w-12 h-12 rounded-xl bg-brand shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg>
+              </div>
+              <div>
+                <p class="font-bold">Vận hành thông minh bằng AI</p>
+                <p class="text-xs text-slate-200">Tồn kho · Quảng cáo · Chăm sóc khách hàng</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="reveal reveal-right">
+          <span class="text-sm font-bold tracking-[0.2em] text-brand uppercase">Về chúng tôi</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy leading-tight">Tầm nhìn tập đoàn – Nền tảng từ thực chiến</h2>
+          <p class="mt-5 text-slate-600 leading-relaxed">
+            Công ty TNHH Đầu tư Thương mại Đại Bách Lâm là đơn vị phân phối đa kênh hàng thể thao chính hãng, kết nối thương hiệu quốc tế với người tiêu dùng và đối tác trên toàn quốc qua showroom, website và các sàn thương mại điện tử.
+          </p>
+
+          <div class="mt-8 space-y-5">
+            <div class="lift flex gap-4 rounded-2xl bg-white border border-slate-200 p-5">
+              <div class="grid place-items-center w-12 h-12 rounded-xl bg-brand/10 text-brand shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/></svg>
+              </div>
+              <div>
+                <h3 class="font-bold text-navy text-lg">Triết lý cốt lõi</h3>
+                <p class="mt-1 text-slate-600"><strong class="text-navy">Tư duy kinh doanh</strong> – <strong class="text-navy">Sáng tạo đột phá</strong> – <strong class="text-navy">Hợp tác cùng phát triển</strong>.</p>
+              </div>
+            </div>
+
+            <div class="lift flex gap-4 rounded-2xl bg-white border border-slate-200 p-5">
+              <div class="grid place-items-center w-12 h-12 rounded-xl bg-brand/10 text-brand shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-bold text-navy text-lg">Định hướng tương lai</h3>
+                <p class="mt-1 text-slate-600">Trở thành tập đoàn đa ngành nghề, tiên phong ứng dụng AI để tối ưu trải nghiệm khách hàng và hiệu quả kinh doanh cho đại lý.</p>
+              </div>
+            </div>
+
+            <div class="lift flex gap-4 rounded-2xl bg-navy text-white p-5">
+              <div class="grid place-items-center w-12 h-12 rounded-xl bg-brand text-white shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z"/></svg>
+              </div>
+              <div>
+                <h3 class="font-bold text-lg">Văn hóa lãnh đạo</h3>
+                <p class="mt-1 text-slate-300">Dưới sự dẫn dắt của <strong class="text-brand">CEO &amp; Nhà sáng lập Đào Văn Công</strong> – người truyền lửa tiên phong, xây dựng tập thể đoàn kết, vững mạnh.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CEO -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-20 lg:mt-28">
+        <div class="reveal relative rounded-[2rem] bg-navy text-white overflow-hidden shadow-card">
+          <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-brand/25 blur-[100px]" aria-hidden="true"></div>
+          <div class="relative grid md:grid-cols-5 items-stretch">
+            <div class="md:col-span-2 relative bg-gradient-to-b from-slate-200 to-slate-300">
+              <img src="assets/ceo-dao-van-cong.jpg" alt="Ông Đào Văn Công – CEO &amp; Nhà sáng lập Đại Bách Lâm" class="w-full h-full max-h-[520px] md:max-h-none object-cover object-top" loading="lazy" width="794" height="1058" />
+              <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy/70 to-transparent md:hidden"></div>
+            </div>
+            <div class="md:col-span-3 p-7 sm:p-10 lg:p-14 flex flex-col justify-center">
+              <span class="text-sm font-bold tracking-[0.2em] text-brand uppercase">Người dẫn dắt</span>
+              <svg class="mt-5 w-12 h-12 text-brand/60" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 6C6 7.4 4 10.3 4 14.2V18h6v-6H7.2c.2-2.2 1.4-3.7 3.4-4.6L9.6 6zm10 0C16 7.4 14 10.3 14 14.2V18h6v-6h-2.8c.2-2.2 1.4-3.7 3.4-4.6L19.6 6z"/></svg>
+              <blockquote class="mt-4 text-xl sm:text-2xl font-semibold leading-relaxed text-slate-100">
+                Chúng tôi không chỉ bán sản phẩm chính hãng – chúng tôi xây dựng một hệ sinh thái nơi đối tác cùng lớn mạnh, nơi công nghệ và con người cùng tạo ra giá trị thực.
+              </blockquote>
+              <div class="mt-8 flex items-center gap-4">
+                <span class="w-12 h-1 rounded bg-brand"></span>
+                <div>
+                  <p class="text-lg font-extrabold">Ông Đào Văn Công</p>
+                  <p class="text-sm text-slate-400">CEO &amp; Nhà sáng lập – Giám đốc Công ty TNHH Đầu tư Thương mại Đại Bách Lâm</p>
+                </div>
+              </div>
+              <div class="mt-8 grid grid-cols-3 gap-3 text-center">
+                <div class="rounded-xl bg-white/5 border border-white/10 py-3"><p class="text-2xl font-extrabold text-brand">11+</p><p class="text-xs text-slate-400 mt-0.5">Năm thực chiến</p></div>
+                <div class="rounded-xl bg-white/5 border border-white/10 py-3"><p class="text-2xl font-extrabold text-brand">2</p><p class="text-xs text-slate-400 mt-0.5">Showroom</p></div>
+                <div class="rounded-xl bg-white/5 border border-white/10 py-3"><p class="text-2xl font-extrabold text-brand">Top 3</p><p class="text-xs text-slate-400 mt-0.5">TikTok Shop</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TIMELINE ================= -->
+    <section id="hanh-trinh" class="relative py-20 lg:py-28 bg-carbon text-white overflow-hidden">
+      <div class="absolute inset-0 hero-grid opacity-60" aria-hidden="true"></div>
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <span class="text-sm font-bold tracking-[0.2em] text-brand uppercase">2015 – 2026</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold">Hành Trình 11 Năm Bứt Phá</h2>
+          <p class="mt-4 text-slate-300">Từ một cộng tác viên thực chiến đến doanh nghiệp phân phối đa kênh – mỗi cột mốc là một bước tiến vững chắc.</p>
+        </div>
+
+        <ol class="relative mt-16">
+          <!-- center line -->
+          <div class="absolute left-5 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-brand via-brand/40 to-brand md:-translate-x-1/2" aria-hidden="true"></div>
+
+          <!-- 2015 -->
+          <li class="relative grid md:grid-cols-2 gap-6 md:gap-14 pb-12">
+            <div class="absolute left-5 md:left-1/2 top-2 -translate-x-1/2 grid place-items-center w-10 h-10 rounded-full bg-navy border-4 border-brand z-10"><span class="w-2.5 h-2.5 rounded-full bg-brand"></span></div>
+            <div class="reveal reveal-left pl-16 md:pl-0 md:text-right">
+              <div class="lift inline-block w-full rounded-2xl bg-white/5 border border-white/10 p-6 hover:border-brand/50">
+                <span class="text-3xl font-extrabold text-brand">2015</span>
+                <h3 class="mt-2 text-lg font-bold">Khởi đầu hành trình</h3>
+                <p class="mt-2 text-slate-300 text-sm leading-relaxed">Khởi đầu hành trình từ kinh nghiệm thực chiến, cộng tác viên uy tín của Adidas, Li-Ning.</p>
+              </div>
+            </div>
+            <div class="hidden md:block"></div>
+          </li>
+
+          <!-- 2019 -->
+          <li class="relative grid md:grid-cols-2 gap-6 md:gap-14 pb-12">
+            <div class="absolute left-5 md:left-1/2 top-2 -translate-x-1/2 grid place-items-center w-10 h-10 rounded-full bg-navy border-4 border-brand z-10"><span class="w-2.5 h-2.5 rounded-full bg-brand"></span></div>
+            <div class="hidden md:block"></div>
+            <div class="reveal reveal-right pl-16 md:pl-0">
+              <div class="lift rounded-2xl bg-white/5 border border-white/10 p-6 hover:border-brand/50">
+                <span class="text-3xl font-extrabold text-brand">2019</span>
+                <h3 class="mt-2 text-lg font-bold">Chuyên nghiệp hóa – 100% chính hãng</h3>
+                <p class="mt-2 text-slate-300 text-sm leading-relaxed">Định hướng chuyên nghiệp hóa, cam kết 100% hàng chính hãng. Khai trương store Adidas đầu tiên tại Hà Đông, Hà Nội.</p>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2022 -->
+          <li class="relative grid md:grid-cols-2 gap-6 md:gap-14 pb-12">
+            <div class="absolute left-5 md:left-1/2 top-2 -translate-x-1/2 grid place-items-center w-10 h-10 rounded-full bg-navy border-4 border-brand z-10"><span class="w-2.5 h-2.5 rounded-full bg-brand"></span></div>
+            <div class="reveal reveal-left pl-16 md:pl-0 md:text-right">
+              <div class="lift rounded-2xl bg-white/5 border border-white/10 p-6 hover:border-brand/50">
+                <span class="text-3xl font-extrabold text-brand">2022</span>
+                <h3 class="mt-2 text-lg font-bold">Mở rộng quy mô bán lẻ</h3>
+                <p class="mt-2 text-slate-300 text-sm leading-relaxed">Mở rộng quy mô bán lẻ với store thứ hai tại Đông Anh, Hà Nội.</p>
+              </div>
+            </div>
+            <div class="hidden md:block"></div>
+          </li>
+
+          <!-- 2024 -->
+          <li class="relative grid md:grid-cols-2 gap-6 md:gap-14 pb-12">
+            <div class="absolute left-5 md:left-1/2 top-2 -translate-x-1/2 grid place-items-center w-10 h-10 rounded-full bg-brand border-4 border-brand-light z-10 shadow-glow">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 14.6 4.6 17.5l1.2-6L1.3 7.3l6.1-.7z"/></svg>
+            </div>
+            <div class="hidden md:block"></div>
+            <div class="reveal reveal-right pl-16 md:pl-0">
+              <div class="lift rounded-2xl bg-gradient-to-br from-brand/20 to-white/5 border border-brand/50 p-6">
+                <span class="text-3xl font-extrabold text-brand">2024</span>
+                <h3 class="mt-2 text-lg font-bold">Dấu mốc E-commerce vang dội</h3>
+                <p class="mt-2 text-slate-200 text-sm leading-relaxed">Li-Ning Đông Anh Store lọt <strong class="text-white">Top 3 Shop thể thao doanh thu cao nhất</strong> ngành Thể thao Dã ngoại trên TikTok Shop và là <strong class="text-white">Mall đầu tiên của Li-Ning</strong> trên nền tảng này.</p>
+              </div>
+            </div>
+          </li>
+
+          <!-- 2026 -->
+          <li class="relative grid md:grid-cols-2 gap-6 md:gap-14">
+            <div class="absolute left-5 md:left-1/2 top-2 -translate-x-1/2 grid place-items-center w-10 h-10 rounded-full bg-navy border-4 border-brand z-10"><span class="w-2.5 h-2.5 rounded-full bg-brand animate-ping"></span></div>
+            <div class="reveal reveal-left pl-16 md:pl-0 md:text-right">
+              <div class="lift rounded-2xl bg-white text-navy p-6 shadow-glow">
+                <span class="text-3xl font-extrabold text-brand">2026</span>
+                <h3 class="mt-2 text-lg font-bold">Thành lập Đại Bách Lâm</h3>
+                <p class="mt-2 text-slate-600 text-sm leading-relaxed">Chính thức thành lập Công ty TNHH Đầu tư Thương mại Đại Bách Lâm dưới sự điều hành của CEO Đào Văn Công (ở tuổi 30).</p>
+              </div>
+            </div>
+            <div class="hidden md:block"></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= ECOSYSTEM ================= -->
+    <section id="he-sinh-thai" class="py-20 lg:py-28 bg-paper">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <span class="text-sm font-bold tracking-[0.2em] text-brand uppercase">Ecosystem</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">Hệ Sinh Thái Phân Phối &amp; Thương Hiệu</h2>
+          <p class="mt-4 text-slate-600">Kết nối đa kênh – Online và Offline – để mỗi sản phẩm chính hãng đến đúng tay khách hàng.</p>
+        </div>
+
+        <!-- Brands -->
+        <h3 class="reveal mt-14 text-lg font-bold text-navy flex items-center gap-3"><span class="w-8 h-1 rounded bg-brand"></span>Thương hiệu chủ lực</h3>
+        <div class="mt-6 flex flex-wrap justify-center gap-4 sm:gap-5">
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/lining.svg" alt="Li-Ning" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Đối tác chiến lược</p></div>
+          </div>
+          <div class="reveal delay-2 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/adidas.svg" alt="adidas" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+          <div class="reveal delay-3 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/nike.svg" alt="Nike" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+          <div class="reveal delay-4 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/puma.svg" alt="Puma" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/asics.svg" alt="ASICS" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+          <div class="reveal delay-2 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/d361.svg" alt="361°" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+          <div class="reveal delay-3 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/lecoqsportif.svg" alt="Le Coq Sportif" class="h-7 sm:h-8 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+          <div class="reveal delay-4 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/rider.png" alt="Rider" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/ping.svg" alt="PING" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Golf chính hãng</p></div>
+          </div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/grendene.svg" alt="Grendene" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Tập đoàn Grendene</p></div>
+          </div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/ipanema.svg" alt="Ipanema" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/zaxy.svg" alt="Zaxy" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/grendha.svg" alt="Grendha" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          </div>
+        </div>
+        </div>
+
+        <!-- Online channels -->
+        <h3 class="reveal mt-16 text-lg font-bold text-navy flex items-center gap-3"><span class="w-8 h-1 rounded bg-brand"></span>Kênh bán lẻ trực tuyến</h3>
+        <div class="mt-6 grid md:grid-cols-3 gap-5">
+          <a href="https://liningvietnam.com.vn" target="_blank" rel="noopener" class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand p-6 flex flex-col">
+            <div class="flex items-center justify-between">
+              <span class="grid place-items-center w-12 h-12 rounded-xl bg-navy text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18zM3.6 9h16.8M3.6 15h16.8M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg>
+              </span>
+              <svg class="w-5 h-5 text-slate-400 group-hover:text-brand group-hover:translate-x-1 group-hover:-translate-y-1 transition" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
+            </div>
+            <h4 class="mt-5 text-lg font-bold text-navy">Website Li-Ning Việt Nam</h4>
+            <p class="mt-1 text-sm text-slate-600 flex-1">Cửa hàng trực tuyến sản phẩm Li-Ning chính hãng: cầu lông, chạy bộ, bóng rổ, thời trang thể thao.</p>
+            <span class="mt-4 text-sm font-semibold text-brand">liningvietnam.com.vn</span>
+          </a>
+          <a href="https://mixsport.vn" target="_blank" rel="noopener" class="reveal delay-2 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand p-6 flex flex-col">
+            <div class="flex items-center justify-between">
+              <span class="grid place-items-center w-12 h-12 rounded-xl bg-navy text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z"/></svg>
+              </span>
+              <svg class="w-5 h-5 text-slate-400 group-hover:text-brand group-hover:translate-x-1 group-hover:-translate-y-1 transition" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg>
+            </div>
+            <h4 class="mt-5 text-lg font-bold text-navy">Siêu thị thể thao Mixsport</h4>
+            <p class="mt-1 text-sm text-slate-600 flex-1">Siêu thị thể thao đa thương hiệu – đa dạng ngành hàng cho mọi bộ môn và mọi lứa tuổi.</p>
+            <span class="mt-4 text-sm font-semibold text-brand">mixsport.vn</span>
+          </a>
+          <div class="reveal delay-3 lift rounded-2xl bg-navy text-white p-6 flex flex-col">
+            <div class="flex items-center justify-between">
+              <span class="grid place-items-center w-12 h-12 rounded-xl bg-brand text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-4.72L4.318 3.44A1.5 1.5 0 015.378 3h13.243a1.5 1.5 0 011.06.44l1.19 1.189a3 3 0 01-.621 4.72"/></svg>
+              </span>
+              <span class="rounded-full bg-brand/20 text-brand-light text-xs font-bold px-3 py-1">Top đầu ngành</span>
+            </div>
+            <h4 class="mt-5 text-lg font-bold">TikTok Shop Mall &amp; Shopee</h4>
+            <p class="mt-1 text-sm text-slate-300 flex-1">Gian hàng <strong class="text-white">Li-Ning Đông Anh</strong> – Mall đầu tiên của Li-Ning trên TikTok Shop, Top 3 doanh thu ngành Thể thao Dã ngoại.</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <a href="https://www.tiktok.com/@liningdonganh" target="_blank" rel="noopener" class="rounded-full bg-white/10 hover:bg-brand px-3 py-1.5 text-xs font-semibold transition">TikTok @liningdonganh ↗</a>
+              <a href="https://shopee.vn/liningdonganhstore" target="_blank" rel="noopener" class="rounded-full bg-white/10 hover:bg-brand px-3 py-1.5 text-xs font-semibold transition">Shopee ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Offline showrooms -->
+        <h3 class="reveal mt-16 text-lg font-bold text-navy flex items-center gap-3"><span class="w-8 h-1 rounded bg-brand"></span>Hệ thống Showroom Offline</h3>
+        <div class="mt-6 grid md:grid-cols-2 gap-5">
+          <div class="reveal reveal-left lift rounded-2xl overflow-hidden bg-white border border-slate-200 flex flex-col sm:flex-row">
+            <div class="sm:w-2/5 h-44 sm:h-auto relative">
+              <img src="assets/showroom-lining-dong-anh.jpg" alt="Showroom Li-Ning Đông Anh" class="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+            </div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-bold text-brand uppercase tracking-wider">Cơ sở 1</span>
+              <h4 class="mt-1 text-lg font-bold text-navy">Li-Ning Đông Anh</h4>
+              <p class="mt-2 text-sm text-slate-600 flex gap-2"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>105 Cao Lỗ, Xã Đông Anh, TP. Hà Nội</p>
+              <a href="https://maps.app.goo.gl/1A5nPuWzxydQwbPv7" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline">Chỉ đường ↗</a>
+            </div>
+          </div>
+          <div class="reveal reveal-right lift rounded-2xl overflow-hidden bg-white border border-slate-200 flex flex-col sm:flex-row">
+            <div class="sm:w-2/5 h-44 sm:h-auto relative">
+              <img src="assets/showroom-herosport.jpg" alt="Showroom HEROSPORT Nam An Khánh" class="absolute inset-0 w-full h-full object-cover object-[center_78%]" loading="lazy" />
+            </div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-bold text-brand uppercase tracking-wider">Cơ sở 2</span>
+              <h4 class="mt-1 text-lg font-bold text-navy">HEROSPORT</h4>
+              <p class="mt-2 text-sm text-slate-600 flex gap-2"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>SH89 (TT152.09), Khu đô thị Nam An Khánh, Xã An Khánh, TP. Hà Nội</p>
+              <a href="https://maps.app.goo.gl/TN3ggdmN6GyqrjqZ7" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline">Chỉ đường ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARTNERS & CLIENTS ================= -->
+    <section id="doi-tac" class="py-20 lg:py-28 bg-white border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <span class="text-sm font-bold tracking-[0.2em] text-brand uppercase">Partners &amp; Clients</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">Đối Tác &amp; Khách Hàng Tin Cậy</h2>
+          <p class="mt-4 text-slate-600">Uy tín được xây dựng từ những thương hiệu, nền tảng và doanh nghiệp hàng đầu đã đồng hành cùng Đại Bách Lâm.</p>
+        </div>
+
+        <div class="mt-14 grid lg:grid-cols-2 gap-6">
+          <!-- Brand retail partners -->
+          <div class="reveal reveal-left lift rounded-3xl bg-paper border border-slate-200 p-6 sm:p-8">
+            <div class="flex items-center gap-4">
+              <span class="grid place-items-center w-12 h-12 rounded-xl bg-brand text-white shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.568 3H5.25A2.25 2.25 0 003 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 005.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 009.568 3z"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 6h.008v.008H6V6z"/></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-bold text-navy">Đối tác bán lẻ của thương hiệu lớn</h3>
+                <p class="text-sm text-slate-500">Hệ thống phân phối chính hãng được ủy quyền</p>
+              </div>
+            </div>
+            <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+              <div class="logo-tile" title="Li-Ning"><img src="assets/logos/lining.svg" alt="Li-Ning" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile" title="MaxxSport"><img src="assets/logos/maxxsport.png" alt="MaxxSport" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile" title="Adidas Phoenix"><img src="assets/logos/adidas.svg" alt="Adidas Phoenix" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /><span class="logo-cap">Adidas Phoenix</span></div>
+              <div class="logo-tile" title="ASICS"><img src="assets/logos/asics.svg" alt="ASICS" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile" title="361°"><img src="assets/logos/d361.svg" alt="361°" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile" title="PING"><img src="assets/logos/ping.svg" alt="PING" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile" title="Rider"><img src="assets/logos/rider.png" alt="Rider" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div><div class="logo-tile" title="Grendene"><img src="assets/logos/grendene.svg" alt="Grendene" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div><div class="logo-tile" title="Ipanema"><img src="assets/logos/ipanema.svg" alt="Ipanema" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div><div class="logo-tile" title="Zaxy"><img src="assets/logos/zaxy.svg" alt="Zaxy" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div><div class="logo-tile" title="Grendha"><img src="assets/logos/grendha.svg" alt="Grendha" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+            </div>
+          </div>
+
+          <!-- Platform partners -->
+          <div class="reveal reveal-right lift rounded-3xl bg-paper border border-slate-200 p-6 sm:p-8">
+            <div class="flex items-center gap-4">
+              <span class="grid place-items-center w-12 h-12 rounded-xl bg-navy text-white shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244"/></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-bold text-navy">Đối tác nền tảng thương mại điện tử</h3>
+                <p class="text-sm text-slate-500">Sàn TMĐT, nền tảng website &amp; quản lý bán hàng</p>
+              </div>
+            </div>
+            <div class="mt-6 grid grid-cols-2 gap-2.5">
+              <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 hover:border-brand transition flex items-center gap-3"><img src="assets/logos/tiktok.png" alt="TikTok Shop" class="h-8 w-16 object-contain shrink-0" loading="lazy" /><div><p class="font-extrabold text-navy">TikTok Shop</p><p class="text-xs text-slate-500">Mall – Top 3 ngành hàng</p></div></div>
+              <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 hover:border-brand transition flex items-center gap-3"><img src="assets/logos/shopee.svg" alt="Shopee" class="h-8 w-16 object-contain shrink-0" loading="lazy" /><div><p class="font-extrabold text-navy">Shopee</p><p class="text-xs text-slate-500">Sàn TMĐT</p></div></div>
+              <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 hover:border-brand transition flex items-center gap-3"><img src="assets/logos/haravan.svg" alt="Haravan" class="h-8 w-16 object-contain shrink-0" loading="lazy" /><div><p class="font-extrabold text-navy">Haravan</p><p class="text-xs text-slate-500">Nền tảng website</p></div></div>
+              <div class="rounded-xl bg-white border border-slate-200 px-4 py-3 hover:border-brand transition flex items-center gap-3"><img src="assets/logos/nhanh.svg" alt="Nhanh.vn" class="h-8 w-16 object-contain shrink-0" loading="lazy" /><div><p class="font-extrabold text-navy">Nhanh.vn</p><p class="text-xs text-slate-500">Quản lý bán hàng đa kênh</p></div></div>
+            </div>
+          </div>
+
+          <!-- Sellers -->
+          <div class="reveal reveal-left lift rounded-3xl bg-paper border border-slate-200 p-6 sm:p-8">
+            <div class="flex items-center gap-4">
+              <span class="grid place-items-center w-12 h-12 rounded-xl bg-brand/10 text-brand shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-bold text-navy">Đồng hành cùng nhà bán hàng</h3>
+                <p class="text-sm text-slate-500">Cung ứng nguồn hàng chính hãng cho hệ thống bán lẻ</p>
+              </div>
+            </div>
+            <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+              <div class="logo-tile" title="Vua Hàng Hiệu"><img src="assets/logos/vuahanghieu.svg" alt="Vua Hàng Hiệu" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile !bg-black !border-black" title="Sneaker Daily"><img src="assets/logos/sneakerdaily.png" alt="Sneaker Daily" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile" title="Authentic Shoes"><img src="assets/logos/authenticshoes.webp" alt="Authentic Shoes" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="rounded-xl border border-dashed border-slate-300 h-16 grid place-items-center text-sm font-semibold text-slate-500 text-center px-2">và nhiều đối tác khác…</div>
+            </div>
+          </div>
+
+          <!-- Enterprise clients -->
+          <div class="reveal reveal-right lift rounded-3xl bg-navy text-white p-6 sm:p-8 relative overflow-hidden">
+            <div class="absolute -top-16 -right-16 w-56 h-56 rounded-full bg-brand/25 blur-3xl" aria-hidden="true"></div>
+            <div class="relative flex items-center gap-4">
+              <span class="grid place-items-center w-12 h-12 rounded-xl bg-brand text-white shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21"/></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-bold">Khách hàng doanh nghiệp lớn</h3>
+                <p class="text-sm text-slate-400">Đồng phục, quà tặng &amp; trang phục thể thao doanh nghiệp</p>
+              </div>
+            </div>
+            <div class="relative mt-6 grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+              <div class="logo-tile !bg-white" title="Tập đoàn Hòa Phát"><img src="assets/logos/hoaphat.png" alt="Tập đoàn Hòa Phát" class="h-7 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile !bg-white" title="Woori Bank"><img src="assets/logos/woori.svg" alt="Woori Bank" class="h-7 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile !bg-white" title="Techcombank"><img src="assets/logos/techcombank.png" alt="Techcombank" class="h-12 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile !bg-white" title="VPBank"><img src="assets/logos/vpbank.svg" alt="VPBank" class="h-7 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile !bg-white" title="Agribank"><img src="assets/logos/agribank.png" alt="Agribank" class="h-7 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+              <div class="logo-tile !bg-white" title="VietinBank"><img src="assets/logos/vietinbank.svg" alt="VietinBank" class="h-7 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARTNERSHIP B2B ================= -->
+    <section id="hop-tac" class="relative py-20 lg:py-28 bg-navy text-white overflow-hidden">
+      <div class="absolute -top-32 left-1/3 w-[500px] h-[500px] rounded-full bg-brand/20 blur-[130px]" aria-hidden="true"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+        <!-- Left -->
+        <div class="reveal reveal-left">
+          <span class="text-sm font-bold tracking-[0.2em] text-brand uppercase">Hợp tác B2B</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold leading-tight">Cùng Đại Bách Lâm phát triển bền vững</h2>
+          <p class="mt-5 text-slate-300 leading-relaxed">
+            Đại Bách Lâm trân trọng mời các đối tác sỉ &amp; lẻ trên toàn quốc cùng hợp tác. Chúng tôi không chỉ cung cấp hàng hóa – chúng tôi đồng hành cùng bạn xây dựng mô hình kinh doanh thể thao hiệu quả trong thời đại số.
+          </p>
+
+          <ul class="mt-8 space-y-4">
+            <li class="flex gap-4">
+              <span class="grid place-items-center w-11 h-11 rounded-xl bg-brand/15 text-brand shrink-0"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg></span>
+              <div><h3 class="font-bold">Nguồn hàng chính hãng, giá tốt</h3><p class="text-sm text-slate-400 mt-1">100% hàng chính hãng, đầy đủ chứng từ, chiết khấu cạnh tranh theo sản lượng.</p></div>
+            </li>
+            <li class="flex gap-4">
+              <span class="grid place-items-center w-11 h-11 rounded-xl bg-brand/15 text-brand shrink-0"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5M9 11.25v1.5M12 9v3.75m3-6v6.75"/></svg></span>
+              <div><h3 class="font-bold">Hỗ trợ vận hành đa kênh</h3><p class="text-sm text-slate-400 mt-1">Chuyển giao kinh nghiệm TikTok Shop, Shopee, website và công cụ AI tối ưu tồn kho, quảng cáo.</p></div>
+            </li>
+            <li class="flex gap-4">
+              <span class="grid place-items-center w-11 h-11 rounded-xl bg-brand/15 text-brand shrink-0"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/></svg></span>
+              <div><h3 class="font-bold">Đồng hành phát triển bền vững</h3><p class="text-sm text-slate-400 mt-1">Chính sách đại lý minh bạch, hỗ trợ trưng bày, marketing và đào tạo đội ngũ bán hàng.</p></div>
+            </li>
+          </ul>
+
+          <div class="mt-10 rounded-2xl border border-white/10 bg-white/5 p-5 flex flex-col sm:flex-row sm:items-center gap-4">
+            <div class="flex-1">
+              <p class="text-sm text-slate-400">Cần tư vấn ngay?</p>
+              <p class="font-bold text-lg">Hotline kinh doanh</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a href="tel:0866556514" class="rounded-full bg-brand hover:bg-brand-dark px-4 py-2 text-sm font-bold transition">0866.556.514</a>
+              <a href="tel:0971415565" class="rounded-full bg-white/10 hover:bg-white/20 px-4 py-2 text-sm font-bold transition">0971.415.565</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="reveal reveal-right">
+          <form id="partner-form" class="rounded-3xl bg-white text-slate-800 p-6 sm:p-9 shadow-card" novalidate>
+            <h3 class="text-2xl font-extrabold text-navy">Đăng ký nhận chính sách sỉ</h3>
+            <p class="mt-1 text-sm text-slate-500">Điền thông tin, bộ phận kinh doanh sẽ liên hệ trong vòng 24 giờ làm việc.</p>
+
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              <div class="sm:col-span-2">
+                <label for="f-name" class="block text-sm font-semibold text-navy mb-1.5">Họ và tên <span class="text-brand">*</span></label>
+                <input id="f-name" name="name" type="text" required autocomplete="name" placeholder="Nguyễn Văn A" class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition" />
+                <p class="err hidden mt-1 text-xs text-red-600">Vui lòng nhập họ và tên.</p>
+              </div>
+              <div>
+                <label for="f-phone" class="block text-sm font-semibold text-navy mb-1.5">Số điện thoại <span class="text-brand">*</span></label>
+                <input id="f-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="09xx xxx xxx" class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition" />
+                <p class="err hidden mt-1 text-xs text-red-600">Số điện thoại không hợp lệ.</p>
+              </div>
+              <div>
+                <label for="f-region" class="block text-sm font-semibold text-navy mb-1.5">Khu vực (Tỉnh/Thành phố) <span class="text-brand">*</span></label>
+                <input id="f-region" name="region" type="text" required list="province-list" placeholder="VD: Hà Nội" class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition" />
+                <datalist id="province-list">
+                  <option value="Hà Nội"></option><option value="TP. Hồ Chí Minh"></option><option value="Hải Phòng"></option><option value="Đà Nẵng"></option><option value="Cần Thơ"></option><option value="Huế"></option><option value="Quảng Ninh"></option><option value="Bắc Ninh"></option><option value="Hưng Yên"></option><option value="Thái Nguyên"></option><option value="Phú Thọ"></option><option value="Ninh Bình"></option><option value="Thanh Hóa"></option><option value="Nghệ An"></option><option value="Hà Tĩnh"></option><option value="Quảng Trị"></option><option value="Quảng Ngãi"></option><option value="Gia Lai"></option><option value="Đắk Lắk"></option><option value="Khánh Hòa"></option><option value="Lâm Đồng"></option><option value="Đồng Nai"></option><option value="Tây Ninh"></option><option value="Đồng Tháp"></option><option value="Vĩnh Long"></option><option value="An Giang"></option><option value="Cà Mau"></option><option value="Lào Cai"></option><option value="Tuyên Quang"></option><option value="Cao Bằng"></option><option value="Lạng Sơn"></option><option value="Lai Châu"></option><option value="Điện Biên"></option><option value="Sơn La"></option>
+                </datalist>
+                <p class="err hidden mt-1 text-xs text-red-600">Vui lòng nhập khu vực.</p>
+              </div>
+              <div class="sm:col-span-2">
+                <label for="f-company" class="block text-sm font-semibold text-navy mb-1.5">Tên cửa hàng / Doanh nghiệp</label>
+                <input id="f-company" name="company" type="text" autocomplete="organization" placeholder="Cửa hàng thể thao ABC" class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition" />
+              </div>
+              <div class="sm:col-span-2">
+                <label for="f-need" class="block text-sm font-semibold text-navy mb-1.5">Nhu cầu hợp tác <span class="text-brand">*</span></label>
+                <select id="f-need" name="need" required class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition">
+                  <option value="">-- Chọn nhu cầu --</option>
+                  <option>Hệ thống bán lẻ – Nhập sỉ số lượng lớn</option>
+                  <option>Doanh nghiệp – Tài trợ, quà tặng, đồng phục</option>
+                  <option>Cửa hàng đa kênh – Mở đại lý</option>
+                  <option>Tư vấn chuyển đổi AI cho doanh nghiệp</option>
+                  <option>Hợp tác khác</option>
+                </select>
+                <p class="err hidden mt-1 text-xs text-red-600">Vui lòng chọn nhu cầu hợp tác.</p>
+              </div>
+            </div>
+
+            <button type="submit" id="submit-btn" class="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-brand hover:bg-brand-dark py-4 font-bold text-white shadow-glow transition hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed">
+              <span id="submit-label">Gửi thông tin hợp tác</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5"/></svg>
+            </button>
+            <p class="mt-3 text-xs text-slate-500 text-center">Thông tin của bạn được bảo mật và chỉ dùng để tư vấn hợp tác.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CAREERS ================= -->
+    <section id="tuyen-dung" class="py-20 lg:py-28 bg-paper">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <span class="font-mono text-xs font-bold tracking-[0.25em] text-brand uppercase">Careers · Join us</span>
+          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy">Gia nhập đội ngũ Đại Bách Lâm</h2>
+          <p class="mt-4 text-slate-600">Làm việc trong môi trường bán lẻ thể thao đa kênh ứng dụng AI mỗi ngày – nơi người trẻ được trao quyền, học nhanh và phát triển cùng tập thể đoàn kết.</p>
+        </div>
+
+        <!-- Benefits -->
+        <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="reveal delay-1 lift rounded-2xl bg-white border border-slate-200 p-6">
+            <span class="grid place-items-center w-12 h-12 rounded-xl bg-brand/10 text-brand"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/></svg></span>
+            <h3 class="mt-4 font-bold text-navy">Làm việc cùng AI</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Được đào tạo và sử dụng công cụ AI trong công việc hằng ngày – kỹ năng của tương lai.</p>
+          </div>
+          <div class="reveal delay-2 lift rounded-2xl bg-white border border-slate-200 p-6">
+            <span class="grid place-items-center w-12 h-12 rounded-xl bg-brand/10 text-brand"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941"/></svg></span>
+            <h3 class="mt-4 font-bold text-navy">Thu nhập &amp; thăng tiến</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Lương cạnh tranh, thưởng theo hiệu quả, lộ trình lên quản lý rõ ràng khi công ty mở rộng.</p>
+          </div>
+          <div class="reveal delay-3 lift rounded-2xl bg-white border border-slate-200 p-6">
+            <span class="grid place-items-center w-12 h-12 rounded-xl bg-brand/10 text-brand"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5"/></svg></span>
+            <h3 class="mt-4 font-bold text-navy">Đào tạo thực chiến</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Học trực tiếp từ CEO và đội ngũ vận hành shop Top 3 TikTok Shop ngành thể thao.</p>
+          </div>
+          <div class="reveal delay-4 lift rounded-2xl bg-white border border-slate-200 p-6">
+            <span class="grid place-items-center w-12 h-12 rounded-xl bg-brand/10 text-brand"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg></span>
+            <h3 class="mt-4 font-bold text-navy">Văn hóa đoàn kết</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Tập thể trẻ, năng động, đam mê thể thao; ưu đãi mua sản phẩm chính hãng cho nhân viên.</p>
+          </div>
+        </div>
+
+        <div class="mt-14 grid lg:grid-cols-5 gap-8 items-start">
+          <!-- Job list -->
+          <div class="lg:col-span-3 space-y-4">
+            <h3 class="reveal text-lg font-bold text-navy flex items-center gap-3"><span class="w-8 h-1 rounded bg-brand"></span>Vị trí đang tuyển</h3>
+
+            <article class="job reveal rounded-2xl bg-white border border-slate-200 hover:border-brand/60 transition overflow-hidden">
+              <button type="button" class="job-toggle w-full text-left p-5 sm:p-6 flex items-start gap-4" aria-expanded="false">
+                <div class="flex-1">
+                  <h4 class="text-lg font-bold text-navy">Chuyên viên vận hành Sàn TMĐT (TikTok Shop, Shopee)</h4>
+                  <div class="mt-2 flex flex-wrap gap-2 text-xs">
+                    <span class="job-tag">Toàn thời gian</span><span class="job-tag">Đông Anh / An Khánh, Hà Nội</span><span class="job-tag !bg-brand/10 !text-brand">Ưu tiên biết dùng AI</span>
+                  </div>
+                </div>
+                <svg class="job-chevron w-6 h-6 text-slate-400 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="job-body hidden px-5 sm:px-6 pb-6 text-sm text-slate-600">
+                <ul class="list-disc pl-5 space-y-1.5">
+                  <li>Đăng và tối ưu sản phẩm, chương trình khuyến mãi trên TikTok Shop, Shopee, website.</li>
+                  <li>Theo dõi đơn hàng, tồn kho, chỉ số gian hàng và quảng cáo hằng ngày.</li>
+                  <li>Phối hợp đội nội dung, livestream để tăng doanh số.</li>
+                </ul>
+                <button type="button" data-job="Chuyên viên vận hành Sàn TMĐT" class="apply-btn mt-5 inline-flex items-center gap-2 rounded-xl bg-navy hover:bg-brand text-white font-bold px-5 py-2.5 transition">Ứng tuyển vị trí này →</button>
+              </div>
+            </article>
+
+            <article class="job reveal rounded-2xl bg-white border border-slate-200 hover:border-brand/60 transition overflow-hidden">
+              <button type="button" class="job-toggle w-full text-left p-5 sm:p-6 flex items-start gap-4" aria-expanded="false">
+                <div class="flex-1">
+                  <h4 class="text-lg font-bold text-navy">Content Creator / Host Livestream</h4>
+                  <div class="mt-2 flex flex-wrap gap-2 text-xs">
+                    <span class="job-tag">Toàn thời gian / Bán thời gian</span><span class="job-tag">Hà Nội</span><span class="job-tag !bg-brand/10 !text-brand">Yêu thể thao</span>
+                  </div>
+                </div>
+                <svg class="job-chevron w-6 h-6 text-slate-400 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="job-body hidden px-5 sm:px-6 pb-6 text-sm text-slate-600">
+                <ul class="list-disc pl-5 space-y-1.5">
+                  <li>Lên ý tưởng, quay dựng video ngắn TikTok, Reels về sản phẩm thể thao.</li>
+                  <li>Dẫn livestream bán hàng trên TikTok Shop, Shopee Live.</li>
+                  <li>Được hỗ trợ kịch bản, công cụ AI viết nội dung và phân tích hiệu quả.</li>
+                </ul>
+                <button type="button" data-job="Content Creator / Host Livestream" class="apply-btn mt-5 inline-flex items-center gap-2 rounded-xl bg-navy hover:bg-brand text-white font-bold px-5 py-2.5 transition">Ứng tuyển vị trí này →</button>
+              </div>
+            </article>
+
+            <article class="job reveal rounded-2xl bg-white border border-slate-200 hover:border-brand/60 transition overflow-hidden">
+              <button type="button" class="job-toggle w-full text-left p-5 sm:p-6 flex items-start gap-4" aria-expanded="false">
+                <div class="flex-1">
+                  <h4 class="text-lg font-bold text-navy">Nhân viên kinh doanh B2B</h4>
+                  <div class="mt-2 flex flex-wrap gap-2 text-xs">
+                    <span class="job-tag">Toàn thời gian</span><span class="job-tag">Hà Nội</span><span class="job-tag !bg-brand/10 !text-brand">Thưởng doanh số</span>
+                  </div>
+                </div>
+                <svg class="job-chevron w-6 h-6 text-slate-400 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="job-body hidden px-5 sm:px-6 pb-6 text-sm text-slate-600">
+                <ul class="list-disc pl-5 space-y-1.5">
+                  <li>Tìm kiếm, chăm sóc đại lý, hệ thống bán lẻ và khách hàng doanh nghiệp (quà tặng, đồng phục, tài trợ).</li>
+                  <li>Tư vấn giải pháp, báo giá, theo dõi hợp đồng và công nợ.</li>
+                  <li>Sử dụng CRM và công cụ AI để quản lý khách hàng hiệu quả.</li>
+                </ul>
+                <button type="button" data-job="Nhân viên kinh doanh B2B" class="apply-btn mt-5 inline-flex items-center gap-2 rounded-xl bg-navy hover:bg-brand text-white font-bold px-5 py-2.5 transition">Ứng tuyển vị trí này →</button>
+              </div>
+            </article>
+
+            <article class="job reveal rounded-2xl bg-white border border-slate-200 hover:border-brand/60 transition overflow-hidden">
+              <button type="button" class="job-toggle w-full text-left p-5 sm:p-6 flex items-start gap-4" aria-expanded="false">
+                <div class="flex-1">
+                  <h4 class="text-lg font-bold text-navy">Nhân viên bán hàng Showroom</h4>
+                  <div class="mt-2 flex flex-wrap gap-2 text-xs">
+                    <span class="job-tag">Toàn thời gian / Ca</span><span class="job-tag">Đông Anh · An Khánh</span>
+                  </div>
+                </div>
+                <svg class="job-chevron w-6 h-6 text-slate-400 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="job-body hidden px-5 sm:px-6 pb-6 text-sm text-slate-600">
+                <ul class="list-disc pl-5 space-y-1.5">
+                  <li>Tư vấn sản phẩm Li-Ning, adidas, Nike… cho khách tại showroom.</li>
+                  <li>Trưng bày, kiểm kho, hỗ trợ đóng gói đơn online.</li>
+                  <li>Được đào tạo kiến thức sản phẩm và kỹ năng bán hàng.</li>
+                </ul>
+                <button type="button" data-job="Nhân viên bán hàng Showroom" class="apply-btn mt-5 inline-flex items-center gap-2 rounded-xl bg-navy hover:bg-brand text-white font-bold px-5 py-2.5 transition">Ứng tuyển vị trí này →</button>
+              </div>
+            </article>
+
+            <article class="job reveal rounded-2xl bg-navy text-white border border-brand/40 overflow-hidden">
+              <button type="button" class="job-toggle w-full text-left p-5 sm:p-6 flex items-start gap-4" aria-expanded="false">
+                <div class="flex-1">
+                  <h4 class="text-lg font-bold">Chuyên viên AI &amp; Tự động hóa (AI Automation)</h4>
+                  <div class="mt-2 flex flex-wrap gap-2 text-xs">
+                    <span class="job-tag !bg-white/10 !text-slate-200">Toàn thời gian / Thực tập</span><span class="job-tag !bg-white/10 !text-slate-200">Hà Nội / Hybrid</span><span class="job-tag !bg-brand !text-white">Hot</span>
+                  </div>
+                </div>
+                <svg class="job-chevron w-6 h-6 text-slate-400 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </button>
+              <div class="job-body hidden px-5 sm:px-6 pb-6 text-sm text-slate-300">
+                <ul class="list-disc pl-5 space-y-1.5">
+                  <li>Xây dựng trợ lý AI, quy trình tự động cho bán hàng, kho, báo cáo, CSKH.</li>
+                  <li>Kết nối dữ liệu giữa website, sàn TMĐT, Google Sheets và phần mềm bán hàng.</li>
+                  <li>Tham gia các dự án tư vấn chuyển đổi AI cho doanh nghiệp đối tác.</li>
+                </ul>
+                <button type="button" data-job="Chuyên viên AI & Tự động hóa" class="apply-btn mt-5 inline-flex items-center gap-2 rounded-xl bg-brand hover:bg-brand-dark text-white font-bold px-5 py-2.5 transition">Ứng tuyển vị trí này →</button>
+              </div>
+            </article>
+
+            <p class="reveal text-sm text-slate-500">Không thấy vị trí phù hợp? Hãy gửi hồ sơ ứng tuyển tự do – chúng tôi luôn chào đón người tài.</p>
+          </div>
+
+          <!-- Apply form -->
+          <div class="lg:col-span-2 lg:sticky lg:top-24 reveal reveal-right">
+            <form id="career-form" class="rounded-3xl bg-white border border-slate-200 p-6 sm:p-8 shadow-card" novalidate>
+              <h3 class="text-xl font-extrabold text-navy">Nộp hồ sơ ứng tuyển</h3>
+              <p class="mt-1 text-sm text-slate-500">Phòng nhân sự sẽ liên hệ trong vòng 3 ngày làm việc.</p>
+              <div class="mt-5 space-y-4">
+                <div>
+                  <label for="c-name" class="block text-sm font-semibold text-navy mb-1.5">Họ và tên <span class="text-brand">*</span></label>
+                  <input id="c-name" name="name" type="text" required autocomplete="name" class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition" />
+                  <p class="err hidden mt-1 text-xs text-red-600">Vui lòng nhập họ và tên.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="c-phone" class="block text-sm font-semibold text-navy mb-1.5">Số điện thoại <span class="text-brand">*</span></label>
+                    <input id="c-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition" />
+                    <p class="err hidden mt-1 text-xs text-red-600">Số điện thoại không hợp lệ.</p>
+                  </div>
+                  <div>
+                    <label for="c-email" class="block text-sm font-semibold text-navy mb-1.5">Email</label>
+                    <input id="c-email" name="email" type="email" autocomplete="email" class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition" />
+                  </div>
+                </div>
+                <div>
+                  <label for="c-job" class="block text-sm font-semibold text-navy mb-1.5">Vị trí ứng tuyển <span class="text-brand">*</span></label>
+                  <select id="c-job" name="job" required class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition">
+                    <option value="">-- Chọn vị trí --</option>
+                    <option>Chuyên viên vận hành Sàn TMĐT</option>
+                    <option>Content Creator / Host Livestream</option>
+                    <option>Nhân viên kinh doanh B2B</option>
+                    <option>Nhân viên bán hàng Showroom</option>
+                    <option>Chuyên viên AI &amp; Tự động hóa</option>
+                    <option>Ứng tuyển tự do</option>
+                  </select>
+                  <p class="err hidden mt-1 text-xs text-red-600">Vui lòng chọn vị trí.</p>
+                </div>
+                <div>
+                  <label for="c-cv" class="block text-sm font-semibold text-navy mb-1.5">Link CV / Portfolio</label>
+                  <input id="c-cv" name="cv" type="url" placeholder="Google Drive, Canva, TikTok…" class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition" />
+                </div>
+                <div>
+                  <label for="c-note" class="block text-sm font-semibold text-navy mb-1.5">Giới thiệu ngắn về bạn</label>
+                  <textarea id="c-note" name="note" rows="3" class="w-full rounded-xl border border-slate-300 bg-paper px-4 py-3 outline-none focus:border-brand focus:ring-4 focus:ring-brand/15 transition"></textarea>
+                </div>
+              </div>
+              <button type="submit" id="career-submit" class="mt-6 w-full rounded-xl bg-brand hover:bg-brand-dark py-3.5 font-bold text-white shadow-glow transition disabled:opacity-60">Gửi hồ sơ</button>
+              <p class="mt-3 text-xs text-slate-500 text-center">Hoặc gửi CV qua email <a href="mailto:daibachlam.sport@gmail.com?subject=%E1%BB%A8ng%20tuy%E1%BB%83n" class="text-brand font-semibold">daibachlam.sport@gmail.com</a></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="lien-he" class="bg-[#0B1120] text-slate-300 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-5">
+          <a href="#trang-chu" class="flex items-center gap-3">
+            <span class="grid place-items-center w-11 h-11 rounded-xl bg-gradient-to-br from-brand to-brand-dark">
+              <svg viewBox="0 0 32 32" class="w-6 h-6" fill="none" stroke="white" stroke-width="3" stroke-linejoin="round"><path d="M7 6h8c6 0 10 4 10 10s-4 10-10 10H7z"/><path d="M12 16h7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="leading-tight">
+              <span class="block text-white font-extrabold tracking-wide text-lg">ĐẠI BÁCH LÂM</span>
+              <span class="block text-[10px] font-semibold tracking-[0.25em] text-brand">INVESTMENT &amp; TRADING</span>
+            </span>
+          </a>
+          <h3 class="mt-6 text-white font-bold leading-snug">CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI ĐẠI BÁCH LÂM</h3>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><span class="text-slate-500">Mã số doanh nghiệp (MST):</span> <strong class="text-slate-200">0111577716</strong> – Cấp lần đầu ngày 21/07/2026 tại Sở Tài chính TP. Hà Nội.</li>
+            <li><span class="text-slate-500">Người đại diện theo pháp luật:</span> Ông Đào Văn Công – Giám đốc.</li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4">
+          <h4 class="text-white font-bold">Liên hệ</h4>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li class="flex gap-3"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg><span><span class="text-slate-500">Trụ sở chính:</span> SH89 (TT152.09), Khu đô thị Nam An Khánh, Xã An Khánh, TP. Hà Nội.</span></li>
+            <li class="flex gap-3"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg><span>Hotline: <a href="tel:0866556514" class="text-white hover:text-brand font-semibold">0866.556.514</a> – <a href="tel:0971415565" class="text-white hover:text-brand font-semibold">0971.415.565</a></span></li>
+            <li class="flex gap-3"><svg class="w-5 h-5 text-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg><span>Email: <a href="mailto:daibachlam.sport@gmail.com" class="text-white hover:text-brand font-semibold break-all">daibachlam.sport@gmail.com</a></span></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h4 class="text-white font-bold">Liên kết nhanh</h4>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="#ve-chung-toi" class="hover:text-brand transition">Về chúng tôi</a></li>
+            <li><a href="#hanh-trinh" class="hover:text-brand transition">Hành trình 11 năm</a></li>
+            <li><a href="#he-sinh-thai" class="hover:text-brand transition">Hệ sinh thái</a></li>
+            <li><a href="#hop-tac" class="hover:text-brand transition">Đăng ký đại lý</a></li>
+            <li><a href="#tuyen-dung" class="hover:text-brand transition">Tuyển dụng</a></li>
+            <li><a href="https://liningvietnam.com.vn" target="_blank" rel="noopener" class="hover:text-brand transition">liningvietnam.com.vn ↗</a></li>
+            <li><a href="https://mixsport.vn" target="_blank" rel="noopener" class="hover:text-brand transition">mixsport.vn ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>Copyright © 2026 Công ty TNHH Đầu tư Thương mại Đại Bách Lâm. All rights reserved.</p>
+        <p>daibachlam.com.vn</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= SUCCESS MODAL ================= -->
+  <div id="success-modal" class="hidden-modal fixed inset-0 z-[70] grid place-items-center bg-navy/70 backdrop-blur-sm p-4 transition-opacity duration-300" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box w-full max-w-md rounded-3xl bg-white p-8 text-center shadow-card">
+      <div class="mx-auto grid place-items-center w-16 h-16 rounded-full bg-green-100 text-green-600">
+        <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <h3 id="modal-title" class="mt-5 text-2xl font-extrabold text-navy">Gửi thông tin thành công!</h3>
+      <p id="modal-text" class="mt-3 text-slate-600">Cảm ơn bạn đã quan tâm hợp tác cùng Đại Bách Lâm. Bộ phận kinh doanh sẽ liên hệ trong vòng 24 giờ làm việc.</p>
+      <button id="modal-close" class="mt-7 w-full rounded-xl bg-navy hover:bg-carbon py-3.5 font-bold text-white transition">Đóng</button>
+    </div>
+  </div>
+
+  <!-- ================= AI CHATBOT WIDGET ================= -->
+  <div class="fixed bottom-5 right-5 z-[60] flex flex-col items-end gap-3">
+    <div id="chat-panel" class="closed w-[calc(100vw-2.5rem)] max-w-[370px] h-[520px] max-h-[calc(100vh-7rem)] rounded-3xl bg-white shadow-card border border-slate-200 flex flex-col overflow-hidden" role="dialog" aria-label="Trợ lý AI Đại Bách Lâm">
+      <div class="bg-navy text-white px-5 py-4 flex items-center gap-3">
+        <div class="relative grid place-items-center w-10 h-10 rounded-full bg-brand">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z"/></svg>
+          <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-green-400 border-2 border-navy"></span>
+        </div>
+        <div class="flex-1">
+          <p class="font-bold leading-tight">Trợ lý AI Đại Bách Lâm</p>
+          <p class="text-xs text-slate-400">Luôn sẵn sàng hỗ trợ 24/7</p>
+        </div>
+        <button id="chat-close" class="w-9 h-9 grid place-items-center rounded-lg hover:bg-white/10" aria-label="Đóng chat">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div id="chat-body" class="chat-scroll flex-1 overflow-y-auto px-4 py-4 space-y-3 bg-paper"></div>
+
+      <div class="border-t border-slate-200 bg-white">
+        <div id="quick-replies" class="flex gap-2 overflow-x-auto px-3 pt-3 pb-1"></div>
+        <form id="chat-form" class="flex items-center gap-2 p-3">
+          <input id="chat-input" type="text" placeholder="Nhập câu hỏi..." autocomplete="off" class="flex-1 rounded-full border border-slate-300 px-4 py-2.5 text-sm outline-none focus:border-brand focus:ring-4 focus:ring-brand/15" />
+          <button type="submit" class="grid place-items-center w-10 h-10 rounded-full bg-brand hover:bg-brand-dark text-white shrink-0" aria-label="Gửi">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <button id="chat-toggle" class="pulse-ring relative isolate flex items-center gap-2 rounded-full bg-brand hover:bg-brand-dark text-white pl-4 pr-5 py-3.5 shadow-glow transition hover:-translate-y-0.5" aria-label="Mở Trợ lý AI Đại Bách Lâm" aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+      <span class="hidden sm:inline text-sm font-bold">Trợ lý AI</span>
+    </button>
+  </div>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script>
+    /* ---------- CẤU HÌNH ----------
+       FORM_ENDPOINT: để trống = chỉ hiện popup (chưa lưu dữ liệu).
+       Khi có backend (Formspree, Google Apps Script, Cloudflare Worker...), dán URL vào đây,
+       form sẽ POST JSON tới địa chỉ đó trước khi hiện popup. */
+    const FORM_ENDPOINT = '';
+
+    document.addEventListener('DOMContentLoaded', () => {
+      /* ---------- Header scroll state ---------- */
+      const header = document.getElementById('site-header');
+      const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 20);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      /* ---------- Mobile menu ---------- */
+      const toggle = document.getElementById('menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+      const setMenu = (open) => {
+        menu.classList.toggle('hidden', !open);
+        iconOpen.classList.toggle('hidden', open);
+        iconClose.classList.toggle('hidden', !open);
+        toggle.setAttribute('aria-expanded', String(open));
+        if (open) header.classList.add('scrolled'); else onScroll();
+      };
+      toggle.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+      document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => setMenu(false)));
+      window.addEventListener('resize', () => { if (window.innerWidth >= 1280) setMenu(false); });
+
+      /* ---------- Scroll offset for sticky header ---------- */
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+          const id = a.getAttribute('href');
+          if (id.length < 2) return;
+          const target = document.querySelector(id);
+          if (!target) return;
+          e.preventDefault();
+          const top = target.getBoundingClientRect().top + window.scrollY - 72;
+          window.scrollTo({ top, behavior: 'smooth' });
+          history.replaceState(null, '', id);
+        });
+      });
+
+      /* ---------- Scroll reveal ---------- */
+      const revealObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObs.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+      /* ---------- Counters ---------- */
+      const counterObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const target = +el.dataset.target;
+          const start = performance.now();
+          const dur = 1400;
+          const step = (now) => {
+            const p = Math.min((now - start) / dur, 1);
+            el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+            if (p < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+          counterObs.unobserve(el);
+        });
+      }, { threshold: 0.5 });
+      document.querySelectorAll('.counter').forEach(el => counterObs.observe(el));
+
+      /* ---------- Active nav link ---------- */
+      const sections = ['trang-chu', 'giai-phap', 'cong-nghe-ai', 've-chung-toi', 'hanh-trinh', 'he-sinh-thai', 'doi-tac', 'hop-tac', 'tuyen-dung', 'lien-he'].map(id => document.getElementById(id));
+      const navLinks = document.querySelectorAll('.nav-link');
+      const navObs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id));
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      sections.forEach(s => s && navObs.observe(s));
+
+      /* ---------- Partner form ---------- */
+      const form = document.getElementById('partner-form');
+      const modal = document.getElementById('success-modal');
+      const submitBtn = document.getElementById('submit-btn');
+      const submitLabel = document.getElementById('submit-label');
+
+      const showError = (input, show) => {
+        const err = input.parentElement.querySelector('.err');
+        if (err) err.classList.toggle('hidden', !show);
+        input.classList.toggle('border-red-500', show);
+      };
+      const phoneOk = (v) => /^(\+?84|0)(3|5|7|8|9)\d{8}$/.test(v.replace(/[\s.\-]/g, ''));
+
+      form.querySelectorAll('input, select').forEach(el => el.addEventListener('input', () => showError(el, false)));
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = form.name.value.trim();
+        const phone = form.phone.value.trim();
+        const region = form.region.value.trim();
+        const need = form.need.value;
+        let valid = true;
+        if (!name) { showError(form.name, true); valid = false; }
+        if (!phoneOk(phone)) { showError(form.phone, true); valid = false; }
+        if (!region) { showError(form.region, true); valid = false; }
+        if (!need) { showError(form.need, true); valid = false; }
+        if (!valid) { form.querySelector('.border-red-500')?.focus(); return; }
+
+        const payload = { name, phone, company: form.company.value.trim(), region, need, source: 'daibachlam.com.vn', time: new Date().toISOString() };
+
+        submitBtn.disabled = true;
+        submitLabel.textContent = 'Đang gửi...';
+        try {
+          if (FORM_ENDPOINT) {
+            const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) });
+            if (!res.ok) throw new Error('Request failed');
+          } else {
+            await new Promise(r => setTimeout(r, 700));
+          }
+          document.getElementById('modal-title').textContent = 'Gửi thông tin thành công!';
+          document.getElementById('modal-text').textContent =
+            `Cảm ơn ${name} đã quan tâm hợp tác cùng Đại Bách Lâm (${need}). Bộ phận kinh doanh sẽ liên hệ qua số ${phone} trong vòng 24 giờ làm việc.`;
+          openModal();
+          form.reset();
+        } catch (err) {
+          alert('Gửi chưa thành công. Vui lòng thử lại hoặc gọi Hotline 0866.556.514.');
+        } finally {
+          submitBtn.disabled = false;
+          submitLabel.textContent = 'Gửi thông tin hợp tác';
+        }
+      });
+
+      const openModal = () => { modal.classList.remove('hidden-modal'); document.getElementById('modal-close').focus(); };
+      const closeModal = () => modal.classList.add('hidden-modal');
+      document.getElementById('modal-close').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+      /* ---------- Careers: accordion + apply ---------- */
+      document.querySelectorAll('.job-toggle').forEach(btn => btn.addEventListener('click', () => {
+        const job = btn.closest('.job');
+        const open = !job.classList.contains('open');
+        job.classList.toggle('open', open);
+        job.querySelector('.job-body').classList.toggle('hidden', !open);
+        btn.setAttribute('aria-expanded', String(open));
+      }));
+      const careerForm = document.getElementById('career-form');
+      document.querySelectorAll('.apply-btn').forEach(b => b.addEventListener('click', () => {
+        careerForm.job.value = b.dataset.job;
+        showError(careerForm.job, false);
+        const top = careerForm.getBoundingClientRect().top + window.scrollY - 90;
+        window.scrollTo({ top, behavior: 'smooth' });
+        setTimeout(() => careerForm.name.focus({ preventScroll: true }), 600);
+      }));
+      careerForm.querySelectorAll('input, select, textarea').forEach(el => el.addEventListener('input', () => showError(el, false)));
+      careerForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const f = careerForm;
+        const name = f.name.value.trim(), phone = f.phone.value.trim(), job = f.job.value;
+        let ok = true;
+        if (!name) { showError(f.name, true); ok = false; }
+        if (!phoneOk(phone)) { showError(f.phone, true); ok = false; }
+        if (!job) { showError(f.job, true); ok = false; }
+        if (!ok) { f.querySelector('.border-red-500')?.focus(); return; }
+        const btn = document.getElementById('career-submit');
+        btn.disabled = true; btn.textContent = 'Đang gửi...';
+        const payload = { type: 'tuyen-dung', name, phone, email: f.email.value.trim(), job, cv: f.cv.value.trim(), note: f.note.value.trim(), source: 'daibachlam.com.vn', time: new Date().toISOString() };
+        try {
+          if (FORM_ENDPOINT) {
+            const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) });
+            if (!res.ok) throw new Error('Request failed');
+          } else {
+            await new Promise(r => setTimeout(r, 700));
+          }
+          document.getElementById('modal-title').textContent = 'Đã nhận hồ sơ ứng tuyển!';
+          document.getElementById('modal-text').textContent = `Cảm ơn ${name} đã ứng tuyển vị trí ${job}. Phòng nhân sự Đại Bách Lâm sẽ liên hệ qua số ${phone} trong vòng 3 ngày làm việc.`;
+          openModal();
+          f.reset();
+        } catch (err) {
+          alert('Gửi chưa thành công. Vui lòng thử lại hoặc gửi CV qua email daibachlam.sport@gmail.com.');
+        } finally {
+          btn.disabled = false; btn.textContent = 'Gửi hồ sơ';
+        }
+      });
+
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ---------- Hero network canvas ---------- */
+      (() => {
+        const canvas = document.getElementById('hero-network');
+        if (!canvas || reduceMotion) return;
+        const ctx = canvas.getContext('2d');
+        let w, h, pts = [], running = true, raf;
+        const resize = () => {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = canvas.offsetWidth; h = canvas.offsetHeight;
+          canvas.width = w * dpr; canvas.height = h * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          const n = Math.round(Math.min(70, (w * h) / 16000));
+          pts = Array.from({ length: n }, () => ({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35 }));
+        };
+        const draw = () => {
+          ctx.clearRect(0, 0, w, h);
+          for (const p of pts) {
+            p.x += p.vx; p.y += p.vy;
+            if (p.x < 0 || p.x > w) p.vx *= -1;
+            if (p.y < 0 || p.y > h) p.vy *= -1;
+          }
+          for (let i = 0; i < pts.length; i++) {
+            for (let j = i + 1; j < pts.length; j++) {
+              const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y, d = dx * dx + dy * dy;
+              if (d < 16000) {
+                ctx.strokeStyle = `rgba(103,232,249,${0.14 * (1 - d / 16000)})`;
+                ctx.lineWidth = 1;
+                ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.stroke();
+              }
+            }
+          }
+          for (const p of pts) { ctx.fillStyle = 'rgba(249,115,22,.65)'; ctx.beginPath(); ctx.arc(p.x, p.y, 1.6, 0, Math.PI * 2); ctx.fill(); }
+          if (running) raf = requestAnimationFrame(draw);
+        };
+        resize(); draw();
+        window.addEventListener('resize', resize);
+        new IntersectionObserver(([e]) => {
+          running = e.isIntersecting;
+          if (running) { cancelAnimationFrame(raf); draw(); }
+        }).observe(canvas);
+      })();
+
+      /* ---------- AI log typing ---------- */
+      (() => {
+        const log = document.getElementById('ai-log');
+        if (!log) return;
+        const lines = [
+          ['›', 'Đồng bộ tồn kho 4 kênh', 'xong', 'text-green-400'],
+          ['›', 'Dự báo nhu cầu mùa giải cầu lông', 'tăng', 'text-brand'],
+          ['›', 'Gợi ý nhập hàng theo size & khu vực', 'sẵn sàng', 'text-cyan-300'],
+          ['›', 'Tối ưu ngân sách quảng cáo hôm nay', 'đã tối ưu', 'text-green-400'],
+          ['›', 'Trợ lý AI trả lời khách hàng', '24/7', 'text-cyan-300'],
+          ['›', 'Phân nhóm khách VIP & khách cũ', 'cập nhật', 'text-brand'],
+          ['›', 'Báo cáo doanh thu đa kênh', 'gửi 08:00', 'text-green-400'],
+          ['›', 'Tự động hóa quy trình xử lý đơn', 'đang chạy', 'text-cyan-300']
+        ];
+        let i = 0;
+        const push = () => {
+          const [a, t, s, c] = lines[i % lines.length];
+          const row = document.createElement('div');
+          row.className = 'flex gap-2 opacity-0 transition-opacity duration-500';
+          row.innerHTML = `<span class="text-slate-500">${a}</span><span class="flex-1 truncate">${t}</span><span class="${c}">${s}</span>`;
+          log.appendChild(row);
+          requestAnimationFrame(() => row.classList.remove('opacity-0'));
+          while (log.children.length > 4) log.firstElementChild.remove();
+          i++;
+        };
+        for (let k = 0; k < 3; k++) push();
+        if (!reduceMotion) setInterval(push, 2200);
+      })();
+
+      /* ---------- Logo marquee ---------- */
+      (() => {
+        const track = document.querySelector('.marquee-track');
+        if (!track) return;
+        const logos = [
+          ['hoaphat.png', 'Tập đoàn Hòa Phát'], ['techcombank.png', 'Techcombank'], ['vpbank.svg', 'VPBank'], ['vietinbank.svg', 'VietinBank'],
+          ['agribank.png', 'Agribank'], ['woori.svg', 'Woori Bank'], ['lining.svg', 'Li-Ning'], ['adidas.svg', 'adidas'], ['nike.svg', 'Nike'],
+          ['asics.svg', 'ASICS'], ['puma.svg', 'Puma'], ['grendene.svg', 'Grendene'], ['ipanema.svg', 'Ipanema'], ['maxxsport.png', 'MaxxSport'], ['tiktok.png', 'TikTok Shop'],
+          ['shopee.svg', 'Shopee'], ['haravan.svg', 'Haravan'], ['vuahanghieu.svg', 'Vua Hàng Hiệu']
+        ];
+        const html = logos.map(([f, a]) => `<div class="marquee-item" title="${a}"><img src="assets/logos/${f}" alt="${a}" loading="lazy" /></div>`).join('');
+        track.innerHTML = html + html.replace(/alt="/g, 'aria-hidden="true" alt="');
+      })();
+
+      /* ---------- Solution CTA → preselect form need ---------- */
+      document.querySelectorAll('.need-link').forEach(a => a.addEventListener('click', () => {
+        const sel = document.getElementById('f-need');
+        if (sel) { sel.value = a.dataset.need; sel.dispatchEvent(new Event('input')); }
+      }));
+
+      /* ---------- AI Chatbot ---------- */
+      const chatPanel = document.getElementById('chat-panel');
+      const chatToggle = document.getElementById('chat-toggle');
+      const chatBody = document.getElementById('chat-body');
+      const quickWrap = document.getElementById('quick-replies');
+      const chatForm = document.getElementById('chat-form');
+      const chatInput = document.getElementById('chat-input');
+      let chatStarted = false;
+
+      const KB = [
+        {
+          q: 'Chính sách nhập sỉ?',
+          keys: ['sỉ', 'si', 'nhập', 'chiết khấu', 'chiet khau', 'giá sỉ', 'đại lý', 'dai ly', 'nhượng quyền', 'hợp tác'],
+          a: `<p><strong>Chính sách nhập sỉ Đại Bách Lâm:</strong></p>
+              <ul class="list-disc pl-4 mt-1 space-y-1">
+                <li>100% hàng chính hãng Li-Ning, Adidas, Nike, Puma, ASICS, 361°, Le Coq Sportif, PING, Grendene (Rider, Ipanema, Zaxy, Grendha) – đầy đủ chứng từ.</li>
+                <li>Chiết khấu theo sản lượng, cạnh tranh cho đối tác sỉ và đại lý.</li>
+                <li>Hỗ trợ vận hành đa kênh (TikTok Shop, Shopee, website) và công cụ AI.</li>
+              </ul>
+              <p class="mt-2">👉 <a href="#hop-tac" class="chat-link text-brand font-semibold underline">Điền form đăng ký</a> để nhận bảng chính sách chi tiết.</p>`
+        },
+        {
+          q: 'Địa chỉ Showroom?',
+          keys: ['địa chỉ', 'dia chi', 'showroom', 'cửa hàng', 'cua hang', 'ở đâu', 'o dau', 'store', 'cơ sở'],
+          a: `<p><strong>Hệ thống Showroom:</strong></p>
+              <p class="mt-1">📍 <strong>CS1 – Li-Ning Đông Anh:</strong> 105 Cao Lỗ, Xã Đông Anh, TP. Hà Nội.</p>
+              <p class="mt-1">📍 <strong>CS2 – HEROSPORT:</strong> SH89 (TT152.09), KĐT Nam An Khánh, Xã An Khánh, TP. Hà Nội.</p>`
+        },
+        {
+          q: 'Liên hệ CEO/Kinh doanh',
+          keys: ['liên hệ', 'lien he', 'ceo', 'hotline', 'số điện thoại', 'sdt', 'email', 'kinh doanh', 'gọi', 'zalo'],
+          a: `<p><strong>Liên hệ trực tiếp:</strong></p>
+              <p class="mt-1">📞 Hotline: <a href="tel:0866556514" class="text-brand font-semibold">0866.556.514</a> – <a href="tel:0971415565" class="text-brand font-semibold">0971.415.565</a></p>
+              <p class="mt-1">✉️ Email: <a href="mailto:daibachlam.sport@gmail.com" class="text-brand font-semibold break-all">daibachlam.sport@gmail.com</a></p>
+              <p class="mt-1">CEO &amp; Nhà sáng lập: Ông Đào Văn Công.</p>`
+        },
+        {
+          q: 'Quà tặng doanh nghiệp?',
+          keys: ['quà', 'qua tang', 'tặng', 'tài trợ', 'tai tro', 'đồng phục', 'dong phuc', 'doanh nghiệp', 'công ty mua', 'team building', 'giải đấu', 'vat'],
+          a: `<p><strong>Giải pháp cho doanh nghiệp:</strong></p>
+              <ul class="list-disc pl-4 mt-1 space-y-1">
+                <li>Quà tặng, đồng phục, trang phục thể thao cho giải đấu nội bộ, team building.</li>
+                <li>Tư vấn theo ngân sách &amp; số lượng, xuất hóa đơn VAT, giao toàn quốc.</li>
+                <li>Đã phục vụ Hòa Phát, Techcombank, VPBank, VietinBank, Agribank, Woori Bank.</li>
+              </ul>
+              <p class="mt-2">👉 <a href="#hop-tac" class="chat-link text-brand font-semibold underline">Gửi yêu cầu báo giá</a> hoặc gọi <a href="tel:0866556514" class="text-brand font-semibold">0866.556.514</a>.</p>`
+        },
+        {
+          q: 'Công nghệ & tư vấn AI?',
+          keys: ['ai', 'trí tuệ', 'tri tue', 'công nghệ', 'cong nghe', 'tự động', 'tu dong', 'tồn kho', 'quảng cáo', 'dữ liệu', 'chuyển đổi', 'chuyen doi', 'tư vấn ai', 'đào tạo', 'quy trình'],
+          a: `<p><strong>Nền tảng vận hành AI của Đại Bách Lâm:</strong></p>
+              <ul class="list-disc pl-4 mt-1 space-y-1">
+                <li>Dự báo nhu cầu, gợi ý nhập hàng theo mùa – size – khu vực.</li>
+                <li>Đồng bộ tồn kho showroom, website, TikTok Shop, Shopee.</li>
+                <li>Tối ưu quảng cáo, trợ lý CSKH 24/7, phân tích dữ liệu khách hàng.</li>
+                <li>Tự động hóa quy trình vận hành, báo cáo tự động mỗi sáng.</li>
+              </ul>
+              <p class="mt-2">Ngoài ra, CEO Đào Văn Công trực tiếp <strong>tư vấn chuyển đổi AI</strong> cho doanh nghiệp: khảo sát, thiết kế lộ trình, triển khai trợ lý AI &amp; tự động hóa, đào tạo đội ngũ. 👉 <a href="#tu-van-ai" class="chat-link text-brand font-semibold underline">Đặt lịch tư vấn</a></p>`
+        },
+        {
+          q: 'Tuyển dụng?',
+          keys: ['tuyển', 'tuyen', 'việc làm', 'viec lam', 'ứng tuyển', 'cv', 'nhân viên', 'thực tập', 'job'],
+          a: `<p><strong>Đại Bách Lâm đang tuyển:</strong></p>
+              <ul class="list-disc pl-4 mt-1 space-y-1">
+                <li>Chuyên viên vận hành Sàn TMĐT</li>
+                <li>Content Creator / Host Livestream</li>
+                <li>Nhân viên kinh doanh B2B</li>
+                <li>Nhân viên bán hàng Showroom</li>
+                <li>Chuyên viên AI &amp; Tự động hóa</li>
+              </ul>
+              <p class="mt-2">👉 <a href="#tuyen-dung" class="chat-link text-brand font-semibold underline">Xem chi tiết &amp; nộp hồ sơ</a></p>`
+        },
+        {
+          q: 'Kênh mua hàng online?',
+          keys: ['online', 'website', 'web', 'tiktok', 'shopee', 'mua', 'mixsport', 'lining', 'li-ning'],
+          a: `<p><strong>Kênh mua hàng trực tuyến:</strong></p>
+              <p class="mt-1">🌐 <a href="https://liningvietnam.com.vn" target="_blank" rel="noopener" class="text-brand font-semibold underline">liningvietnam.com.vn</a></p>
+              <p class="mt-1">🌐 <a href="https://mixsport.vn" target="_blank" rel="noopener" class="text-brand font-semibold underline">mixsport.vn</a></p>
+              <p class="mt-1">🛍️ TikTok Shop Mall &amp; Shopee: <strong>Li-Ning Đông Anh</strong>.</p>`
+        },
+        {
+          q: 'Thông tin công ty?',
+          keys: ['công ty', 'cong ty', 'mst', 'mã số thuế', 'pháp lý', 'giới thiệu', 'đại bách lâm'],
+          a: `<p><strong>CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI ĐẠI BÁCH LÂM</strong></p>
+              <p class="mt-1">MST: 0111577716 – cấp lần đầu 21/07/2026 tại Sở Tài chính TP. Hà Nội.</p>
+              <p class="mt-1">Người đại diện: Ông Đào Văn Công – Giám đốc.</p>
+              <p class="mt-1">11+ năm kinh nghiệm ngành thể thao (từ 2015).</p>`
+        }
+      ];
+      const FALLBACK = `<p>Cảm ơn bạn! Câu hỏi này cần chuyên viên tư vấn trực tiếp. Vui lòng gọi <a href="tel:0866556514" class="text-brand font-semibold">0866.556.514</a> hoặc chọn một câu hỏi nhanh bên dưới.</p>`;
+
+      const escapeHtml = (s) => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+      const addMsg = (html, from = 'bot') => {
+        const wrap = document.createElement('div');
+        wrap.className = from === 'bot' ? 'flex gap-2 items-end' : 'flex justify-end';
+        wrap.innerHTML = from === 'bot'
+          ? `<div class="grid place-items-center w-7 h-7 rounded-full bg-navy text-brand text-[10px] font-extrabold shrink-0">AI</div>
+             <div class="max-w-[82%] rounded-2xl rounded-bl-md bg-white border border-slate-200 px-3.5 py-2.5 text-sm text-slate-700 leading-relaxed shadow-sm">${html}</div>`
+          : `<div class="max-w-[82%] rounded-2xl rounded-br-md bg-brand text-white px-3.5 py-2.5 text-sm leading-relaxed">${html}</div>`;
+        chatBody.appendChild(wrap);
+        chatBody.scrollTop = chatBody.scrollHeight;
+        wrap.querySelectorAll('.chat-link').forEach(a => a.addEventListener('click', () => toggleChat(false)));
+      };
+
+      const botReply = (html) => {
+        const typing = document.createElement('div');
+        typing.className = 'flex gap-2 items-end';
+        typing.innerHTML = `<div class="grid place-items-center w-7 h-7 rounded-full bg-navy text-brand text-[10px] font-extrabold shrink-0">AI</div>
+          <div class="rounded-2xl rounded-bl-md bg-white border border-slate-200 px-4 py-3 typing"><span></span> <span></span> <span></span></div>`;
+        chatBody.appendChild(typing);
+        chatBody.scrollTop = chatBody.scrollHeight;
+        setTimeout(() => { typing.remove(); addMsg(html, 'bot'); }, 650);
+      };
+
+      const findAnswer = (text) => {
+        const t = text.toLowerCase();
+        let best = null, bestScore = 0;
+        KB.forEach(item => {
+          const score = item.keys.reduce((s, k) => s + (t.includes(k) ? 1 : 0), 0);
+          if (score > bestScore) { bestScore = score; best = item; }
+        });
+        return best ? best.a : FALLBACK;
+      };
+
+      const ask = (text) => {
+        addMsg(escapeHtml(text), 'user');
+        const exact = KB.find(k => k.q === text);
+        botReply(exact ? exact.a : findAnswer(text));
+      };
+
+      KB.forEach(item => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'shrink-0 rounded-full border border-brand/40 bg-brand/5 hover:bg-brand hover:text-white text-brand text-xs font-semibold px-3 py-1.5 transition';
+        b.textContent = item.q;
+        b.addEventListener('click', () => ask(item.q));
+        quickWrap.appendChild(b);
+      });
+
+      const toggleChat = (open) => {
+        chatPanel.classList.toggle('closed', !open);
+        chatToggle.setAttribute('aria-expanded', String(open));
+        if (open && !chatStarted) {
+          chatStarted = true;
+          botReply('<p>Xin chào 👋 Tôi là <strong>Trợ lý AI Đại Bách Lâm</strong>. Bạn cần hỗ trợ về nhập sỉ, đại lý, showroom hay liên hệ kinh doanh? Hãy chọn câu hỏi nhanh bên dưới hoặc nhập câu hỏi.</p>');
+        }
+        if (open) setTimeout(() => chatInput.focus({ preventScroll: true }), 250);
+      };
+      chatToggle.addEventListener('click', () => toggleChat(chatPanel.classList.contains('closed')));
+      document.getElementById('chat-close').addEventListener('click', () => toggleChat(false));
+
+      chatForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const v = chatInput.value.trim();
+        if (!v) return;
+        chatInput.value = '';
+        ask(v);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') { closeModal(); toggleChat(false); setMenu(false); }
+      });
+    });
+  </script>
+</body>
+</html>
