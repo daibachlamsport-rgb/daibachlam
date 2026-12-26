@@ -16,6 +16,9 @@ BAI = [
     dict(slug='toi-uu-quang-cao-tiktok-shop-bang-ai', ngay='2026-12-26', nhom='Công nghệ AI', anh='assets/bia-quang-cao-ai.jpg',
          tieude='Tối ưu quảng cáo TikTok Shop bằng AI: tiết kiệm hàng trăm triệu đồng mỗi năm',
          mota='Số liệu thật từ gian hàng Li-Ning Đông Anh sau 49 ngày: doanh thu từ quảng cáo tăng 18%, chi phí mỗi ngày giảm 7%, chi phí mỗi đơn giảm 20%.', noidung=ND.QUANG_CAO_AI),
+    dict(slug='dao-tao-cang-vot-li-ning-trung-quoc-2026', ngay='2026-12-26', nhom='Doanh nghiệp', anh='assets/bia-hamon.jpg',
+         tieude='Sang Trung Quốc học căng vợt tại trung tâm R&D Li-Ning',
+         mota='Sáu ngày học kỹ thuật căng vợt, kiến thức sản phẩm và thi thực hành cùng các đại lý Li-Ning Việt Nam, tháng 11/2026.', noidung=ND.CANG_VOT),
     dict(slug='nhap-si-the-thao-chinh-hang', ngay='2026-12-26', nhom='Nhập sỉ', anh='assets/bia-nhap-si.jpg',
          tieude='Nhập sỉ đồ thể thao chính hãng: 7 ưu điểm khi hợp tác với Đại Bách Lâm',
          mota='Nguồn hàng Li-Ning, adidas, Nike, ASICS và nhiều thương hiệu khác, đủ hoá đơn, chiết khấu theo sản lượng, hỗ trợ bán đa kênh.', noidung=ND.NHAP_SI),
@@ -197,6 +200,7 @@ KHOI = {
     'bang': bang,
     'buoc': lambda ds: '<ol class="buoc">' + ''.join(f'<li><strong>{e(a)}</strong><p>{e(b)}</p></li>' for a, b in ds) + '</ol>',
     'anhs': lambda ds: '<div class="anhs" tabindex="0" role="region" aria-label="Ảnh giao diện, vuốt ngang để xem">' + ''.join(f'<figure><img src="{ND.U}{f}" alt="{e(c)}" width="520" height="1126" loading="lazy" /><figcaption>{e(c)}</figcaption></figure>' for f, c in ds) + '</div>',
+    'link': lambda ds: '<p>' + ' · '.join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(c)}</a>' for c, u in ds) + '</p>',
     'hoidap': lambda ds: '<h2 id="cau-hoi-thuong-gap">Câu hỏi thường gặp</h2><div class="hoidap">' + ''.join(f'<details><summary>{e(h)}</summary><p>{e(d)}</p></details>' for h, d in ds) + '</div>',
 }
 

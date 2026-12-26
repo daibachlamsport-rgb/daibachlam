@@ -1,6 +1,6 @@
 """Nội dung các bài viết. Khối dạng chữ: '## mục', '### mục con', '- a | b' danh sách, '> câu nhấn', còn lại là đoạn văn.
 Khối dạng bộ: ('nhanh', [(tên, nội dung)]), ('hinh', file, rộng, cao, mô tả, chú thích), ('bang', [cột], [[dòng]]),
-('buoc', [(tên, nội dung)]), ('anhs', [(file, chú thích)]), ('hoidap', [(hỏi, đáp)])."""
+('buoc', [(tên, nội dung)]), ('anhs', [(file, chú thích)]), ('hoidap', [(hỏi, đáp)]), ('link', [(chữ, địa chỉ)])."""
 U = '../assets/ung-dung/'
 
 C_CUT = [
@@ -388,6 +388,7 @@ DOI_TAC_SI = [
     '- Điều cần nhất: hàng chính hãng, chứng từ rõ ràng, thông tin sản phẩm đầy đủ. | Cách Đại Bách Lâm đáp ứng: hoá đơn, chứng từ theo đơn và danh mục nhiều thương hiệu thể thao.',
     '## Mô hình 2: người bán trên TikTok',
     'VanAuthentic bán hàng trên TikTok. Trên kênh này, một video hay một phiên LIVE có thể làm một mẫu bán nhanh hơn dự kiến, và mẫu đó cũng có thể hạ nhiệt chỉ sau vài tuần.',
+    ('link', [('Website VanAuthentic', 'https://vanauthentic.com/'), ('Kênh TikTok VanAuthentic', 'https://www.tiktok.com/@vanauthentic.com')]),
     '- Điều cần nhất: mẫu hợp với nội dung, biết còn hàng hay không, nhập thêm kịp thời. | Cách Đại Bách Lâm đáp ứng: đội ngũ tự bán và LIVE trên TikTok Shop mỗi ngày nên hiểu nhịp của kênh, tư vấn được mẫu và size phù hợp.',
     '## Mô hình 3: hệ thống bán giày',
     'Sneaker Daily và Authentic Shoes phục vụ khách yêu giày, những người hiểu sản phẩm và khó tính về chất lượng.',
@@ -459,4 +460,41 @@ QUANG_CAO_AI = [
     ('hoidap', [('Dùng AI thì có cần người chạy quảng cáo nữa không?', 'Có. AI theo dõi và cảnh báo, còn ngân sách, sản phẩm và nội dung vẫn do con người quyết định.'),
                 ('Gian hàng của tôi có đạt được kết quả tương tự không?', 'Không thể cam kết trước một con số. Kết quả tuỳ ngành hàng, sản phẩm, nội dung và cách quảng cáo hiện tại. Chúng tôi cần xem số liệu thực tế rồi mới đưa ra nhận định.'),
                 ('Tôi muốn được tư vấn thì bắt đầu từ đâu?', 'Gửi thông tin qua biểu mẫu trên website hoặc gọi hotline 0866.556.514.')]),
+]
+
+CANG_VOT = [
+    'Cùng một cây vợt, căng đúng và căng ẩu cho hai cảm giác đánh khác hẳn nhau. Đầu tháng 11/2026, đại diện Đại Bách Lâm cùng các đại lý Li-Ning Việt Nam sang Trung Quốc học căng vợt tại trung tâm R&D của Li-Ning. Khoá học do chính hãng tổ chức, khép lại bằng một bài thi thực hành có chấm điểm.',
+    ('nhanh', [('Thời gian', '01 đến 06/11/2026'),
+               ('Địa điểm', 'Trung tâm R&D Li-Ning, tỉnh Phúc Kiến, Trung Quốc'),
+               ('Thành phần', 'Các đại lý Li-Ning tại Việt Nam'),
+               ('Nội dung', 'Kỹ thuật căng vợt, kiến thức sản phẩm, thi thực hành')]),
+    ('hinh', '../../tin-tuc/assets/hamon2026-hoan-thanh-khoa-hoc.jpg', 1200, 800, 'Đoàn đại lý Li-Ning Việt Nam chụp ảnh trước logo Li-Ning', 'Đoàn đại lý Việt Nam trong ngày hoàn thành khoá học.'),
+    '## Sáu ngày học những gì',
+    ('buoc', [('Ngày 01/11: lên đường', 'Đoàn tập trung tại Hà Nội và bay từ sân bay Nội Bài.'),
+              ('Ngày 02/11: máy và quy trình', 'Các cấp chứng chỉ căng vợt của Li-Ning, cách dùng và bảo trì máy, lý thuyết rồi thực hành ngay trong ngày.'),
+              ('Ngày 03/11: vợt và mặt sân', 'Kiến thức về vợt cầu lông, pickleball, tennis và thảm sân. Buổi chiều tiếp tục căng vợt.'),
+              ('Ngày 04/11: cầu, giày và quần áo', 'Học sản phẩm, công nghệ giày, cách trưng bày. Ai cần luyện thêm thì ở lại phòng máy.'),
+              ('Ngày 05/11: thi thực hành', 'Mỗi người tự căng vợt, giám khảo kiểm tra và chấm điểm.'),
+              ('Ngày 06/11: về nước', 'Kết thúc chuyến đi.')]),
+    ('hinh', '../../tin-tuc/assets/hamon2026-phong-thuc-hanh.jpg', 1200, 800, 'Phòng thực hành với nhiều máy căng vợt Li-Ning', 'Phòng thực hành với các dãy máy căng vợt của Li-Ning.'),
+    '## Học bằng tay, sửa từng lỗi',
+    'Phần lớn thời gian là đứng máy. Học viên tự căng, giảng viên xem rồi chỉ chỗ chưa đạt. Sau hai ngày, giảng viên ghi nhận đoàn Việt Nam tiến bộ rõ ở phần đi dây bên ngoài khung. Điểm cần luyện thêm là lực căng dây ngang sao cho đều.',
+    ('hinh', '../../tin-tuc/assets/hamon2026-thuc-hanh-cang-vot.jpg', 1280, 560, 'Giảng viên hướng dẫn và học viên thực hành trên máy căng vợt', 'Giảng viên làm mẫu, học viên thực hành trên máy.'),
+    '## Bài thi chấm những gì',
+    'Căng xong một cây vợt chưa đủ để đạt điểm. Giám khảo nhìn cả quá trình làm, từ lúc kẹp khung tới lúc dọn chỗ. Một số lỗi bị trừ điểm:',
+    ('bang', ['Nhóm lỗi', 'Ví dụ'],
+     [['Thời gian', 'Làm quá 30 phút'],
+      ['An toàn cho khung', 'Kẹp quá chặt làm khung biến dạng, để nứt hoặc gãy vợt'],
+      ['Chất lượng mặt vợt', 'Dây xoắn, dây ngang bị vênh, dây chồng chéo bên ngoài khung'],
+      ['Nút buộc', 'Lỏng, hoặc đuôi dây quá dài, quá ngắn'],
+      ['Tác phong', 'Đánh rơi dụng cụ, không dọn sạch khu vực làm việc']]),
+    ('hinh', '../../tin-tuc/assets/hamon2026-cham-bai-thi.jpg', 1280, 476, 'Giám khảo cầm vợt kiểm tra và ghi phiếu điểm', 'Giám khảo kiểm tra từng cây vợt và ghi phiếu điểm, ngày 05/11.'),
+    '> Một cây vợt căng tốt là cây vợt người chơi không phải nghĩ tới khi vào sân.',
+    '## Người mua vợt được gì từ chuyến đi này',
+    '- Tư vấn sát hơn: người bán hiểu vợt, dây và lực căng ảnh hưởng tới nhau ra sao. | Biết cách kiểm tra: nhìn đường dây, nút buộc và khung để nhận ra cây vợt căng chưa đạt. | Hiểu cả bộ đồ chơi: vợt, cầu, giày và quần áo được học trong cùng một chương trình.',
+    'Với đại lý và đối tác nhập sỉ, đây là phần kiến thức chúng tôi chia sẻ lại khi tư vấn danh mục cầu lông. Bán được một cây vợt là một chuyện. Để khách quay lại, người bán phải hiểu món hàng mình đang cầm.',
+    ('hinh', '../../tin-tuc/assets/hamon2026-thach-su.jpg', 1200, 800, 'Đoàn chụp ảnh tại cổng chào thành phố Thạch Sư, tỉnh Phúc Kiến', 'Đoàn tại thành phố Thạch Sư, tỉnh Phúc Kiến.'),
+    ('hoidap', [('Vì sao cùng một cây vợt mà mỗi lần căng lại đánh khác nhau?', 'Vì lực căng, loại dây và tay nghề người căng đều ảnh hưởng tới mặt vợt. Khi đổi một trong ba yếu tố này, cảm giác đánh cũng đổi theo.'),
+                ('Người mới chơi nên chọn lực căng bao nhiêu?', 'Nên bắt đầu ở mức vừa phải trong khoảng nhà sản xuất in trên vợt, rồi tăng dần khi đã quen. Không căng vượt mức tối đa ghi trên khung.'),
+                ('Tôi muốn được tư vấn chọn vợt thì tới đâu?', 'Showroom Li-Ning Đông Anh tại 105 Cao Lỗ, Đông Anh, Hà Nội, hoặc gọi hotline 0866.556.514.')]),
 ]
