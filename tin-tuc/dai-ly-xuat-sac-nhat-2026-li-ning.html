@@ -39,6 +39,13 @@
     .prose-vn figure img { width: 100%; border-radius: 1rem; box-shadow: 0 20px 45px -20px rgba(23,10,12,0.35); }
     .prose-vn figcaption { margin-top: .6rem; font-size: .875rem; color: #64748B; text-align: center; font-style: italic; }
     .prose-vn ul { margin-top: 1rem; padding-left: 1.25rem; list-style: disc; color: #334155; line-height: 1.85; }
+    /* MENU-CSS */
+    /* menu bài viết */
+    .mn { display: flex; overflow-x: auto; scrollbar-width: none; } .mn::-webkit-scrollbar { display: none; }
+    .mn a { flex: none; padding: .75rem .85rem; font-size: .9rem; font-weight: 600; color: #3B2A2D; white-space: nowrap; } .mn a:hover { color: #B4000C; } .mn a[aria-current] { color: #B4000C; box-shadow: inset 0 -3px #B4000C; }
+    .bai { display: flex; flex-direction: column; background: #fff; border: 1px solid #E6DDDE; border-radius: 8px; overflow: hidden; transition: border-color .2s; } .bai:hover { border-color: #B4000C; }
+    .bai img { width: 100%; aspect-ratio: 16/9; object-fit: cover; } .bai > div { padding: 1.1rem 1.2rem 1.3rem; } .bai small { color: #B4000C; font-weight: 700; font-size: .82rem; } .bai h3 { margin-top: .3rem; font-weight: 700; font-size: 1.08rem; line-height: 1.45; color: #170A0C; } .bai:hover h3 { color: #B4000C; } .bai p { margin-top: .5rem; font-size: .93rem; line-height: 1.6; color: #5B4B4E; }
+    /* /MENU-CSS */
     .lb { position: fixed; inset: 0; background: rgba(2,6,23,.92); display: none; align-items: center; justify-content: center; z-index: 60; padding: 1rem; }
     .lb.open { display: flex; }
     .lb img { max-height: 90vh; max-width: 100%; border-radius: .75rem; }
@@ -47,22 +54,18 @@
 </head>
 <body class="bg-paper text-slate-800 antialiased">
 
+  <!-- MENU -->
   <header class="sticky top-0 z-50 bg-white border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="../" class="flex items-center gap-3" aria-label="Đại Bách Lâm - Trang chủ">
-        <span class="grid place-items-center shrink-0">
-          <img src="../assets/brand/dbl-logo.png" alt="Logo DBL - Đại Bách Lâm" class="h-10 sm:h-12 w-auto" width="480" height="197" />
-        </span>
-        <span class="leading-tight hidden sm:block">
-          <span class="display block text-navy text-xl">ĐẠI BÁCH LÂM</span>
-        </span>
-      </a>
-      <nav class="flex items-center gap-2 sm:gap-4 text-sm font-semibold">
-        <a href="../#tin-tuc" class="text-slate-700 hover:text-brand">Tin tức</a>
-        <a href="../#hop-tac" class="inline-flex items-center rounded-full bg-brand hover:bg-brand-dark text-white px-4 py-2 shadow-glow">Nhận báo giá B2B</a>
-      </nav>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="h-16 flex items-center justify-between gap-4">
+        <a href="../" class="flex items-center gap-3" aria-label="Đại Bách Lâm - Trang chủ"><img src="../assets/brand/dbl-logo.png" alt="Logo DBL - Đại Bách Lâm" class="h-10 sm:h-11 w-auto" width="480" height="197" /><span class="display text-navy text-xl hidden sm:block">ĐẠI BÁCH LÂM</span></a>
+        <a href="../#hop-tac" class="bg-brand hover:bg-brand-dark text-white font-bold px-5 py-2.5 text-sm">Liên hệ báo giá</a>
+      </div>
+      <nav class="mn -mx-4 px-1 sm:mx-0 sm:px-0" aria-label="Menu chính"><a href="../#trang-chu">Trang chủ</a><a href="../#giai-phap">Giải pháp</a><a href="../#cong-nghe-ai">Công nghệ AI</a><a href="../#ung-dung">Ứng dụng</a><a href="../#ve-chung-toi">Về chúng tôi</a><a href="../#he-sinh-thai">Hệ sinh thái</a><a href="../#tin-tuc" aria-current=page>Tin tức</a><a href="../#tuyen-dung">Tuyển dụng</a></nav>
+      <script>{ const m = document.querySelector(".mn"), a = m.querySelector("[aria-current]"); m.scrollLeft = a.offsetLeft - (m.clientWidth - a.offsetWidth) / 2; }</script>
     </div>
   </header>
+<!-- /MENU -->
 
   <!-- Hero -->
   <section class="relative bg-navy text-white overflow-hidden">
@@ -70,7 +73,7 @@
     <div class="relative max-w-4xl mx-auto px-4 sm:px-6 pt-12 pb-10">
       <nav class="text-xs text-slate-400" aria-label="Breadcrumb">
         <a href="../" class="hover:text-white">Trang chủ</a> <span class="mx-1">/</span>
-        <a href="../#tin-tuc" class="hover:text-white">Tin tức</a> <span class="mx-1">/</span>
+        <a href="./" class="hover:text-white">Tin tức</a> <span class="mx-1">/</span>
         <span class="text-slate-300">Vinh danh 2026</span>
       </nav>
       <span class="mt-6 inline-flex items-center gap-2 rounded-full border border-brand/40 bg-brand/10 px-3 py-1 text-xs font-bold tracking-wider text-brand-light">Thành tựu 2026</span>
@@ -145,6 +148,13 @@
       </div>
     </section>
 
+    <!-- BAI-KHAC -->
+    <section class="mt-14">
+      <div class="flex flex-wrap items-end justify-between gap-3"><h2 class="display text-2xl text-navy">Bài viết khác</h2><a href="./" class="font-bold text-brand underline underline-offset-4">Xem tất cả bài viết</a></div>
+      <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"><a class="bai" href="c-cut-dung-video-tren-dien-thoai.html"><img src="../assets/ung-dung/bia-c-cut.jpg" alt="" width="1200" height="675" loading="lazy" /><div><small>Ứng dụng</small><h3>C-Cut: nhân viên cửa hàng tự dựng video ngay trên điện thoại</h3><p>Clip quay thô 37,7 giây còn 29,7 giây sau khi C-Cut bỏ đoạn thừa. Xem công cụ dựng video do Đại Bách Lâm tự phát triển.</p></div></a><a class="bai" href="robot-ghim-live.html"><img src="../assets/ung-dung/bia-robot.jpg" alt="" width="1200" height="675" loading="lazy" /><div><small>Ứng dụng</small><h3>Robot ghim LIVE: khách vừa hỏi, sản phẩm đã hiện trên màn hình</h3><p>Tiện ích đọc bình luận và nghe host nói trong phiên LIVE TikTok để ghim đúng sản phẩm. Đại Bách Lâm đang thử nghiệm tại phòng LIVE của mình.</p></div></a><a class="bai" href="quan-ly-live-tiktok-shop.html"><img src="../assets/ung-dung/bia-live.jpg" alt="" width="1200" height="675" loading="lazy" /><div><small>Ứng dụng</small><h3>Xếp ca LIVE không còn trùng người: cách đội TikTok Shop làm việc</h3><p>Lịch ca, kết quả từng phiên và đánh giá host nằm chung một ứng dụng. Trùng giờ hay thiếu người là báo ngay khi xếp lịch.</p></div></a></div>
+    </section>
+<!-- /BAI-KHAC -->
+
     <!-- CTA -->
     <section class="mt-14 rounded-3xl bg-navy text-white p-8 sm:p-10 relative overflow-hidden">
       <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-brand/30 blur-3xl"></div>
@@ -161,6 +171,7 @@
     © 2026 Công ty TNHH Đầu tư Thương mại Đại Bách Lâm · MST 0111577716 · <a href="../" class="hover:text-white">daibachlam.com.vn</a>
   </footer>
 
+  <script src="../assets/js/tu-ghep.js"></script>
   <div class="lb" id="lb" role="dialog" aria-label="Xem ảnh"><img id="lb-img" alt="" /></div>
   <script>
     const lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img');
