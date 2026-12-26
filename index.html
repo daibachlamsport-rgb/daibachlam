@@ -1459,7 +1459,7 @@
     /* ---------- CẤU HÌNH ----------
        FORM_ENDPOINT: địa chỉ /exec của Google Apps Script gắn với Google Sheet "Khách từ web daibachlam.com.vn".
        Để trống thì form báo khách gọi Hotline, không báo thành công giả. */
-    const FORM_ENDPOINT = '';
+    const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyJyI7-keiFHMhCb63OLJeYwCMPAComW5wuufkMoHx5Zw3hNP-5ykOJDiyY5Q0U9WQE/exec';
 
     /* Apps Script không trả lời preflight nên gửi dạng text/plain; lỗi vẫn trả HTTP 200 nên phải đọc trường ok. */
     const sendForm = async (payload) => {
