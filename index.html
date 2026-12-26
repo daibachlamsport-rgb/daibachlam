@@ -38,29 +38,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Saira:ital,wdth,wght@1,112.5,600..900&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: { sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'], mono: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'] },
-          borderRadius: { xl: '6px', '2xl': '8px', '3xl': '12px' },
-          colors: {
-            navy: '#170A0C',
-            carbon: '#2B1518',
-            brand: { DEFAULT: '#B4000C', dark: '#8E000A', light: '#F5CB66' },
-            cyan: { 100: '#FBEBC2', 200: '#F9DE9A', 300: '#F5CB66', 400: '#EDB93A', 500: '#D99E16', 600: '#A87408' },
-            paper: '#F6F5F5'
-          },
-          boxShadow: {
-            glow: '0 14px 28px -16px rgba(180,0,12,0.6)',
-            card: '0 20px 45px -20px rgba(23,10,12,0.35)'
-          }
-        }
-      }
-    };
-  </script>
 
   <!-- Structured data -->
   <script type="application/ld+json">
@@ -260,6 +237,7 @@
     #quick-replies { scrollbar-width: none; }
     #quick-replies::-webkit-scrollbar { display: none; }
   </style>
+  <link rel="stylesheet" href="assets/css/site.css" />
 </head>
 
 <body class="bg-paper text-slate-800 antialiased overflow-x-hidden">
@@ -601,7 +579,7 @@
     </section>
 
 
-    <section id="ung-dung" data-view="ung-dung" class="py-12 lg:py-16 bg-navy text-white">
+    <section id="ung-dung" data-view="ung-dung" class="overflow-x-clip py-12 lg:py-16 bg-navy text-white">
       <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         <h2 class="text-3xl sm:text-4xl xl:text-5xl max-w-4xl">Ứng dụng do Đại Bách Lâm phát triển</h2>
         <p class="mt-4 text-lg text-white/80 max-w-2xl leading-relaxed">Chúng tôi tự xây công cụ cho chính việc bán hàng của mình, dùng hằng ngày rồi mới tư vấn cho đối tác.</p>
@@ -795,45 +773,45 @@
 
         <!-- Brands -->
         <h3 class="reveal mt-9 text-lg font-bold text-navy flex items-center gap-3"><span class="w-8 h-1 rounded bg-brand"></span>Thương hiệu chủ lực</h3>
-        <div class="mt-6 flex flex-wrap justify-center gap-4 sm:gap-5">
-          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/lining.svg" alt="Li-Ning" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Đối tác chiến lược</p></div>
+        <div class="mt-6 flex flex-wrap justify-center gap-2.5 sm:gap-5">
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/lining.svg" alt="Li-Ning" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Đối tác chiến lược</p></div>
           </div>
-          <div class="reveal delay-2 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/adidas.svg" alt="adidas" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-2 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/adidas.svg" alt="adidas" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
-          <div class="reveal delay-3 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/nike.svg" alt="Nike" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-3 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/nike.svg" alt="Nike" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
-          <div class="reveal delay-4 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/puma.svg" alt="Puma" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-4 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/puma.svg" alt="Puma" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
-          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/asics.svg" alt="ASICS" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/asics.svg" alt="ASICS" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
-          <div class="reveal delay-2 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/d361.svg" alt="361°" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-2 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/d361.svg" alt="361°" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
-          <div class="reveal delay-3 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/lecoqsportif.svg" alt="Le Coq Sportif" class="h-7 sm:h-8 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-3 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/lecoqsportif.svg" alt="Le Coq Sportif" class="h-6 sm:h-8 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
-          <div class="reveal delay-4 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/rider.png" alt="Rider" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-4 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/rider.png" alt="Rider" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
-          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/ping.svg" alt="PING" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Golf chính hãng</p></div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/ping.svg" alt="PING" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Golf chính hãng</p></div>
           </div>
-          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/grendene.svg" alt="Grendene" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Tập đoàn Grendene</p></div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/grendene.svg" alt="Grendene" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Tập đoàn Grendene</p></div>
           </div>
-          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/ipanema.svg" alt="Ipanema" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/ipanema.svg" alt="Ipanema" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
-          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/zaxy.svg" alt="Zaxy" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/zaxy.svg" alt="Zaxy" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
-          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-32 grid place-items-center text-center px-3 w-[calc(50%_-_8px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
-            <div class="w-full"><img src="assets/logos/grendha.svg" alt="Grendha" class="h-10 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
+          <div class="reveal delay-1 lift group rounded-2xl bg-white border border-slate-200 hover:border-brand h-24 sm:h-32 grid place-items-center text-center px-2 sm:px-3 w-[calc(33.333%_-_7px)] sm:w-[calc(33.333%_-_13.34px)] lg:w-[calc(20%_-_16px)]">
+            <div class="w-full"><img src="assets/logos/grendha.svg" alt="Grendha" class="h-8 sm:h-11 group-hover:scale-110 transition w-auto max-w-full object-contain mx-auto" loading="lazy" /><p class="text-xs text-slate-500 mt-1">Chính hãng</p></div>
           </div>
         </div>
 
@@ -926,7 +904,7 @@
                 <p class="text-sm text-slate-500">Hệ thống phân phối chính hãng được ủy quyền</p>
               </div>
             </div>
-            <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+            <div class="mt-6 grid grid-cols-3 gap-2.5">
               <div class="logo-tile" title="Li-Ning"><img src="assets/logos/lining.svg" alt="Li-Ning" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
               <div class="logo-tile" title="MaxxSport"><img src="assets/logos/maxxsport.png" alt="MaxxSport" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
               <div class="logo-tile" title="Adidas Phoenix"><img src="assets/logos/adidas.svg" alt="Adidas Phoenix" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /><span class="logo-cap">Adidas Phoenix</span></div>
@@ -967,7 +945,7 @@
                 <p class="text-sm text-slate-500">Cung ứng nguồn hàng chính hãng cho hệ thống bán lẻ</p>
               </div>
             </div>
-            <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+            <div class="mt-6 grid grid-cols-3 gap-2.5">
               <div class="logo-tile" title="Vua Hàng Hiệu"><img src="assets/logos/vuahanghieu.svg" alt="Vua Hàng Hiệu" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
               <div class="logo-tile !bg-black !border-black" title="Sneaker Daily"><img src="assets/logos/sneakerdaily.png" alt="Sneaker Daily" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
               <div class="logo-tile" title="Authentic Shoes"><img src="assets/logos/authenticshoes.webp" alt="Authentic Shoes" class="h-8 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
@@ -986,7 +964,7 @@
                 <p class="text-sm text-slate-400">Đồng phục, quà tặng &amp; trang phục thể thao doanh nghiệp</p>
               </div>
             </div>
-            <div class="relative mt-6 grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+            <div class="relative mt-6 grid grid-cols-3 gap-2.5">
               <div class="logo-tile !bg-white" title="Tập đoàn Hòa Phát"><img src="assets/logos/hoaphat.png" alt="Tập đoàn Hòa Phát" class="h-7 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
               <div class="logo-tile !bg-white" title="Woori Bank"><img src="assets/logos/woori.svg" alt="Woori Bank" class="h-7 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
               <div class="logo-tile !bg-white" title="Techcombank"><img src="assets/logos/techcombank.png" alt="Techcombank" class="h-12 w-auto max-w-full object-contain mx-auto" loading="lazy" /></div>
@@ -1435,11 +1413,11 @@
       const viewOf = (id) => window.DBL_VIEWS[id] || document.getElementById(id)?.dataset.view;
       const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-      const paintTabs = () => {
+      const paintTabs = (behavior) => {
         const i = tabs.findIndex(t => t.hash === '#' + root.dataset.v);
         tabs.forEach((t, k) => k === i ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current'));
         const cur = tabs[i], next = tabs[(i + 1) % tabs.length];
-        tabBar.scrollTo({ left: cur.offsetLeft - (tabBar.clientWidth - cur.offsetWidth) / 2, behavior: 'smooth' });
+        tabBar.scrollTo({ left: cur.offsetLeft - (tabBar.clientWidth - cur.offsetWidth) / 2, behavior: behavior || 'smooth' });
         document.getElementById('next-tab').href = next.hash;
         document.getElementById('next-label').textContent = next.textContent;
         document.title = i ? `${cur.textContent} | Đại Bách Lâm` : siteTitle;
@@ -1464,7 +1442,7 @@
         if (show(a.getAttribute('href').slice(1), true)) e.preventDefault();
       });
       window.addEventListener('popstate', () => show(location.hash.slice(1) || 'trang-chu', false));
-      paintTabs();
+      paintTabs('instant');
       /* Chờ ảnh và CSS xong mới cuộn tới mục được dẫn link, nếu không sẽ dừng sai chỗ */
       if (location.hash) window.addEventListener('load', () => setTimeout(() => scrollToId(location.hash.slice(1), 'instant'), 60));
 
