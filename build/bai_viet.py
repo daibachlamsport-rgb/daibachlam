@@ -13,20 +13,29 @@ BAI = [
     dict(slug='thong-bao-nghi-tet-duong-lich-2027', ngay='2026-12-26', nhom='Thông báo', anh='assets/thong-bao-nghi-tet-duong-lich-2027.jpg',
          tieude='Thông báo lịch nghỉ Tết Dương lịch năm 2027',
          mota='Đại Bách Lâm nghỉ Thứ Sáu 01/01/2027 và làm việc trở lại từ Thứ Bảy 02/01/2027.', noidung=ND.NGHI_TET),
-    dict(slug='dinh-huong-phat-trien-2027', ngay='2026-12-26', nhom='Doanh nghiệp', anh='assets/bia-2027.jpg',
-         tieude='Định hướng 2027 của Đại Bách Lâm: đi sâu vào những việc đang làm tốt',
-         mota='Bốn trọng tâm năm 2027: đồng hành với đại lý, phục vụ doanh nghiệp, ứng dụng AI vào việc thật và phát triển con người.', noidung=ND.DINH_HUONG_2027),
+    dict(slug='nhap-si-the-thao-chinh-hang', ngay='2026-12-26', nhom='Nhập sỉ', anh='assets/bia-nhap-si.jpg',
+         tieude='Nhập sỉ đồ thể thao chính hãng: 7 ưu điểm khi hợp tác với Đại Bách Lâm',
+         mota='Nguồn hàng Li-Ning, adidas, Nike, ASICS và nhiều thương hiệu khác, đủ hoá đơn, chiết khấu theo sản lượng, hỗ trợ bán đa kênh.', noidung=ND.NHAP_SI),
+    dict(slug='doi-tac-nhap-si-vua-hang-hieu-vanauthentic', ngay='2026-12-26', nhom='Nhập sỉ', anh='assets/bia-doi-tac.jpg',
+         tieude='Ai đang nhập hàng từ Đại Bách Lâm: Vua Hàng Hiệu, VanAuthentic và các đối tác',
+         mota='Ba mô hình bán lẻ đang hợp tác, nhu cầu của từng mô hình và cách bắt đầu phù hợp với anh chị.', noidung=ND.DOI_TAC_SI),
     dict(slug='kinh-doanh-ai-quan-ly-doanh-nghiep', ngay='2026-12-26', nhom='Ứng dụng', app='kinh-doanh-ai', tenapp='Kinh doanh AI',
          anh='../assets/ung-dung/bia-kinh-doanh.jpg',
          tieude='Kinh doanh AI: quản lý cả doanh nghiệp trên một ứng dụng',
          mota='Doanh số, dòng tiền, kho, khuyến mại, khiếu nại và kế toán về một nơi. AI phân tích, cảnh báo và chuẩn bị việc, giám đốc duyệt trên điện thoại.',
          logo='../assets/ung-dung/logo-bao-cao.svg', trangthai='Đang sử dụng', noidung=ND.KINH_DOANH),
+    dict(slug='nhap-si-cau-long-li-ning', ngay='2026-12-26', nhom='Nhập sỉ', anh='assets/bia-cau-long.jpg',
+         tieude='Nhập sỉ cầu lông Li-Ning chính hãng: nên bắt đầu với nhóm hàng nào',
+         mota='Vai trò của vợt, giày, quần áo, phụ kiện và cách lên đơn đầu tiên ít rủi ro tồn kho.', noidung=ND.SI_CAU_LONG),
+    dict(slug='chon-nguon-hang-the-thao-chinh-hang', ngay='2026-12-26', nhom='Nhập sỉ', anh='assets/bia-chon-nguon.jpg',
+         tieude='Chọn nguồn hàng thể thao chính hãng: 8 câu cần hỏi trước khi nhập',
+         mota='Tám câu hỏi, các dấu hiệu nên dừng lại và câu trả lời của Đại Bách Lâm.', noidung=ND.CHON_NGUON),
+    dict(slug='dinh-huong-phat-trien-2027', ngay='2026-12-26', nhom='Doanh nghiệp', anh='assets/bia-2027.jpg',
+         tieude='Định hướng 2027 của Đại Bách Lâm: đi sâu vào những việc đang làm tốt',
+         mota='Bốn trọng tâm năm 2027: đồng hành với đại lý, phục vụ doanh nghiệp, ứng dụng AI vào việc thật và phát triển con người.', noidung=ND.DINH_HUONG_2027),
     dict(slug='dong-phuc-qua-tang-the-thao-doanh-nghiep', ngay='2026-12-26', nhom='Doanh nghiệp', anh='assets/bia-dong-phuc.jpg',
          tieude='Đồng phục và quà tặng thể thao cho doanh nghiệp: chọn thế nào, đặt ra sao',
          mota='Ba nhu cầu thường gặp, quy trình năm bước và mẹo chốt size cho phòng nhân sự, mua sắm.', noidung=ND.DONG_PHUC),
-    dict(slug='nhap-si-the-thao-chinh-hang', ngay='2026-12-26', nhom='Đại lý', anh='assets/bia-dai-ly.jpg',
-         tieude='Hợp tác đại lý với Đại Bách Lâm: nhận được gì và bắt đầu từ đâu',
-         mota='Hình thức hợp tác, bốn bước bắt đầu và những điều nên chuẩn bị trước khi nhập hàng.', noidung=ND.DAI_LY),
     dict(slug='c-cut-dung-video-tren-dien-thoai', ngay='2026-12-26', nhom='Ứng dụng', app='c-cut', tenapp='C-Cut',
          anh='../assets/ung-dung/bia-c-cut-2.jpg',
          tieude='C-Cut: đưa việc dựng video về tay người hiểu sản phẩm nhất',
@@ -211,6 +220,8 @@ for b in BAI:
     anh = WEB + os.path.normpath(os.path.join('tin-tuc', b['anh'])).replace('\\', '/')
     ld = '  <script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'Article', 'headline': b['tieude'], 'image': [anh], 'datePublished': b['ngay'],
         'author': {'@type': 'Organization', 'name': 'Đại Bách Lâm', 'url': WEB}, 'publisher': {'@type': 'Organization', 'name': 'Công ty TNHH Đầu tư Thương mại Đại Bách Lâm', 'logo': {'@type': 'ImageObject', 'url': WEB + 'assets/brand/dbl-logo.png'}}}, ensure_ascii=False) + '</script>\n'
+    hoi = [q for x in b['noidung'] if isinstance(x, tuple) and x[0] == 'hoidap' for q in x[1]]
+    if hoi: ld += '  <script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': h, 'acceptedAnswer': {'@type': 'Answer', 'text': d}} for h, d in hoi]}, ensure_ascii=False) + '</script>\n'
     if b.get('video'):
         media = f'<div class="mx-auto max-w-[320px]"><video controls playsinline preload="none" poster="{b["poster"]}" width="720" height="1280" class="w-full h-auto rounded-2xl bg-navy"><source src="{b["video"]}" type="video/mp4" /></video><p class="mt-2 text-sm text-slate-600 text-center">Video 34 giây, giao diện và clip thật.</p></div>'
     else:
