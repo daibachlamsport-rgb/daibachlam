@@ -1,7 +1,8 @@
 """Dựng các bài viết, trang danh sách bài, thẻ tin ở trang chủ và sitemap.
-Thêm bài mới: thêm một mục vào đầu BAI rồi chạy  python build/bai_viet.py  và  sh build/css.sh
-Mỗi khối nội dung: '## tiêu đề' là mục, '- a | b' là danh sách, '> câu' là câu nhấn, còn lại là đoạn văn."""
-import html, json, os, re
+Nội dung bài nằm ở build/bai_noi_dung.py, thông tin bài (tiêu đề, ảnh, logo) ở danh sách BAI bên dưới.
+Sửa xong chạy  python build/bai_viet.py  rồi  sh build/css.sh"""
+import html, json, os, re, unicodedata
+import bai_noi_dung as ND
 
 GOC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 WEB = 'https://daibachlam.com.vn/'
@@ -11,73 +12,30 @@ MENU = [('trang-chu', 'Trang chủ'), ('giai-phap', 'Giải pháp'), ('cong-nghe
 BAI = [
     dict(slug='c-cut-dung-video-tren-dien-thoai', ngay='2026-12-26', nhom='Ứng dụng', app='c-cut', tenapp='C-Cut',
          anh='../assets/ung-dung/bia-c-cut.jpg',
-         tieude='C-Cut: nhân viên cửa hàng tự dựng video ngay trên điện thoại',
-         mota='Clip quay thô 37,7 giây còn 29,7 giây sau khi C-Cut bỏ đoạn thừa. Xem công cụ dựng video do Đại Bách Lâm tự phát triển.',
+         tieude='C-Cut: đưa việc dựng video về tay người hiểu sản phẩm nhất',
+         mota='Cắt đoạn thừa, chèn cảnh phụ, làm phụ đề và ảnh bìa ngay trên điện thoại với công cụ do Đại Bách Lâm phát triển.',
          video='../assets/ung-dung/c-cut-34s.mp4', poster='../assets/ung-dung/c-cut-poster.jpg',
-         noidung=['Bán giày, vợt trên mạng cần video mỗi ngày. Người hiểu sản phẩm nhất lại là nhân viên cửa hàng, không phải người dựng phim. C-Cut ra đời để họ quay xong là tự dựng được, ngay trên điện thoại.',
-                  '## Việc khó nằm ở khâu dựng',
-                  'Một clip nói trước máy quay thường có chỗ ngập ngừng, câu nói lại, vài giây im lặng. Cắt tay từng đoạn rồi gõ phụ đề từng chữ mới là phần mất thời gian.',
-                  '## C-Cut làm gì',
-                  '- Cắt thông minh: chuyển lời nói thành chữ, chia thành từng câu. Gạt công tắc để giữ hoặc bỏ. | Cảnh phụ: thả ảnh cận sản phẩm vào đúng lúc đang nói tới. | Phụ đề: chữ khớp lời, có sẵn kho phông tiếng Việt, sửa chính tả tại chỗ. | Ảnh bìa: chọn một khung hình, gõ tiêu đề, bấm một lần là xong.',
-                  '## Một ví dụ thật',
-                  'Trong video ở đầu bài, clip quay thô dài 37,7 giây. Sau khi C-Cut bỏ khoảng lặng và câu nói lại, bản đăng kênh còn 29,7 giây mà vẫn đủ ý.',
-                  '> Mỗi nhân viên là một nhà sáng tạo. Máy lo phần dựng, người lo phần hiểu sản phẩm.',
-                  '## Hợp với ai',
-                  'Cửa hàng, chuỗi bán lẻ và đội LIVE cần nhiều video ngắn mà không muốn phụ thuộc vào một người dựng. C-Cut mở trên trình duyệt nên cả đội dùng chung, không phải cài phần mềm nặng.']),
+         logo='../assets/ung-dung/logo-c-cut.png', trangthai='Đang sử dụng', noidung=ND.C_CUT),
     dict(slug='robot-ghim-live', ngay='2026-12-26', nhom='Ứng dụng', app='robot-ghim-live', tenapp='Robot ghim LIVE',
          anh='../assets/ung-dung/bia-robot.jpg',
-         tieude='Robot ghim LIVE: khách vừa hỏi, sản phẩm đã hiện trên màn hình',
-         mota='Tiện ích đọc bình luận và nghe host nói trong phiên LIVE TikTok để ghim đúng sản phẩm. Đại Bách Lâm đang thử nghiệm tại phòng LIVE của mình.',
-         noidung=['Phiên LIVE đông khách thì bình luận trôi rất nhanh. Host vừa giới thiệu sản phẩm, vừa đọc câu hỏi, vừa tìm món trong giỏ để ghim. Chậm vài giây là khách đã lướt đi.',
-                  '## Robot hiểu câu hỏi của khách',
-                  'Robot chạy ngay trên trình duyệt Chrome, đọc bình luận trong bảng điều khiển LIVE rồi tìm món phù hợp trong giỏ.',
-                  '- “Giày nào dưới 1 triệu”: lọc theo loại hàng và tầm giá, bỏ qua món đã hết. | “Hết size 42 rồi à”: hiện mẫu cùng loại, giá gần nhất để host giới thiệu thay. | “Ghim mã 17” do host nói: ghim đúng món số 17, không cần chạm chuột.',
-                  '## Biết lúc nào nên im lặng',
-                  'Robot chỉ ghim khi chắc chắn. Câu không rõ hỏi món nào thì chuyển vào hàng chờ cho host. Robot không trả lời thay người, không gửi tin nhắn cho khách và không ghi âm. Host tự ghim món nào thì robot giữ nguyên món đó.',
-                  '> Host tập trung nói chuyện với khách. Việc tìm và ghim để robot lo.',
-                  '## Đang ở giai đoạn nào',
-                  'Robot đang được thử nghiệm trong các phiên LIVE TikTok của chính Đại Bách Lâm. Mỗi lần host sửa một lần ghim chưa đúng, robot ghi lại để người quản lý duyệt và bổ sung cho bản sau.']),
+         tieude='Robot ghim LIVE: hiểu câu hỏi của khách, ghim đúng sản phẩm',
+         mota='Cách robot đọc bình luận, nghe giọng người dẫn và gợi ý mẫu thay thế trong phiên LIVE TikTok, kèm giao diện thật và những giới hạn cần biết.',
+         logo='../assets/ung-dung/logo-robot.png', trangthai='Đang thử nghiệm', noidung=ND.ROBOT),
     dict(slug='quan-ly-live-tiktok-shop', ngay='2026-12-26', nhom='Ứng dụng', app='quan-ly-live', tenapp='Quản lý LIVE',
          anh='../assets/ung-dung/bia-live.jpg',
-         tieude='Xếp ca LIVE không còn trùng người: cách đội TikTok Shop làm việc',
-         mota='Lịch ca, kết quả từng phiên và đánh giá host nằm chung một ứng dụng. Trùng giờ hay thiếu người là báo ngay khi xếp lịch.',
-         noidung=['Đội LIVE nhiều kênh, nhiều ca, nhiều host. Xếp lịch bằng bảng tính thì dễ trùng người, còn muốn biết ca nào hiệu quả lại phải cộng tay từ nhiều nguồn.',
-                  '## Xếp lịch là thấy lỗi',
-                  'Lịch tuần hiện thành bảng ngày và khung giờ của từng kênh. Chọn host vào ô, ứng dụng báo ngay nếu một người bị xếp hai nơi cùng giờ, ca nào chưa có người và ai chưa có ca trong tuần.',
-                  '## Biết ca nào thật sự hiệu quả',
-                  'Lịch được ghép với phiên LIVE đã diễn ra. Doanh số dùng để đánh giá là số còn lại sau khi trừ đơn huỷ, giao không thành và trả hàng, nên ca nhiều đơn huỷ không còn trông đẹp hơn thực tế.',
-                  '- Xem kết quả theo kênh, khung giờ, ngày trong tuần và từng host. | Hai host nối ca trong một phiên thì kết quả được tách cho từng người. | Tra tồn kho theo mã và size ngay khi đang LIVE.',
-                  '## Ai thấy phần người đó',
-                  'Host mở điện thoại là thấy ca của mình, kết quả của mình và mẫu bán chạy. Quản lý thấy toàn đội. Quyền xem được kiểm tra ở máy chủ, không chỉ ẩn nút trên màn hình.',
-                  '> Lịch rõ ràng, số liệu công bằng thì cả đội dễ nói chuyện với nhau hơn.']),
+         tieude='Quản lý LIVE nhiều kênh: từ lịch ca đến doanh số thực tế',
+         mota='Phát hiện lỗi ngay khi xếp lịch, đo kết quả sau huỷ và hoàn, phân quyền rõ cho từng vai trò.',
+         logo='../assets/ung-dung/logo-live.svg', trangthai='Đang sử dụng', noidung=ND.LIVE),
     dict(slug='ton-kho-lech-giua-cac-kenh', ngay='2026-12-26', nhom='Đại lý', app='ton-kho', tenapp='Đồng bộ tồn kho',
          anh='../assets/ung-dung/bia-ton-kho.jpg',
-         tieude='Tồn kho lệch giữa các kênh: vì sao và xử lý thế nào',
-         mota='Bán trên website, TikTok Shop, Shopee và cửa hàng cùng lúc rất dễ bán vượt tồn. Kinh nghiệm xử lý từ hệ thống của Đại Bách Lâm.',
-         noidung=['Đôi giày cuối cùng vừa bán ở cửa hàng, vài phút sau có khách đặt đúng đôi đó trên mạng. Shop phải huỷ đơn, khách mất lòng tin, gian hàng bị ảnh hưởng. Chuyện này xảy ra với hầu hết shop bán nhiều kênh.',
-                  '## Nguyên nhân thường gặp',
-                  '- Mỗi kênh giữ một con số tồn riêng, sửa bằng tay. | Cùng một sản phẩm nhưng mã đặt khác nhau ở từng nơi. | Tồn của nhà cung cấp gửi bằng file, tới lúc cập nhật thì đã cũ.',
-                  '## Cách chúng tôi làm',
-                  'Trước hết là một nguồn tồn kho duy nhất. Các kênh chỉ nhận số từ nguồn đó, không ai sửa riêng trên từng kênh nữa.',
-                  'Tiếp theo là một mã duy nhất cho từng size, từng màu, giống nhau ở mọi nơi. Bước này tốn công nhất nhưng thiếu nó thì phần sau không chạy được.',
-                  'Cuối cùng là để máy tính lại và cập nhật tự động trong ngày. Máy so với số đang hiện trên kênh rồi chỉ sửa chỗ lệch, luôn giữ lại một phần tồn an toàn cho cửa hàng.',
-                  '> Thiếu dữ liệu mới thì không vội đổi số. Quy tắc nhỏ này tránh được nhiều lần báo hết hàng oan.',
-                  '## Bắt đầu từ đâu',
-                  'Hãy lấy 20 mã bán chạy nhất, đối chiếu mã và tồn trên mọi kênh. Nếu đã lệch ở 20 mã này, nên làm lại nguồn tồn kho trước khi mở thêm kênh mới.']),
+         tieude='Tồn kho lệch giữa các kênh: nguyên nhân và cách xử lý',
+         mota='Ba nguyên tắc nền tảng, các quy tắc an toàn khi tự động hoá và cách tự kiểm tra trong một buổi.',
+         logo='../assets/ung-dung/logo-ton-kho.svg', trangthai='Đang sử dụng', noidung=ND.TON),
     dict(slug='tro-ly-ai-theo-phong-ban', ngay='2026-12-26', nhom='Ứng dụng', app='tro-ly-ai', tenapp='Trợ lý AI theo phòng ban',
          anh='../assets/ung-dung/bia-ai.jpg',
-         tieude='Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào không',
-         mota='Đại Bách Lâm giao cho AI phần việc lặp lại như tổng hợp số liệu, soạn nháp và nhắc việc. Con người giữ quyền quyết định.',
-         noidung=['Nhiều doanh nghiệp bắt đầu với AI bằng một ô chat rồi dừng lại ở đó. Chúng tôi đi hướng khác: mỗi phòng ban có một trợ lý riêng, làm đúng quy trình của phòng đó và có lịch làm việc hằng ngày.',
-                  '## Việc giao cho AI',
-                  '- Tổng hợp số liệu các kênh mỗi sáng, trước giờ họp. | Soát đơn trễ, đơn huỷ và mẫu sắp hết hàng. | Theo dõi chiến dịch quảng cáo và báo khi có dấu hiệu bất thường. | Soạn nháp kịch bản, bài viết và câu trả lời khách theo mẫu đã duyệt.',
-                  '## Việc con người giữ lại',
-                  'Tăng ngân sách, đổi giá, chốt chương trình khuyến mại hay xử lý khiếu nại khó đều phải có người duyệt. Trợ lý trình phương án kèm lý do, người phụ trách bấm đồng ý hoặc yêu cầu làm lại.',
-                  '> AI làm nhanh phần lặp lại. Trách nhiệm vẫn thuộc về con người.',
-                  '## Bài học khi triển khai',
-                  'Viết quy trình trước, giao AI sau. Việc chưa có quy trình rõ thì AI cũng làm lộn xộn.',
-                  'Thống nhất một bộ chỉ số. Hai phòng tính doanh số theo hai cách thì trợ lý nào cũng trả lời khác nhau.',
-                  'Bắt đầu từ một việc nhỏ, lặp lại mỗi ngày và dễ kiểm tra. Báo cáo buổi sáng là điểm khởi đầu tốt.']),
+         tieude='Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào con người giữ',
+         mota='Ranh giới quyền hạn, bốn bài học và lộ trình triển khai từ kinh nghiệm thực tế tại Đại Bách Lâm.',
+         logo='../assets/ung-dung/logo-ai.svg', trangthai='Đang sử dụng', noidung=ND.AI),
     dict(slug='dai-ly-xuat-sac-nhat-2026-li-ning', ngay='2026-12-26', nhom='Thành tựu', san=True,
          anh='assets/pq2026-vinh-danh-dai-ly-xuat-sac.jpg',
          tieude='Đại Bách Lâm là một trong hai Đại lý xuất sắc nhất năm 2026 ngành hàng cầu lông Li-Ning Việt Nam',
@@ -91,13 +49,24 @@ STYLE = '''    .display, h1, .prose-vn h2 { font-family: 'Saira', 'Be Vietnam Pr
     .prose-vn h2 { margin-top: 2.4rem; font-size: 1.5rem; line-height: 1.3; color: #170A0C; }
     .prose-vn ul { margin-top: 1rem; padding-left: 1.25rem; list-style: disc; color: #3F3336; line-height: 1.75; max-width: 70ch; } .prose-vn li { margin-top: .5rem; } .prose-vn li::marker { color: #B4000C; }
     .prose-vn blockquote { margin: 1.8rem 0; padding-left: 1.2rem; border-left: 5px solid #F0BC3F; font: italic 700 1.3rem/1.5 'Saira', sans-serif; color: #170A0C; max-width: 34ch; text-wrap: balance; }
-    h3 { text-wrap: balance; } p, li { text-wrap: pretty; }'''
+    h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
+    .prose-vn h2 { scroll-margin-top: 8rem; } .prose-vn h3 { margin-top: 1.6rem; font-weight: 700; font-size: 1.12rem; color: #170A0C; } .prose-vn h3 + p { margin-top: .4rem; }
+    .prose-vn > p:first-child { margin-top: 0; font-size: 1.18rem; line-height: 1.8; color: #170A0C; }
+    .nhanh { margin-top: 1.8rem; border-top: 3px solid #B4000C; background: #fff; } .nhanh div { display: grid; gap: .1rem 1.5rem; padding: .8rem 1.1rem; border-bottom: 1px solid #E6DDDE; } .nhanh dt { font-weight: 700; color: #B4000C; } .nhanh dd { color: #3F3336; line-height: 1.6; } @media (min-width: 640px) { .nhanh div { grid-template-columns: 9rem 1fr; } }
+    .prose-vn .mucluc { margin-top: 1.6rem; padding: 1.1rem 1.2rem; background: #F4EEEE; } .mucluc ol { margin-top: .5rem; padding-left: 1.3rem; list-style: decimal; } @media (min-width: 640px) { .mucluc ol { columns: 2; column-gap: 2.5rem; } } .prose-vn .mucluc li { margin: 0; padding: .3rem 0; break-inside: avoid; line-height: 1.5; } .mucluc a:hover { color: #B4000C; text-decoration: underline; }
+    .prose-vn figure { margin-top: 1.6rem; } .prose-vn figure img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #E6DDDE; } figcaption { margin-top: .6rem; font-size: .9rem; line-height: 1.55; color: #6A595C; }
+    .bang { margin-top: 1.4rem; overflow-x: auto; background: #fff; border: 1px solid #E6DDDE; border-radius: 8px; } .bang table { width: 100%; border-collapse: collapse; font-size: .97rem; line-height: 1.55; } .bang th, .bang td { padding: .75rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid #EFE8E8; } .bang thead th { background: #170A0C; color: #fff; font-weight: 700; } .bang tbody th { font-weight: 600; color: #170A0C; width: 34%; } .bang tbody tr:last-child > * { border-bottom: 0; } .bang td { color: #3F3336; }
+    @media (max-width: 639px) { .bang th, .bang td { padding: .65rem .75rem; } .rong thead { display: none; } .rong tr { display: block; padding: .8rem 1rem; border-bottom: 1px solid #E6DDDE; } .bang .rong tr > * { display: block; width: auto; padding: 0; border: 0; } .rong td { margin-top: .4rem; } .rong td::before { content: attr(data-cot) ': '; color: #B4000C; font-weight: 600; } }
+    .buoc { margin-top: 1.4rem; counter-reset: b; max-width: 70ch; } .prose-vn .buoc li { counter-increment: b; position: relative; margin: 0; padding: 0 0 1.3rem 3.4rem; } .buoc li::before { content: counter(b); position: absolute; left: 0; top: 0; width: 2.2rem; height: 2.2rem; display: grid; place-items: center; background: #B4000C; color: #fff; font: italic 800 1.1rem 'Saira', sans-serif; } .buoc li:not(:last-child)::after { content: ''; position: absolute; left: 1.05rem; top: 2.5rem; bottom: .3rem; width: 2px; background: #E6DDDE; } .buoc strong { display: block; padding-top: .3rem; font-size: 1.08rem; color: #170A0C; } .prose-vn .buoc p { margin-top: .3rem; line-height: 1.75; }
+    .anhs { margin-top: 1.4rem; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(170px, 1fr); gap: 1rem; overflow-x: auto; padding-bottom: .5rem; } .prose-vn .anhs figure { margin: 0; }
+    .hoidap { margin-top: 1rem; border-top: 1px solid #E6DDDE; } .hoidap details { border-bottom: 1px solid #E6DDDE; } .hoidap summary { padding: 1rem 0; font-weight: 700; color: #170A0C; cursor: pointer; } .hoidap summary:hover { color: #B4000C; } .prose-vn .hoidap p { margin: 0 0 1.1rem; }
+    .logo-app { width: 72px; height: 72px; border-radius: 22%; }'''
 
 NAV_CSS = '''    /* menu bài viết */
     .mn { display: flex; overflow-x: auto; scrollbar-width: none; } .mn::-webkit-scrollbar { display: none; }
     .mn a { flex: none; padding: .75rem .85rem; font-size: .9rem; font-weight: 600; color: #3B2A2D; white-space: nowrap; } .mn a:hover { color: #B4000C; } .mn a[aria-current] { color: #B4000C; box-shadow: inset 0 -3px #B4000C; }
     .bai { display: flex; flex-direction: column; background: #fff; border: 1px solid #E6DDDE; border-radius: 8px; overflow: hidden; transition: border-color .2s; } .bai:hover { border-color: #B4000C; }
-    .bai img { width: 100%; aspect-ratio: 16/9; object-fit: cover; } .bai > div { padding: 1.1rem 1.2rem 1.3rem; } .bai small { color: #B4000C; font-weight: 700; font-size: .82rem; } .bai h3 { margin-top: .3rem; font-weight: 700; font-size: 1.08rem; line-height: 1.45; color: #170A0C; } .bai:hover h3 { color: #B4000C; } .bai p { margin-top: .5rem; font-size: .93rem; line-height: 1.6; color: #5B4B4E; }'''
+    .bai img { width: 100%; aspect-ratio: 16/9; object-fit: cover; } .bai > div { padding: 1.1rem 1.2rem 1.3rem; } .bai .lg { display: inline-block; width: 36px; height: 36px; aspect-ratio: 1; border-radius: 22%; margin-right: .6rem; vertical-align: middle; } .bai small { color: #B4000C; font-weight: 700; font-size: .82rem; } .bai h3 { margin-top: .3rem; font-weight: 700; font-size: 1.08rem; line-height: 1.45; color: #170A0C; } .bai:hover h3 { color: #B4000C; } .bai p { margin-top: .5rem; font-size: .93rem; line-height: 1.6; color: #5B4B4E; }'''
 
 e = html.escape
 ngayvn = lambda d: '/'.join(reversed(d.split('-')))
@@ -119,8 +88,10 @@ def header(goc='../'):
 
 def the(b, goc_tin='', goc_anh=''):
     """goc_tin: đường tới thư mục tin-tuc; goc_anh: tiền tố ảnh tính từ thư mục tin-tuc."""
-    anh = os.path.normpath(os.path.join('tin-tuc', b['anh'])).replace('\\', '/') if goc_tin == 'tin-tuc/' else b['anh']
-    return f'''<a class="bai" href="{goc_tin}{b['slug']}.html"><img src="{anh}" alt="" width="1200" height="675" loading="lazy" /><div><small>{b['nhom']}</small><h3>{e(b['tieude'])}</h3><p>{e(b['mota'])}</p></div></a>'''
+    duong = lambda p: os.path.normpath(os.path.join('tin-tuc', p)).replace('\\', '/') if goc_tin == 'tin-tuc/' else p
+    anh = duong(b['anh'])
+    lg = f'<img class="lg" src="{duong(b["logo"])}" alt="" width="36" height="36" loading="lazy" />' if b.get('logo') else ''
+    return f'''<a class="bai" href="{goc_tin}{b['slug']}.html"><img src="{anh}" alt="" width="1200" height="675" loading="lazy" /><div>{lg}<small>{b.get('tenapp') or b['nhom']}</small><h3>{e(b['tieude'])}</h3><p>{e(b['mota'])}</p></div></a>'''
 
 
 def lienquan(b):
@@ -172,15 +143,43 @@ def trang(tieude, mota, url, anh, than, ld=''):
 '''
 
 
+def neo(t):
+    t = unicodedata.normalize('NFD', t.lower().replace('đ', 'd'))
+    return re.sub(r'[^a-z0-9]+', '-', ''.join(c for c in t if not unicodedata.combining(c))).strip('-')
+
+
 def khoi(x):
-    if x.startswith('## '): return f'<h2>{e(x[3:])}</h2>'
+    if isinstance(x, tuple): return KHOI[x[0]](*x[1:])
+    if x.startswith('### '): return f'<h3>{e(x[4:])}</h3>'
+    if x.startswith('## '): return f'<h2 id="{neo(x[3:])}">{e(x[3:])}</h2>'
     if x.startswith('> '): return f'<blockquote>{e(x[2:])}</blockquote>'
     if x.startswith('- '):
         def li(s):
-            m = re.match(r'([^:“”]{2,30}|“[^”]+”[^:]{0,20}): (.*)', s)
+            m = re.match(r'([^:“”.]{2,34}): (.*)', s)
             return f'<li><strong>{e(m[1])}:</strong> {e(m[2])}</li>' if m else f'<li>{e(s)}</li>'
         return '<ul>' + ''.join(li(s.strip()) for s in x[2:].split(' | ')) + '</ul>'
     return f'<p>{e(x)}</p>'
+
+
+def bang(cot, dong):
+    rong = ' class="rong"' if len(cot) > 2 and max(len(o) for d in dong for o in d[1:]) > 24 else ''
+    return (f'<div class="bang" tabindex="0" role="region" aria-label="Bảng {e(cot[0])}"><table{rong}><thead><tr>' + ''.join(f'<th scope="col">{e(c)}</th>' for c in cot) + '</tr></thead><tbody>'
+            + ''.join('<tr>' + f'<th scope="row">{e(d[0])}</th>' + ''.join(f'<td data-cot="{e(c)}">{e(o)}</td>' for c, o in zip(cot[1:], d[1:])) + '</tr>' for d in dong) + '</tbody></table></div>')
+
+
+KHOI = {
+    'nhanh': lambda ds: '<dl class="nhanh">' + ''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in ds) + '</dl>',
+    'hinh': lambda f, w, h, alt, chu: f'<figure><a href="{ND.U}{f}" aria-label="Mở ảnh lớn"><img src="{ND.U}{f}" alt="{e(alt)}" width="{w}" height="{h}" loading="lazy" /></a><figcaption>{e(chu)}</figcaption></figure>',
+    'bang': bang,
+    'buoc': lambda ds: '<ol class="buoc">' + ''.join(f'<li><strong>{e(a)}</strong><p>{e(b)}</p></li>' for a, b in ds) + '</ol>',
+    'anhs': lambda ds: '<div class="anhs" tabindex="0" role="region" aria-label="Ảnh giao diện, vuốt ngang để xem">' + ''.join(f'<figure><img src="{ND.U}{f}" alt="{e(c)}" width="520" height="1126" loading="lazy" /><figcaption>{e(c)}</figcaption></figure>' for f, c in ds) + '</div>',
+    'hoidap': lambda ds: '<h2 id="cau-hoi-thuong-gap">Câu hỏi thường gặp</h2><div class="hoidap">' + ''.join(f'<details><summary>{e(h)}</summary><p>{e(d)}</p></details>' for h, d in ds) + '</div>',
+}
+
+
+def mucluc(nd):
+    m = [x[3:] for x in nd if isinstance(x, str) and x.startswith('## ')] + ['Câu hỏi thường gặp']
+    return '<nav class="mucluc" aria-label="Nội dung bài"><b>Nội dung bài</b><ol>' + ''.join(f'<li><a href="#{neo(t)}">{e(t)}</a></li>' for t in m) + '</ol></nav>'
 
 
 def doc(p): return open(os.path.join(GOC, p), encoding='utf-8').read()
@@ -202,18 +201,20 @@ for b in BAI:
     if b.get('video'):
         media = f'<div class="mx-auto max-w-[320px]"><video controls playsinline preload="none" poster="{b["poster"]}" width="720" height="1280" class="w-full h-auto rounded-2xl bg-navy"><source src="{b["video"]}" type="video/mp4" /></video><p class="mt-2 text-sm text-slate-600 text-center">Video 34 giây, giao diện và clip thật.</p></div>'
     else:
-        media = f'<img src="{b["anh"]}" alt="Bản dùng thử {e(b["tenapp"])} trên website Đại Bách Lâm, dữ liệu mẫu" width="1200" height="675" class="w-full h-auto rounded-2xl border border-slate-200" />'
+        media = f'<img src="{b["anh"]}" alt="{e(b["tenapp"])}" width="1200" height="675" class="w-full h-auto rounded-2xl border border-slate-200" />'
     than = f'''  <section class="bg-navy text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-10 pb-10">
       <nav class="text-sm text-slate-300" aria-label="Đường dẫn"><a href="../" class="underline underline-offset-4 hover:text-white">Trang chủ</a> / <a href="./" class="underline underline-offset-4 hover:text-white">Tin tức</a> / {b['nhom']}</nav>
-      <h1 class="mt-5 font-extrabold text-3xl sm:text-4xl">{e(b['tieude'])}</h1>
+      <div class="mt-7 flex items-center gap-4"><img src="{b['logo']}" alt="Logo {e(b['tenapp'])}" width="72" height="72" class="logo-app" /><div><p class="font-bold text-lg">{e(b['tenapp'])}</p><p class="text-sm" style="color:#F0BC3F">{b['trangthai']}</p></div></div>
+      <h1 class="mt-6 font-extrabold text-3xl sm:text-4xl">{e(b['tieude'])}</h1>
+      <p class="mt-4 text-slate-300 leading-relaxed" style="max-width:62ch">{e(b['mota'])}</p>
       <p class="mt-4 text-slate-300 text-sm">Đại Bách Lâm, {ngayvn(b['ngay'])}</p>
     </div>
   </section>
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
     {media}
     <article class="prose-vn mt-8">
-      {(chr(10) + '      ').join(khoi(x) for x in b['noidung'])}
+      {(chr(10) + '      ').join([khoi(x) for x in b['noidung'][:2]] + [mucluc(b['noidung'])] + [khoi(x) for x in b['noidung'][2:]])}
     </article>
     <section class="mt-12 bg-brand text-white p-7 sm:p-9 rounded-2xl">
       <h2 class="display text-2xl">Tự tay dùng thử {e(b['tenapp'])}</h2>

@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào không | Đại Bách Lâm</title>
-  <meta name="description" content="Đại Bách Lâm giao cho AI phần việc lặp lại như tổng hợp số liệu, soạn nháp và nhắc việc. Con người giữ quyền quyết định." />
+  <title>Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào con người giữ | Đại Bách Lâm</title>
+  <meta name="description" content="Ranh giới quyền hạn, bốn bài học và lộ trình triển khai từ kinh nghiệm thực tế tại Đại Bách Lâm." />
   <meta name="theme-color" content="#B4000C" />
   <link rel="canonical" href="https://daibachlam.com.vn/tin-tuc/tro-ly-ai-theo-phong-ban.html" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://daibachlam.com.vn/tin-tuc/tro-ly-ai-theo-phong-ban.html" />
-  <meta property="og:title" content="Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào không" />
-  <meta property="og:description" content="Đại Bách Lâm giao cho AI phần việc lặp lại như tổng hợp số liệu, soạn nháp và nhắc việc. Con người giữ quyền quyết định." />
+  <meta property="og:title" content="Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào con người giữ" />
+  <meta property="og:description" content="Ranh giới quyền hạn, bốn bài học và lộ trình triển khai từ kinh nghiệm thực tế tại Đại Bách Lâm." />
   <meta property="og:image" content="https://daibachlam.com.vn/assets/ung-dung/bia-ai.jpg" />
   <meta property="og:locale" content="vi_VN" />
   <link rel="icon" type="image/png" href="../assets/brand/dbl-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Saira:ital,wdth,wght@1,112.5,600..900&display=swap" rel="stylesheet" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào không", "image": ["https://daibachlam.com.vn/assets/ung-dung/bia-ai.jpg"], "datePublished": "2026-12-26", "author": {"@type": "Organization", "name": "Đại Bách Lâm", "url": "https://daibachlam.com.vn/"}, "publisher": {"@type": "Organization", "name": "Công ty TNHH Đầu tư Thương mại Đại Bách Lâm", "logo": {"@type": "ImageObject", "url": "https://daibachlam.com.vn/assets/brand/dbl-logo.png"}}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào con người giữ", "image": ["https://daibachlam.com.vn/assets/ung-dung/bia-ai.jpg"], "datePublished": "2026-12-26", "author": {"@type": "Organization", "name": "Đại Bách Lâm", "url": "https://daibachlam.com.vn/"}, "publisher": {"@type": "Organization", "name": "Công ty TNHH Đầu tư Thương mại Đại Bách Lâm", "logo": {"@type": "ImageObject", "url": "https://daibachlam.com.vn/assets/brand/dbl-logo.png"}}}</script>
   <style>
     .display, h1, .prose-vn h2 { font-family: 'Saira', 'Be Vietnam Pro', sans-serif; font-style: italic; font-weight: 800; text-wrap: balance; }
     h1 { line-height: 1.25 !important; }
@@ -27,11 +27,22 @@
     .prose-vn ul { margin-top: 1rem; padding-left: 1.25rem; list-style: disc; color: #3F3336; line-height: 1.75; max-width: 70ch; } .prose-vn li { margin-top: .5rem; } .prose-vn li::marker { color: #B4000C; }
     .prose-vn blockquote { margin: 1.8rem 0; padding-left: 1.2rem; border-left: 5px solid #F0BC3F; font: italic 700 1.3rem/1.5 'Saira', sans-serif; color: #170A0C; max-width: 34ch; text-wrap: balance; }
     h3 { text-wrap: balance; } p, li { text-wrap: pretty; }
+    .prose-vn h2 { scroll-margin-top: 8rem; } .prose-vn h3 { margin-top: 1.6rem; font-weight: 700; font-size: 1.12rem; color: #170A0C; } .prose-vn h3 + p { margin-top: .4rem; }
+    .prose-vn > p:first-child { margin-top: 0; font-size: 1.18rem; line-height: 1.8; color: #170A0C; }
+    .nhanh { margin-top: 1.8rem; border-top: 3px solid #B4000C; background: #fff; } .nhanh div { display: grid; gap: .1rem 1.5rem; padding: .8rem 1.1rem; border-bottom: 1px solid #E6DDDE; } .nhanh dt { font-weight: 700; color: #B4000C; } .nhanh dd { color: #3F3336; line-height: 1.6; } @media (min-width: 640px) { .nhanh div { grid-template-columns: 9rem 1fr; } }
+    .prose-vn .mucluc { margin-top: 1.6rem; padding: 1.1rem 1.2rem; background: #F4EEEE; } .mucluc ol { margin-top: .5rem; padding-left: 1.3rem; list-style: decimal; } @media (min-width: 640px) { .mucluc ol { columns: 2; column-gap: 2.5rem; } } .prose-vn .mucluc li { margin: 0; padding: .3rem 0; break-inside: avoid; line-height: 1.5; } .mucluc a:hover { color: #B4000C; text-decoration: underline; }
+    .prose-vn figure { margin-top: 1.6rem; } .prose-vn figure img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #E6DDDE; } figcaption { margin-top: .6rem; font-size: .9rem; line-height: 1.55; color: #6A595C; }
+    .bang { margin-top: 1.4rem; overflow-x: auto; background: #fff; border: 1px solid #E6DDDE; border-radius: 8px; } .bang table { width: 100%; border-collapse: collapse; font-size: .97rem; line-height: 1.55; } .bang th, .bang td { padding: .75rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid #EFE8E8; } .bang thead th { background: #170A0C; color: #fff; font-weight: 700; } .bang tbody th { font-weight: 600; color: #170A0C; width: 34%; } .bang tbody tr:last-child > * { border-bottom: 0; } .bang td { color: #3F3336; }
+    @media (max-width: 639px) { .bang th, .bang td { padding: .65rem .75rem; } .rong thead { display: none; } .rong tr { display: block; padding: .8rem 1rem; border-bottom: 1px solid #E6DDDE; } .bang .rong tr > * { display: block; width: auto; padding: 0; border: 0; } .rong td { margin-top: .4rem; } .rong td::before { content: attr(data-cot) ': '; color: #B4000C; font-weight: 600; } }
+    .buoc { margin-top: 1.4rem; counter-reset: b; max-width: 70ch; } .prose-vn .buoc li { counter-increment: b; position: relative; margin: 0; padding: 0 0 1.3rem 3.4rem; } .buoc li::before { content: counter(b); position: absolute; left: 0; top: 0; width: 2.2rem; height: 2.2rem; display: grid; place-items: center; background: #B4000C; color: #fff; font: italic 800 1.1rem 'Saira', sans-serif; } .buoc li:not(:last-child)::after { content: ''; position: absolute; left: 1.05rem; top: 2.5rem; bottom: .3rem; width: 2px; background: #E6DDDE; } .buoc strong { display: block; padding-top: .3rem; font-size: 1.08rem; color: #170A0C; } .prose-vn .buoc p { margin-top: .3rem; line-height: 1.75; }
+    .anhs { margin-top: 1.4rem; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(170px, 1fr); gap: 1rem; overflow-x: auto; padding-bottom: .5rem; } .prose-vn .anhs figure { margin: 0; }
+    .hoidap { margin-top: 1rem; border-top: 1px solid #E6DDDE; } .hoidap details { border-bottom: 1px solid #E6DDDE; } .hoidap summary { padding: 1rem 0; font-weight: 700; color: #170A0C; cursor: pointer; } .hoidap summary:hover { color: #B4000C; } .prose-vn .hoidap p { margin: 0 0 1.1rem; }
+    .logo-app { width: 72px; height: 72px; border-radius: 22%; }
     /* menu bài viết */
     .mn { display: flex; overflow-x: auto; scrollbar-width: none; } .mn::-webkit-scrollbar { display: none; }
     .mn a { flex: none; padding: .75rem .85rem; font-size: .9rem; font-weight: 600; color: #3B2A2D; white-space: nowrap; } .mn a:hover { color: #B4000C; } .mn a[aria-current] { color: #B4000C; box-shadow: inset 0 -3px #B4000C; }
     .bai { display: flex; flex-direction: column; background: #fff; border: 1px solid #E6DDDE; border-radius: 8px; overflow: hidden; transition: border-color .2s; } .bai:hover { border-color: #B4000C; }
-    .bai img { width: 100%; aspect-ratio: 16/9; object-fit: cover; } .bai > div { padding: 1.1rem 1.2rem 1.3rem; } .bai small { color: #B4000C; font-weight: 700; font-size: .82rem; } .bai h3 { margin-top: .3rem; font-weight: 700; font-size: 1.08rem; line-height: 1.45; color: #170A0C; } .bai:hover h3 { color: #B4000C; } .bai p { margin-top: .5rem; font-size: .93rem; line-height: 1.6; color: #5B4B4E; }
+    .bai img { width: 100%; aspect-ratio: 16/9; object-fit: cover; } .bai > div { padding: 1.1rem 1.2rem 1.3rem; } .bai .lg { display: inline-block; width: 36px; height: 36px; aspect-ratio: 1; border-radius: 22%; margin-right: .6rem; vertical-align: middle; } .bai small { color: #B4000C; font-weight: 700; font-size: .82rem; } .bai h3 { margin-top: .3rem; font-weight: 700; font-size: 1.08rem; line-height: 1.45; color: #170A0C; } .bai:hover h3 { color: #B4000C; } .bai p { margin-top: .5rem; font-size: .93rem; line-height: 1.6; color: #5B4B4E; }
   </style>
   <link rel="stylesheet" href="../assets/css/bai-viet.css" />
 </head>
@@ -49,23 +60,40 @@
   <section class="bg-navy text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-10 pb-10">
       <nav class="text-sm text-slate-300" aria-label="Đường dẫn"><a href="../" class="underline underline-offset-4 hover:text-white">Trang chủ</a> / <a href="./" class="underline underline-offset-4 hover:text-white">Tin tức</a> / Ứng dụng</nav>
-      <h1 class="mt-5 font-extrabold text-3xl sm:text-4xl">Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào không</h1>
+      <div class="mt-7 flex items-center gap-4"><img src="../assets/ung-dung/logo-ai.svg" alt="Logo Trợ lý AI theo phòng ban" width="72" height="72" class="logo-app" /><div><p class="font-bold text-lg">Trợ lý AI theo phòng ban</p><p class="text-sm" style="color:#F0BC3F">Đang sử dụng</p></div></div>
+      <h1 class="mt-6 font-extrabold text-3xl sm:text-4xl">Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào con người giữ</h1>
+      <p class="mt-4 text-slate-300 leading-relaxed" style="max-width:62ch">Ranh giới quyền hạn, bốn bài học và lộ trình triển khai từ kinh nghiệm thực tế tại Đại Bách Lâm.</p>
       <p class="mt-4 text-slate-300 text-sm">Đại Bách Lâm, 26/12/2026</p>
     </div>
   </section>
   <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10">
-    <img src="../assets/ung-dung/bia-ai.jpg" alt="Bản dùng thử Trợ lý AI theo phòng ban trên website Đại Bách Lâm, dữ liệu mẫu" width="1200" height="675" class="w-full h-auto rounded-2xl border border-slate-200" />
+    <img src="../assets/ung-dung/bia-ai.jpg" alt="Trợ lý AI theo phòng ban" width="1200" height="675" class="w-full h-auto rounded-2xl border border-slate-200" />
     <article class="prose-vn mt-8">
-      <p>Nhiều doanh nghiệp bắt đầu với AI bằng một ô chat rồi dừng lại ở đó. Chúng tôi đi hướng khác: mỗi phòng ban có một trợ lý riêng, làm đúng quy trình của phòng đó và có lịch làm việc hằng ngày.</p>
-      <h2>Việc giao cho AI</h2>
-      <ul><li>Tổng hợp số liệu các kênh mỗi sáng, trước giờ họp.</li><li>Soát đơn trễ, đơn huỷ và mẫu sắp hết hàng.</li><li>Theo dõi chiến dịch quảng cáo và báo khi có dấu hiệu bất thường.</li><li>Soạn nháp kịch bản, bài viết và câu trả lời khách theo mẫu đã duyệt.</li></ul>
-      <h2>Việc con người giữ lại</h2>
-      <p>Tăng ngân sách, đổi giá, chốt chương trình khuyến mại hay xử lý khiếu nại khó đều phải có người duyệt. Trợ lý trình phương án kèm lý do, người phụ trách bấm đồng ý hoặc yêu cầu làm lại.</p>
+      <p>Nhiều doanh nghiệp bắt đầu với AI bằng một ô trò chuyện: ai cần thì hỏi, xong thì đóng lại. Cách đó hữu ích cho từng cá nhân nhưng khó thay đổi cách cả công ty vận hành. Đại Bách Lâm chọn hướng khác: mỗi phòng ban có một trợ lý AI riêng, làm theo quy trình của phòng đó, có lịch làm việc và có người chịu trách nhiệm.</p>
+      <dl class="nhanh"><div><dt>Mô hình</dt><dd>Trợ lý AI theo phòng ban, có quy trình và giới hạn quyền</dd></div><div><dt>Phạm vi</dt><dd>Kinh doanh, vận hành, quảng cáo, marketing, chăm sóc khách, tài chính</dd></div><div><dt>Nguyên tắc</dt><dd>AI chuẩn bị, con người quyết định</dd></div><div><dt>Trạng thái</dt><dd>Đại Bách Lâm đang sử dụng</dd></div></dl>
+      <nav class="mucluc" aria-label="Nội dung bài"><b>Nội dung bài</b><ol><li><a href="#ranh-gioi-giua-ai-va-con-nguoi">Ranh giới giữa AI và con người</a></li><li><a href="#tro-ly-cua-tung-phong-lam-gi">Trợ lý của từng phòng làm gì</a></li><li><a href="#mot-viec-di-qua-he-thong-nhu-the-nao">Một việc đi qua hệ thống như thế nào</a></li><li><a href="#bon-bai-hoc-khi-trien-khai">Bốn bài học khi triển khai</a></li><li><a href="#lo-trinh-goi-y-cho-doanh-nghiep">Lộ trình gợi ý cho doanh nghiệp</a></li><li><a href="#cau-hoi-thuong-gap">Câu hỏi thường gặp</a></li></ol></nav>
+      <h2 id="ranh-gioi-giua-ai-va-con-nguoi">Ranh giới giữa AI và con người</h2>
+      <p>Trước khi hỏi AI làm được gì, chúng tôi hỏi việc nào nên giao. Hai tiêu chí để phân loại: việc có lặp lại không, và nếu làm sai thì có sửa được không.</p>
+      <div class="bang" tabindex="0" role="region" aria-label="Bảng Nhóm việc"><table class="rong"><thead><tr><th scope="col">Nhóm việc</th><th scope="col">Ví dụ</th><th scope="col">Ai quyết định</th></tr></thead><tbody><tr><th scope="row">Lặp lại, dễ kiểm tra</th><td data-cot="Ví dụ">Tổng hợp doanh số, soát đơn trễ, tìm mẫu sắp hết</td><td data-cot="Ai quyết định">AI làm, người xem kết quả</td></tr><tr><th scope="row">Cần sáng tạo, sửa được</th><td data-cot="Ví dụ">Kịch bản video, bài viết, câu trả lời theo mẫu</td><td data-cot="Ai quyết định">AI soạn nháp, người sửa và duyệt</td></tr><tr><th scope="row">Liên quan tiền, giá, uy tín</th><td data-cot="Ví dụ">Tăng ngân sách, đổi giá, chương trình khuyến mại</td><td data-cot="Ai quyết định">AI trình phương án, người duyệt mới thực hiện</td></tr><tr><th scope="row">Cần thấu hiểu và chịu trách nhiệm</th><td data-cot="Ví dụ">Khiếu nại khó, tuyển dụng, đánh giá nhân sự</td><td data-cot="Ai quyết định">Con người</td></tr></tbody></table></div>
+      <h2 id="tro-ly-cua-tung-phong-lam-gi">Trợ lý của từng phòng làm gì</h2>
+      <div class="bang" tabindex="0" role="region" aria-label="Bảng Phòng"><table><thead><tr><th scope="col">Phòng</th><th scope="col">Việc của trợ lý</th></tr></thead><tbody><tr><th scope="row">Kinh doanh</th><td data-cot="Việc của trợ lý">Gom doanh số các kênh, so với chỉ tiêu, chỉ ra kênh đang chậm</td></tr><tr><th scope="row">Vận hành, kho</th><td data-cot="Việc của trợ lý">Soát đơn trễ, đơn huỷ, đơn hoàn; lập danh sách đề xuất nhập hàng</td></tr><tr><th scope="row">Quảng cáo</th><td data-cot="Việc của trợ lý">Theo dõi từng chiến dịch, tính cả đơn huỷ; báo khi chi phí tăng mà không ra đơn</td></tr><tr><th scope="row">Marketing</th><td data-cot="Việc của trợ lý">Gợi ý sản phẩm nên quay, soạn nháp kịch bản và bài viết</td></tr><tr><th scope="row">Chăm sóc khách</th><td data-cot="Việc của trợ lý">Gom bình luận, đánh giá chưa trả lời; soạn câu trả lời theo mẫu đã duyệt</td></tr><tr><th scope="row">Tài chính</th><td data-cot="Việc của trợ lý">Tổng hợp báo cáo ngày, tuần, tháng; đánh dấu số liệu lệch để kế toán kiểm tra</td></tr></tbody></table></div>
+      <figure><a href="../assets/ung-dung/ai-van-hanh.webp" aria-label="Mở ảnh lớn"><img src="../assets/ung-dung/ai-van-hanh.webp" alt="Ba việc trợ lý AI phòng vận hành làm, bước cuối chờ người duyệt" width="1200" height="675" loading="lazy" /></a><figcaption>Trợ lý phòng vận hành: đề xuất nhập hàng luôn chờ người duyệt. Bản dùng thử trên website.</figcaption></figure>
+      <h2 id="mot-viec-di-qua-he-thong-nhu-the-nao">Một việc đi qua hệ thống như thế nào</h2>
+      <ol class="buoc"><li><strong>Nhận việc</strong><p>Trợ lý chạy theo lịch hoặc theo yêu cầu, lấy số liệu từ nguồn đã thống nhất.</p></li><li><strong>Chuẩn bị</strong><p>Kết quả được trình theo một mẫu chung: đã làm gì, số liệu ở đâu, rủi ro gì, cần duyệt gì.</p></li><li><strong>Người duyệt</strong><p>Người phụ trách đồng ý, sửa hoặc trả lại. Việc ra bên ngoài như đăng bài hay đổi giá chỉ thực hiện khi đã có lệnh cho phép.</p></li><li><strong>Ghi nhận</strong><p>Kết quả được lưu để đối chiếu và để lần sau làm tốt hơn.</p></li></ol>
+      <figure><a href="../assets/ung-dung/bao-cao-duyet.webp" aria-label="Mở ảnh lớn"><img src="../assets/ung-dung/bao-cao-duyet.webp" alt="Phiếu khuyến mại chờ giám đốc duyệt" width="1200" height="675" loading="lazy" /></a><figcaption>Phiếu đề xuất chờ duyệt trong ứng dụng Báo cáo và quản trị. Dữ liệu mẫu.</figcaption></figure>
       <blockquote>AI làm nhanh phần lặp lại. Trách nhiệm vẫn thuộc về con người.</blockquote>
-      <h2>Bài học khi triển khai</h2>
-      <p>Viết quy trình trước, giao AI sau. Việc chưa có quy trình rõ thì AI cũng làm lộn xộn.</p>
-      <p>Thống nhất một bộ chỉ số. Hai phòng tính doanh số theo hai cách thì trợ lý nào cũng trả lời khác nhau.</p>
-      <p>Bắt đầu từ một việc nhỏ, lặp lại mỗi ngày và dễ kiểm tra. Báo cáo buổi sáng là điểm khởi đầu tốt.</p>
+      <h2 id="bon-bai-hoc-khi-trien-khai">Bốn bài học khi triển khai</h2>
+      <h3>Viết quy trình trước, giao AI sau</h3>
+      <p>Việc chưa có quy trình rõ thì giao cho AI chỉ làm sự lộn xộn diễn ra nhanh hơn. Chúng tôi viết quy trình thành văn bản, có đầu vào, đầu ra và người chịu trách nhiệm.</p>
+      <h3>Thống nhất một bộ chỉ số</h3>
+      <p>Nếu hai phòng tính doanh số theo hai cách, trợ lý của họ sẽ đưa ra hai câu trả lời khác nhau. Định nghĩa chỉ số phải được chốt trước và chỉ một phòng giữ quyền sửa.</p>
+      <h3>Giới hạn quyền ngay từ đầu</h3>
+      <p>Mỗi trợ lý phụ trách phần việc của phòng mình. Chi tiền, đổi giá và gửi thông tin ra ngoài luôn cần người duyệt.</p>
+      <h3>Bắt đầu từ một việc nhỏ</h3>
+      <p>Báo cáo buổi sáng là điểm khởi đầu tốt: lặp lại mỗi ngày, dễ đối chiếu, sai thì sửa được. Khi đội đã tin kết quả, mới mở rộng sang việc khác.</p>
+      <h2 id="lo-trinh-goi-y-cho-doanh-nghiep">Lộ trình gợi ý cho doanh nghiệp</h2>
+      <ol class="buoc"><li><strong>Liệt kê</strong><p>Ghi lại những việc lặp lại mỗi ngày của từng phòng và thời gian đang tốn.</p></li><li><strong>Chọn một việc</strong><p>Ưu tiên việc tốn thời gian, có dữ liệu sẵn và dễ kiểm tra đúng sai.</p></li><li><strong>Chạy song song</strong><p>Để AI và người cùng làm trong vài tuần, so kết quả mỗi ngày.</p></li><li><strong>Mở rộng</strong><p>Chỉ giao hẳn khi kết quả ổn định, rồi chuyển sang việc tiếp theo.</p></li></ol>
+      <h2 id="cau-hoi-thuong-gap">Câu hỏi thường gặp</h2><div class="hoidap"><details><summary>AI có thay thế nhân viên không?</summary><p>Mục tiêu của chúng tôi là giảm việc lặp lại để nhân viên có thời gian cho khách hàng và chuyên môn. Các quyết định quan trọng vẫn do con người đưa ra.</p></details><details><summary>Dữ liệu kinh doanh có an toàn không?</summary><p>Doanh nghiệp nên phân quyền theo vai trò, chỉ đưa cho trợ lý dữ liệu cần cho công việc và không để dữ liệu nhạy cảm ở nơi công khai.</p></details><details><summary>Chưa có dữ liệu chuẩn thì bắt đầu thế nào?</summary><p>Bắt đầu bằng việc thống nhất mã sản phẩm và cách tính doanh số. Hai việc này mang lại lợi ích ngay cả khi chưa dùng AI.</p></details></div>
     </article>
     <section class="mt-12 bg-brand text-white p-7 sm:p-9 rounded-2xl">
       <h2 class="display text-2xl">Tự tay dùng thử Trợ lý AI theo phòng ban</h2>
@@ -74,7 +102,7 @@
     </section>
     <section class="mt-14">
       <div class="flex flex-wrap items-end justify-between gap-3"><h2 class="display text-2xl text-navy">Bài viết khác</h2><a href="./" class="font-bold text-brand underline underline-offset-4">Xem tất cả bài viết</a></div>
-      <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"><a class="bai" href="c-cut-dung-video-tren-dien-thoai.html"><img src="../assets/ung-dung/bia-c-cut.jpg" alt="" width="1200" height="675" loading="lazy" /><div><small>Ứng dụng</small><h3>C-Cut: nhân viên cửa hàng tự dựng video ngay trên điện thoại</h3><p>Clip quay thô 37,7 giây còn 29,7 giây sau khi C-Cut bỏ đoạn thừa. Xem công cụ dựng video do Đại Bách Lâm tự phát triển.</p></div></a><a class="bai" href="robot-ghim-live.html"><img src="../assets/ung-dung/bia-robot.jpg" alt="" width="1200" height="675" loading="lazy" /><div><small>Ứng dụng</small><h3>Robot ghim LIVE: khách vừa hỏi, sản phẩm đã hiện trên màn hình</h3><p>Tiện ích đọc bình luận và nghe host nói trong phiên LIVE TikTok để ghim đúng sản phẩm. Đại Bách Lâm đang thử nghiệm tại phòng LIVE của mình.</p></div></a><a class="bai" href="quan-ly-live-tiktok-shop.html"><img src="../assets/ung-dung/bia-live.jpg" alt="" width="1200" height="675" loading="lazy" /><div><small>Ứng dụng</small><h3>Xếp ca LIVE không còn trùng người: cách đội TikTok Shop làm việc</h3><p>Lịch ca, kết quả từng phiên và đánh giá host nằm chung một ứng dụng. Trùng giờ hay thiếu người là báo ngay khi xếp lịch.</p></div></a></div>
+      <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"><a class="bai" href="c-cut-dung-video-tren-dien-thoai.html"><img src="../assets/ung-dung/bia-c-cut.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="../assets/ung-dung/logo-c-cut.png" alt="" width="36" height="36" loading="lazy" /><small>C-Cut</small><h3>C-Cut: đưa việc dựng video về tay người hiểu sản phẩm nhất</h3><p>Cắt đoạn thừa, chèn cảnh phụ, làm phụ đề và ảnh bìa ngay trên điện thoại với công cụ do Đại Bách Lâm phát triển.</p></div></a><a class="bai" href="robot-ghim-live.html"><img src="../assets/ung-dung/bia-robot.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="../assets/ung-dung/logo-robot.png" alt="" width="36" height="36" loading="lazy" /><small>Robot ghim LIVE</small><h3>Robot ghim LIVE: hiểu câu hỏi của khách, ghim đúng sản phẩm</h3><p>Cách robot đọc bình luận, nghe giọng người dẫn và gợi ý mẫu thay thế trong phiên LIVE TikTok, kèm giao diện thật và những giới hạn cần biết.</p></div></a><a class="bai" href="quan-ly-live-tiktok-shop.html"><img src="../assets/ung-dung/bia-live.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="../assets/ung-dung/logo-live.svg" alt="" width="36" height="36" loading="lazy" /><small>Quản lý LIVE</small><h3>Quản lý LIVE nhiều kênh: từ lịch ca đến doanh số thực tế</h3><p>Phát hiện lỗi ngay khi xếp lịch, đo kết quả sau huỷ và hoàn, phân quyền rõ cho từng vai trò.</p></div></a></div>
     </section>
   </main>
   <footer class="bg-navy text-slate-300 text-sm py-8 px-4 text-center leading-relaxed">
