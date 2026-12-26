@@ -10,11 +10,23 @@ MENU = [('trang-chu', 'Trang chủ'), ('giai-phap', 'Giải pháp'), ('cong-nghe
         ('ve-chung-toi', 'Về chúng tôi'), ('he-sinh-thai', 'Hệ sinh thái'), ('tin-tuc', 'Tin tức'), ('tuyen-dung', 'Tuyển dụng')]
 
 BAI = [
+    dict(slug='thong-bao-nghi-tet-duong-lich-2027', ngay='2026-12-26', nhom='Thông báo', anh='assets/thong-bao-nghi-tet-duong-lich-2027.jpg',
+         tieude='Thông báo lịch nghỉ Tết Dương lịch năm 2027',
+         mota='Đại Bách Lâm nghỉ Thứ Sáu 01/01/2027 và làm việc trở lại từ Thứ Bảy 02/01/2027.', noidung=ND.NGHI_TET),
+    dict(slug='dinh-huong-phat-trien-2027', ngay='2026-12-26', nhom='Doanh nghiệp', anh='assets/bia-2027.jpg',
+         tieude='Định hướng 2027 của Đại Bách Lâm: đi sâu vào những việc đang làm tốt',
+         mota='Bốn trọng tâm năm 2027: đồng hành với đại lý, phục vụ doanh nghiệp, ứng dụng AI vào việc thật và phát triển con người.', noidung=ND.DINH_HUONG_2027),
     dict(slug='kinh-doanh-ai-quan-ly-doanh-nghiep', ngay='2026-12-26', nhom='Ứng dụng', app='kinh-doanh-ai', tenapp='Kinh doanh AI',
          anh='../assets/ung-dung/bia-kinh-doanh.jpg',
          tieude='Kinh doanh AI: quản lý cả doanh nghiệp trên một ứng dụng',
          mota='Doanh số, dòng tiền, kho, khuyến mại, khiếu nại và kế toán về một nơi. AI phân tích, cảnh báo và chuẩn bị việc, giám đốc duyệt trên điện thoại.',
          logo='../assets/ung-dung/logo-bao-cao.svg', trangthai='Đang sử dụng', noidung=ND.KINH_DOANH),
+    dict(slug='dong-phuc-qua-tang-the-thao-doanh-nghiep', ngay='2026-12-26', nhom='Doanh nghiệp', anh='assets/bia-dong-phuc.jpg',
+         tieude='Đồng phục và quà tặng thể thao cho doanh nghiệp: chọn thế nào, đặt ra sao',
+         mota='Ba nhu cầu thường gặp, quy trình năm bước và mẹo chốt size cho phòng nhân sự, mua sắm.', noidung=ND.DONG_PHUC),
+    dict(slug='nhap-si-the-thao-chinh-hang', ngay='2026-12-26', nhom='Đại lý', anh='assets/bia-dai-ly.jpg',
+         tieude='Hợp tác đại lý với Đại Bách Lâm: nhận được gì và bắt đầu từ đâu',
+         mota='Hình thức hợp tác, bốn bước bắt đầu và những điều nên chuẩn bị trước khi nhập hàng.', noidung=ND.DAI_LY),
     dict(slug='c-cut-dung-video-tren-dien-thoai', ngay='2026-12-26', nhom='Ứng dụng', app='c-cut', tenapp='C-Cut',
          anh='../assets/ung-dung/bia-c-cut-2.jpg',
          tieude='C-Cut: đưa việc dựng video về tay người hiểu sản phẩm nhất',
@@ -95,7 +107,7 @@ def the(b, goc_tin='', goc_anh=''):
 
 
 def lienquan(b):
-    khac = [x for x in BAI if x is not b][:3]
+    khac = sorted((x for x in BAI if x is not b and x['nhom'] != 'Thông báo'), key=lambda x: x['nhom'] != b['nhom'])[:3]
     return f'''<section class="mt-14">
       <div class="flex flex-wrap items-end justify-between gap-3"><h2 class="display text-2xl text-navy">Bài viết khác</h2><a href="./" class="font-bold text-brand underline underline-offset-4">Xem tất cả bài viết</a></div>
       <div class="mt-5 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{''.join(the(x) for x in khac)}</div>
@@ -178,7 +190,8 @@ KHOI = {
 
 
 def mucluc(nd):
-    m = [x[3:] for x in nd if isinstance(x, str) and x.startswith('## ')] + ['Câu hỏi thường gặp']
+    m = [x[3:] for x in nd if isinstance(x, str) and x.startswith('## ')] + ['Câu hỏi thường gặp'] * any(x[0] == 'hoidap' for x in nd if isinstance(x, tuple))
+    if not m: return ''
     return '<nav class="mucluc" aria-label="Nội dung bài"><b>Nội dung bài</b><ol>' + ''.join(f'<li><a href="#{neo(t)}">{e(t)}</a></li>' for t in m) + '</ol></nav>'
 
 
@@ -201,11 +214,21 @@ for b in BAI:
     if b.get('video'):
         media = f'<div class="mx-auto max-w-[320px]"><video controls playsinline preload="none" poster="{b["poster"]}" width="720" height="1280" class="w-full h-auto rounded-2xl bg-navy"><source src="{b["video"]}" type="video/mp4" /></video><p class="mt-2 text-sm text-slate-600 text-center">Video 34 giây, giao diện và clip thật.</p></div>'
     else:
-        media = f'<img src="{b["anh"]}" alt="{e(b["tenapp"])}" width="1200" height="675" class="w-full h-auto rounded-2xl border border-slate-200" />'
+        media = f'<img src="{b["anh"]}" alt="{e(b.get("tenapp") or b["tieude"])}" width="1200" height="675" class="w-full h-auto rounded-2xl border border-slate-200" />'
+    dau = f'''<div class="mt-7 flex items-center gap-4"><img src="{b['logo']}" alt="Logo {e(b['tenapp'])}" width="72" height="72" class="logo-app" /><div><p class="font-bold text-lg">{e(b['tenapp'])}</p><p class="text-sm" style="color:#F0BC3F">{b['trangthai']}</p></div></div>''' if b.get('app') else ''
+    keu = f'''<section class="mt-12 bg-brand text-white p-7 sm:p-9 rounded-2xl">
+      <h2 class="display text-2xl">Tự tay dùng thử {e(b['tenapp'])}</h2>
+      <p class="mt-2 text-white/90 leading-relaxed">Mở bản dùng thử ngay trên website, hoặc kể cho chúng tôi việc doanh nghiệp bạn đang mất thời gian nhất.</p>
+      <div class="mt-5 flex flex-wrap gap-3"><a href="../#{b['app']}" class="bg-white text-brand font-bold px-6 py-3">Mở bản dùng thử</a><a href="../#hop-tac" class="border-2 border-white/60 hover:bg-white/10 font-bold px-6 py-3">Đặt lịch tư vấn</a></div>
+    </section>''' if b.get('app') else '''<section class="mt-12 bg-brand text-white p-7 sm:p-9 rounded-2xl">
+      <h2 class="display text-2xl">Trao đổi với Đại Bách Lâm</h2>
+      <p class="mt-2 text-white/90 leading-relaxed">Để lại thông tin, bộ phận kinh doanh sẽ liên hệ lại trong vòng 24 giờ làm việc.</p>
+      <div class="mt-5 flex flex-wrap gap-3"><a href="../#hop-tac" class="bg-white text-brand font-bold px-6 py-3">Gửi thông tin hợp tác</a><a href="tel:0866556514" class="border-2 border-white/60 hover:bg-white/10 font-bold px-6 py-3">Gọi 0866.556.514</a></div>
+    </section>'''
     than = f'''  <section class="bg-navy text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-10 pb-10">
       <nav class="text-sm text-slate-300" aria-label="Đường dẫn"><a href="../" class="underline underline-offset-4 hover:text-white">Trang chủ</a> / <a href="./" class="underline underline-offset-4 hover:text-white">Tin tức</a> / {b['nhom']}</nav>
-      <div class="mt-7 flex items-center gap-4"><img src="{b['logo']}" alt="Logo {e(b['tenapp'])}" width="72" height="72" class="logo-app" /><div><p class="font-bold text-lg">{e(b['tenapp'])}</p><p class="text-sm" style="color:#F0BC3F">{b['trangthai']}</p></div></div>
+      {dau}
       <h1 class="mt-6 font-extrabold text-3xl sm:text-4xl">{e(b['tieude'])}</h1>
       <p class="mt-4 text-slate-300 leading-relaxed" style="max-width:62ch">{e(b['mota'])}</p>
       <p class="mt-4 text-slate-300 text-sm">Đại Bách Lâm, {ngayvn(b['ngay'])}</p>
@@ -216,11 +239,7 @@ for b in BAI:
     <article class="prose-vn mt-8">
       {(chr(10) + '      ').join([khoi(x) for x in b['noidung'][:2]] + [mucluc(b['noidung'])] + [khoi(x) for x in b['noidung'][2:]])}
     </article>
-    <section class="mt-12 bg-brand text-white p-7 sm:p-9 rounded-2xl">
-      <h2 class="display text-2xl">Tự tay dùng thử {e(b['tenapp'])}</h2>
-      <p class="mt-2 text-white/90 leading-relaxed">Mở bản dùng thử ngay trên website, hoặc kể cho chúng tôi việc doanh nghiệp bạn đang mất thời gian nhất.</p>
-      <div class="mt-5 flex flex-wrap gap-3"><a href="../#{b['app']}" class="bg-white text-brand font-bold px-6 py-3">Mở bản dùng thử</a><a href="../#hop-tac" class="border-2 border-white/60 hover:bg-white/10 font-bold px-6 py-3">Đặt lịch tư vấn</a></div>
-    </section>
+    {keu}
     {lienquan(b)}
   </main>'''
     ghi(f"tin-tuc/{b['slug']}.html", trang(b['tieude'], b['mota'], url, anh, than, ld))
@@ -231,7 +250,7 @@ for cu, moi in [('ton-kho-lech-giua-cac-kenh', 'kinh-doanh-ai-quan-ly-doanh-nghi
 
 ghi('tin-tuc/index.html', trang('Tất cả bài viết', 'Tin tức, giới thiệu ứng dụng và kinh nghiệm bán hàng đa kênh từ Đại Bách Lâm.', WEB + 'tin-tuc/', WEB + 'assets/brand/og-image.jpg',
     f'''  <section class="bg-navy text-white"><div class="max-w-6xl mx-auto px-4 sm:px-6 py-10"><h1 class="font-extrabold text-3xl sm:text-4xl">Tất cả bài viết</h1><p class="mt-3 text-slate-300">Thành tựu, ứng dụng tự phát triển và kinh nghiệm bán hàng đa kênh.</p></div></section>
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10"><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">{''.join(the(b) for b in [BAI[-1]] + BAI[:-1])}</div></main>'''))
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10"><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">{''.join(the(b) for b in [BAI[0], BAI[-1]] + BAI[1:-1])}</div></main>'''))
 
 san = next(b for b in BAI if b.get('san'))
 p = f"tin-tuc/{san['slug']}.html"
@@ -242,7 +261,7 @@ s = re.sub(r'/\* MENU-CSS \*/.*?/\* /MENU-CSS \*/', lambda m: '/* MENU-CSS */\n'
 ghi(p, s)
 
 s = doc('index.html')
-s = thay(s, 'TIN-MOI', f'''        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{''.join(the(b, 'tin-tuc/') for b in BAI if not b.get('san'))}
+s = thay(s, 'TIN-MOI', f'''        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{''.join(the(b, 'tin-tuc/') for b in [x for x in BAI if not x.get('san')][:8])}
           <a class="bai justify-center bg-brand !border-brand" style="background:#B4000C" href="tin-tuc/"><div><h3 class="display !text-2xl" style="color:#fff">Xem tất cả bài viết →</h3><p style="color:rgba(255,255,255,.88)">Thành tựu, ứng dụng và kinh nghiệm bán hàng đa kênh.</p></div></a></div>''')
 s = re.sub(r'/\* MENU-CSS \*/.*?/\* /MENU-CSS \*/', lambda m: '/* MENU-CSS */\n' + NAV_CSS + '\n    /* /MENU-CSS */', s, flags=re.S)
 ghi('index.html', s)
