@@ -10,6 +10,11 @@ MENU = [('trang-chu', 'Trang chủ'), ('giai-phap', 'Giải pháp'), ('cong-nghe
         ('ve-chung-toi', 'Về chúng tôi'), ('he-sinh-thai', 'Hệ sinh thái'), ('tin-tuc', 'Tin tức'), ('tuyen-dung', 'Tuyển dụng')]
 
 BAI = [
+    dict(slug='kinh-doanh-ai-quan-ly-doanh-nghiep', ngay='2026-12-26', nhom='Ứng dụng', app='kinh-doanh-ai', tenapp='Kinh doanh AI',
+         anh='../assets/ung-dung/bia-kinh-doanh.jpg',
+         tieude='Kinh doanh AI: quản lý cả doanh nghiệp trên một ứng dụng',
+         mota='Doanh số, dòng tiền, kho, khuyến mại, khiếu nại và kế toán về một nơi. AI phân tích, cảnh báo và chuẩn bị việc, giám đốc duyệt trên điện thoại.',
+         logo='../assets/ung-dung/logo-bao-cao.svg', trangthai='Đang sử dụng', noidung=ND.KINH_DOANH),
     dict(slug='c-cut-dung-video-tren-dien-thoai', ngay='2026-12-26', nhom='Ứng dụng', app='c-cut', tenapp='C-Cut',
          anh='../assets/ung-dung/bia-c-cut-2.jpg',
          tieude='C-Cut: đưa việc dựng video về tay người hiểu sản phẩm nhất',
@@ -26,11 +31,6 @@ BAI = [
          tieude='Quản lý LIVE nhiều kênh: từ lịch ca đến doanh số thực tế',
          mota='Phát hiện lỗi ngay khi xếp lịch, đo kết quả sau huỷ và hoàn, phân quyền rõ cho từng vai trò.',
          logo='../assets/ung-dung/logo-live.svg', trangthai='Đang sử dụng', noidung=ND.LIVE),
-    dict(slug='ton-kho-lech-giua-cac-kenh', ngay='2026-12-26', nhom='Đại lý', app='ton-kho', tenapp='Đồng bộ tồn kho',
-         anh='../assets/ung-dung/bia-ton-kho-2.jpg',
-         tieude='Tồn kho lệch giữa các kênh: nguyên nhân và cách xử lý',
-         mota='Ba nguyên tắc nền tảng, các quy tắc an toàn khi tự động hoá và cách tự kiểm tra trong một buổi.',
-         logo='../assets/ung-dung/logo-ton-kho.svg', trangthai='Đang sử dụng', noidung=ND.TON),
     dict(slug='tro-ly-ai-theo-phong-ban', ngay='2026-12-26', nhom='Ứng dụng', app='tro-ly-ai', tenapp='Trợ lý AI theo phòng ban',
          anh='../assets/ung-dung/bia-ai-2.jpg',
          tieude='Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào con người giữ',
@@ -224,6 +224,10 @@ for b in BAI:
     {lienquan(b)}
   </main>'''
     ghi(f"tin-tuc/{b['slug']}.html", trang(b['tieude'], b['mota'], url, anh, than, ld))
+
+# Đường dẫn bài cũ, chuyển sang bài mới
+for cu, moi in [('ton-kho-lech-giua-cac-kenh', 'kinh-doanh-ai-quan-ly-doanh-nghiep.html#kho-ton-dung-tung-size-dong-bo-moi-kenh')]:
+    ghi(f'tin-tuc/{cu}.html', f'<!DOCTYPE html>\n<html lang="vi"><head><meta charset="UTF-8" /><title>Đã chuyển bài viết | Đại Bách Lâm</title><meta name="robots" content="noindex" /><link rel="canonical" href="{WEB}tin-tuc/{moi.split("#")[0]}" /><meta http-equiv="refresh" content="0; url={moi}" /></head><body><p>Bài viết đã chuyển sang <a href="{moi}">bài giới thiệu Kinh doanh AI</a>.</p></body></html>\n')
 
 ghi('tin-tuc/index.html', trang('Tất cả bài viết', 'Tin tức, giới thiệu ứng dụng và kinh nghiệm bán hàng đa kênh từ Đại Bách Lâm.', WEB + 'tin-tuc/', WEB + 'assets/brand/og-image.jpg',
     f'''  <section class="bg-navy text-white"><div class="max-w-6xl mx-auto px-4 sm:px-6 py-10"><h1 class="font-extrabold text-3xl sm:text-4xl">Tất cả bài viết</h1><p class="mt-3 text-slate-300">Thành tựu, ứng dụng tự phát triển và kinh nghiệm bán hàng đa kênh.</p></div></section>

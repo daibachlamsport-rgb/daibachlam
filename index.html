@@ -24,7 +24,7 @@
 
   <script>
     /* Tab nào chứa mục nào: đặt trước khi vẽ trang để không bị nháy */
-    window.DBL_VIEWS = { 'hanh-trinh': 've-chung-toi', 'doi-tac': 'he-sinh-thai', 'tu-van-ai': 'cong-nghe-ai', 'lien-he': 'hop-tac', 'showroom': 'he-sinh-thai',
+    window.DBL_VIEWS = { 'kinh-doanh-ai': 'ung-dung', 'hanh-trinh': 've-chung-toi', 'doi-tac': 'he-sinh-thai', 'tu-van-ai': 'cong-nghe-ai', 'lien-he': 'hop-tac', 'showroom': 'he-sinh-thai',
       'c-cut': 'ung-dung', 'robot-ghim-live': 'ung-dung', 'quan-ly-live': 'ung-dung', 'ton-kho': 'ung-dung', 'bao-cao': 'ung-dung', 'tro-ly-ai': 'ung-dung' };
     (function () {
       var tabs = 'trang-chu giai-phap cong-nghe-ai ung-dung ve-chung-toi he-sinh-thai tin-tuc tuyen-dung hop-tac'.split(' ');
@@ -362,11 +362,11 @@
             <h3>Giải pháp cho đối tác</h3><p>Nguồn hàng cho chuỗi bán lẻ, cửa hàng đa kênh; quà tặng, đồng phục và tài trợ cho doanh nghiệp.</p>
           </a>
           <a href="#ung-dung" class="sm:col-span-2 lg:row-span-2 !justify-start bg-navy">
-            <h3>Ứng dụng tự phát triển</h3><p class="max-w-md">Sáu công cụ đội ngũ Đại Bách Lâm tự xây và dùng hằng ngày. Bấm vào để tự tay dùng thử.</p>
+            <h3>Ứng dụng tự phát triển</h3><p class="max-w-md">Năm ứng dụng đội ngũ Đại Bách Lâm tự xây và dùng hằng ngày. Bấm vào để tự tay dùng thử.</p>
             <ul class="flex-1 mt-6 grid sm:grid-cols-2 gap-x-6 text-lg xl:text-xl font-semibold">
-              <li class="py-3 border-t border-white/20 flex items-center">Báo cáo và quản trị</li><li class="py-3 border-t border-white/20 flex items-center">Quản lý LIVE, TikTok Shop</li>
+              <li class="py-3 border-t border-white/20 flex items-center">Kinh doanh AI, quản lý doanh nghiệp</li><li class="py-3 border-t border-white/20 flex items-center">Quản lý LIVE, TikTok Shop</li>
               <li class="py-3 border-t border-white/20 flex items-center">C-Cut, dựng video</li><li class="py-3 border-t border-white/20 flex items-center">Robot ghim LIVE</li>
-              <li class="py-3 border-t border-white/20 flex items-center">Đồng bộ tồn kho</li><li class="py-3 border-t border-white/20 flex items-center">Trợ lý AI theo phòng ban</li>
+              <li class="py-3 border-t border-white/20 flex items-center">Trợ lý AI theo phòng ban</li>
             </ul>
           </a>
           <a href="#he-sinh-thai"><img src="assets/showroom-lining-dong-anh-giay.jpg" alt="" loading="lazy" style="object-position:80% 50%" /><h3>Hệ sinh thái</h3><p>Thương hiệu, showroom, website và khách hàng.</p></a>
@@ -627,15 +627,41 @@
         <p class="mt-4 text-lg text-white/80 max-w-2xl leading-relaxed">Mỗi công cụ ra đời từ một việc khó ở cửa hàng và phiên LIVE của chính Đại Bách Lâm, dùng thật rồi mới giới thiệu cho đối tác.</p>
         <div class="mt-9 grid lg:grid-cols-[270px_1fr] gap-6 lg:gap-10 items-start">
           <div role="tablist" aria-label="Danh sách ứng dụng" id="app-tabs" class="tabs flex lg:flex-col overflow-x-auto min-w-0">
-            <button type="button" role="tab" id="app-t0" aria-controls="app-p0" aria-selected="true" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-c-cut.png" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">C-Cut</b><small>Dựng video trên điện thoại</small></span></button>
-            <button type="button" role="tab" id="app-t1" aria-controls="app-p1" aria-selected="false" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-robot.png" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">Robot ghim LIVE</b><small>Đọc bình luận, nghe host nói</small></span></button>
-            <button type="button" role="tab" id="app-t2" aria-controls="app-p2" aria-selected="false" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-live.svg" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">Quản lý LIVE, TikTok Shop</b><small>Lịch ca, host, hiệu quả</small></span></button>
-            <button type="button" role="tab" id="app-t3" aria-controls="app-p3" aria-selected="false" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-ton-kho.svg" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">Đồng bộ tồn kho</b><small>Website, sàn và showroom</small></span></button>
-            <button type="button" role="tab" id="app-t4" aria-controls="app-p4" aria-selected="false" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-bao-cao.svg" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">Báo cáo và quản trị</b><small>Điều hành hằng ngày</small></span></button>
-            <button type="button" role="tab" id="app-t5" aria-controls="app-p5" aria-selected="false" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-ai.svg" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">Trợ lý AI theo phòng ban</b><small>AI hỗ trợ từng bộ phận</small></span></button>
+            <button type="button" role="tab" id="app-t0" aria-controls="app-p0" aria-selected="true" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-bao-cao.svg" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">Kinh doanh AI</b><small>Quản lý doanh nghiệp</small></span></button>
+            <button type="button" role="tab" id="app-t1" aria-controls="app-p1" aria-selected="false" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-c-cut.png" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">C-Cut</b><small>Dựng video trên điện thoại</small></span></button>
+            <button type="button" role="tab" id="app-t2" aria-controls="app-p2" aria-selected="false" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-robot.png" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">Robot ghim LIVE</b><small>Đọc bình luận, nghe host nói</small></span></button>
+            <button type="button" role="tab" id="app-t3" aria-controls="app-p3" aria-selected="false" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-live.svg" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">Quản lý LIVE, TikTok Shop</b><small>Lịch ca, host, hiệu quả</small></span></button>
+            <button type="button" role="tab" id="app-t4" aria-controls="app-p4" aria-selected="false" class="app-tab shrink-0 lg:w-full"><img src="assets/ung-dung/logo-ai.svg" alt="" width="44" height="44" /><span><b class="text-[1.02rem]">Trợ lý AI theo phòng ban</b><small>AI hỗ trợ từng bộ phận</small></span></button>
           </div>
           <div class="lg:min-h-[560px] min-w-0">
-            <div role="tabpanel" id="app-p0" aria-labelledby="app-t0" class="app-panel on grid lg:grid-cols-[1fr_290px] gap-8 items-start mb-10 lg:mb-0">
+            <div role="tabpanel" id="app-p0" aria-labelledby="app-t0" class="app-panel on grid md:grid-cols-2 gap-8 items-start mb-10 lg:mb-0">
+              <div>
+                <img class="app-lg" src="assets/ung-dung/logo-bao-cao.svg" alt="" width="56" height="56" /><span class="pill ok">Đang sử dụng</span>
+                <h3 class="display mt-3 text-2xl sm:text-3xl leading-snug">Kinh doanh AI: quản lý cả doanh nghiệp trên một ứng dụng</h3>
+                <p class="mt-3 text-white/80 leading-relaxed">Doanh số, dòng tiền, kho, khuyến mại, khiếu nại và kế toán nằm chung một chỗ. AI chỉ ra điểm sáng, điểm nghẽn và dự báo cuối tháng. Giám đốc duyệt việc ngay trên điện thoại.</p>
+                <ul class="mt-5 space-y-2.5"><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>AI phân tích số liệu và cảnh báo mỗi ngày</span></li><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Trợ lý AI nhận việc, chờ người duyệt rồi mới làm</span></li><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Tồn hai kho theo từng size, đồng bộ lên các kênh</span></li><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Phiếu khuyến mại, khiếu nại: đề xuất, duyệt, theo dõi</span></li><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Phân quyền tới từng người, kiểm tra trên máy chủ</span></li></ul><a href="tin-tuc/kinh-doanh-ai-quan-ly-doanh-nghiep.html" class="inline-block mt-6 font-bold underline underline-offset-4 decoration-2" style="color:var(--gold)">Đọc bài giới thiệu</a>
+              </div>
+              <figure class="min-w-0"><a href="assets/ung-dung/kd-tong-quan.webp" aria-label="Mở ảnh lớn"><img src="assets/ung-dung/kd-tong-quan.webp" alt="Màn hình Tổng quan của ứng dụng Kinh doanh AI với chỉ tiêu, biểu đồ năm và phần AI phân tích" width="1400" height="690" class="w-full h-auto rounded-lg" /></a><figcaption class="mt-2.5 text-sm text-white/60">Dựng lại theo giao diện ứng dụng, dữ liệu mẫu.</figcaption></figure>
+              <figure class="min-w-0"><p class="try">Bạn là giám đốc, có một phiếu đang chờ</p><div class="screen"><div class="screen-bar"><span>Phiếu chờ duyệt</span></div>
+                <div class="p-4">
+                  <div id="bc-push" class="bc-push" aria-live="polite"></div>
+                  <div id="bc-phieu"></div>
+                  <b class="block mt-4 mb-1">Kênh bán hôm nay</b>
+                  <div class="bc-hang"><span>Showroom</span><div class="bar"><i style="width:62%"></i></div><span class="pill ok">Đã chốt</span></div>
+                  <div class="bc-hang"><span>TikTok Shop</span><div class="bar"><i style="width:88%"></i></div><span class="pill ok">Đã chốt</span></div>
+                  <div class="bc-hang"><span>Shopee</span><div class="bar"><i style="width:54%"></i></div><span class="pill ok">Đã chốt</span></div>
+                </div>
+              </div><figcaption class="mt-2.5 text-sm text-white/60">Bản dùng thử với dữ liệu mẫu.</figcaption></figure>
+              <figure class="min-w-0"><p class="try">Bán thử một đôi, nhìn các kênh còn lại</p><div class="screen"><div class="screen-bar"><span>Vận hành và kho, tính năng đồng bộ tồn</span></div>
+                <div class="p-4">
+                  <div class="flex items-center justify-between gap-3"><b class="text-base">Giày cầu lông, mẫu A</b><button type="button" id="tk-lai" class="chip">Nhập lại hàng</button></div>
+                  <div id="tk-size" class="tk-size" role="group" aria-label="Chọn size"></div>
+                  <div id="tk-kenh" class="tk-kenh"></div>
+                  <div id="tk-bao" class="dm-note" aria-live="polite"></div>
+                </div>
+              </div><figcaption class="mt-2.5 text-sm text-white/60">Mô phỏng cách nhiều kênh dùng chung một nguồn tồn kho, dữ liệu mẫu.</figcaption></figure>
+            </div>
+            <div role="tabpanel" id="app-p1" aria-labelledby="app-t1" class="app-panel grid lg:grid-cols-[1fr_290px] gap-8 items-start mb-10 lg:mb-0">
               <div class="min-w-0">
                 <img class="app-lg" src="assets/ung-dung/logo-c-cut.png" alt="" width="56" height="56" /><span class="pill ok">Đang sử dụng</span>
                 <h3 class="display mt-3 text-2xl sm:text-3xl leading-snug">C-Cut: quay xong, dựng ngay trên điện thoại</h3>
@@ -656,7 +682,7 @@
               </div>
               <figure class="mx-auto w-full max-w-[290px]"><div class="phone"><video controls playsinline preload="none" poster="assets/ung-dung/c-cut-poster.jpg" width="720" height="1280"><source src="assets/ung-dung/c-cut-34s.mp4" type="video/mp4" /></video></div><figcaption class="mt-3 text-sm text-white/60 text-center">Video 34 giây, giao diện và clip thật. Bấm để xem có tiếng.</figcaption></figure>
             </div>
-            <div role="tabpanel" id="app-p1" aria-labelledby="app-t1" class="app-panel grid md:grid-cols-2 gap-8 items-start mb-10 lg:mb-0">
+            <div role="tabpanel" id="app-p2" aria-labelledby="app-t2" class="app-panel grid md:grid-cols-2 gap-8 items-start mb-10 lg:mb-0">
               <div>
                 <img class="app-lg" src="assets/ung-dung/logo-robot.png" alt="" width="56" height="56" /><span class="pill wait">Đang thử nghiệm</span>
                 <h3 class="display mt-3 text-2xl sm:text-3xl leading-snug">Khách vừa hỏi, sản phẩm đã được ghim</h3>
@@ -674,7 +700,7 @@
                 </div>
               </div><figcaption class="mt-2.5 text-sm text-white/60">Bản dùng thử rút gọn, giỏ hàng và giá là dữ liệu mẫu.</figcaption></figure>
             </div>
-            <div role="tabpanel" id="app-p2" aria-labelledby="app-t2" class="app-panel grid md:grid-cols-2 gap-8 items-start mb-10 lg:mb-0">
+            <div role="tabpanel" id="app-p3" aria-labelledby="app-t3" class="app-panel grid md:grid-cols-2 gap-8 items-start mb-10 lg:mb-0">
               <div>
                 <img class="app-lg" src="assets/ung-dung/logo-live.svg" alt="" width="56" height="56" /><span class="pill ok">Đang sử dụng</span>
                 <h3 class="display mt-3 text-2xl sm:text-3xl leading-snug">Xếp ca LIVE, app soát lỗi giúp</h3>
@@ -688,41 +714,7 @@
                 </div>
               </div><figcaption class="mt-2.5 text-sm text-white/60">Bản dùng thử với dữ liệu mẫu.</figcaption></figure>
             </div>
-            <div role="tabpanel" id="app-p3" aria-labelledby="app-t3" class="app-panel grid md:grid-cols-2 gap-8 items-start mb-10 lg:mb-0">
-              <div>
-                <img class="app-lg" src="assets/ung-dung/logo-ton-kho.svg" alt="" width="56" height="56" /><span class="pill ok">Đang sử dụng</span>
-                <h3 class="display mt-3 text-2xl sm:text-3xl leading-snug">Bán ở một nơi, tồn kho khớp mọi nơi</h3>
-                <p class="mt-3 text-white/80 leading-relaxed">Mọi kênh dùng chung một nguồn tồn kho, để khách không đặt phải món đã hết.</p>
-                <ul class="mt-5 space-y-2.5"><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Theo dõi tới từng mã, màu và size</span></li><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Nối tồn của nhà cung cấp với website</span></li><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Báo mẫu sắp hết để kịp nhập</span></li></ul><a href="tin-tuc/ton-kho-lech-giua-cac-kenh.html" class="inline-block mt-6 font-bold underline underline-offset-4 decoration-2" style="color:var(--gold)">Đọc bài giới thiệu</a>
-              </div>
-              <figure class="min-w-0"><p class="try">Bán thử một đôi, nhìn các kênh còn lại</p><div class="screen"><div class="screen-bar"><span>Đồng bộ tồn kho</span></div>
-                <div class="p-4">
-                  <div class="flex items-center justify-between gap-3"><b class="text-base">Giày cầu lông, mẫu A</b><button type="button" id="tk-lai" class="chip">Nhập lại hàng</button></div>
-                  <div id="tk-size" class="tk-size" role="group" aria-label="Chọn size"></div>
-                  <div id="tk-kenh" class="tk-kenh"></div>
-                  <div id="tk-bao" class="dm-note" aria-live="polite"></div>
-                </div>
-              </div><figcaption class="mt-2.5 text-sm text-white/60">Mô phỏng cách nhiều kênh dùng chung một nguồn tồn kho, dữ liệu mẫu.</figcaption></figure>
-            </div>
             <div role="tabpanel" id="app-p4" aria-labelledby="app-t4" class="app-panel grid md:grid-cols-2 gap-8 items-start mb-10 lg:mb-0">
-              <div>
-                <img class="app-lg" src="assets/ung-dung/logo-bao-cao.svg" alt="" width="56" height="56" /><span class="pill ok">Đang sử dụng</span>
-                <h3 class="display mt-3 text-2xl sm:text-3xl leading-snug">Duyệt việc ngay trên điện thoại</h3>
-                <p class="mt-3 text-white/80 leading-relaxed">Số liệu các kênh tự về mỗi sáng. Phiếu đề xuất gửi thẳng tới người duyệt, có kết quả là nhân viên nhận thông báo.</p>
-                <ul class="mt-5 space-y-2.5"><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Báo cáo tự cập nhật mỗi sáng, không chờ người tổng hợp</span></li><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Phiếu khuyến mại: đề xuất, duyệt rồi in</span></li><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Phân quyền tới từng người, kiểm tra trên máy chủ</span></li><li class="flex gap-2.5"><svg class="w-5 h-5 shrink-0 mt-0.5" style="color:var(--gold)" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span>Thông báo đẩy tới điện thoại</span></li></ul>
-              </div>
-              <figure class="min-w-0"><p class="try">Bạn là giám đốc, có một phiếu đang chờ</p><div class="screen"><div class="screen-bar"><span>Báo cáo và quản trị</span></div>
-                <div class="p-4">
-                  <div id="bc-push" class="bc-push" aria-live="polite"></div>
-                  <div id="bc-phieu"></div>
-                  <b class="block mt-4 mb-1">Kênh bán hôm nay</b>
-                  <div class="bc-hang"><span>Showroom</span><div class="bar"><i style="width:62%"></i></div><span class="pill ok">Đã chốt</span></div>
-                  <div class="bc-hang"><span>TikTok Shop</span><div class="bar"><i style="width:88%"></i></div><span class="pill ok">Đã chốt</span></div>
-                  <div class="bc-hang"><span>Shopee</span><div class="bar"><i style="width:54%"></i></div><span class="pill ok">Đã chốt</span></div>
-                </div>
-              </div><figcaption class="mt-2.5 text-sm text-white/60">Bản dùng thử với dữ liệu mẫu.</figcaption></figure>
-            </div>
-            <div role="tabpanel" id="app-p5" aria-labelledby="app-t5" class="app-panel grid md:grid-cols-2 gap-8 items-start mb-10 lg:mb-0">
               <div>
                 <img class="app-lg" src="assets/ung-dung/logo-ai.svg" alt="" width="56" height="56" /><span class="pill ok">Đang sử dụng</span>
                 <h3 class="display mt-3 text-2xl sm:text-3xl leading-snug">Mỗi phòng ban có một trợ lý AI riêng</h3>
@@ -1149,7 +1141,7 @@
           </div>
         </a>
         <!-- TIN-MOI -->
-        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"><a class="bai" href="tin-tuc/c-cut-dung-video-tren-dien-thoai.html"><img src="assets/ung-dung/bia-c-cut-2.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-c-cut.png" alt="" width="36" height="36" loading="lazy" /><small>C-Cut</small><h3>C-Cut: đưa việc dựng video về tay người hiểu sản phẩm nhất</h3><p>Cắt đoạn thừa, chèn cảnh phụ, làm phụ đề và ảnh bìa ngay trên điện thoại với công cụ do Đại Bách Lâm phát triển.</p></div></a><a class="bai" href="tin-tuc/robot-ghim-live.html"><img src="assets/ung-dung/bia-robot-2.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-robot.png" alt="" width="36" height="36" loading="lazy" /><small>Robot ghim LIVE</small><h3>Robot ghim LIVE: hiểu câu hỏi của khách, ghim đúng sản phẩm</h3><p>Cách robot đọc bình luận, nghe giọng người dẫn và gợi ý mẫu thay thế trong phiên LIVE TikTok, kèm giao diện thật và những giới hạn cần biết.</p></div></a><a class="bai" href="tin-tuc/quan-ly-live-tiktok-shop.html"><img src="assets/ung-dung/bia-live-2.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-live.svg" alt="" width="36" height="36" loading="lazy" /><small>Quản lý LIVE</small><h3>Quản lý LIVE nhiều kênh: từ lịch ca đến doanh số thực tế</h3><p>Phát hiện lỗi ngay khi xếp lịch, đo kết quả sau huỷ và hoàn, phân quyền rõ cho từng vai trò.</p></div></a><a class="bai" href="tin-tuc/ton-kho-lech-giua-cac-kenh.html"><img src="assets/ung-dung/bia-ton-kho-2.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-ton-kho.svg" alt="" width="36" height="36" loading="lazy" /><small>Đồng bộ tồn kho</small><h3>Tồn kho lệch giữa các kênh: nguyên nhân và cách xử lý</h3><p>Ba nguyên tắc nền tảng, các quy tắc an toàn khi tự động hoá và cách tự kiểm tra trong một buổi.</p></div></a><a class="bai" href="tin-tuc/tro-ly-ai-theo-phong-ban.html"><img src="assets/ung-dung/bia-ai-2.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-ai.svg" alt="" width="36" height="36" loading="lazy" /><small>Trợ lý AI theo phòng ban</small><h3>Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào con người giữ</h3><p>Ranh giới quyền hạn, bốn bài học và lộ trình triển khai từ kinh nghiệm thực tế tại Đại Bách Lâm.</p></div></a>
+        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"><a class="bai" href="tin-tuc/kinh-doanh-ai-quan-ly-doanh-nghiep.html"><img src="assets/ung-dung/bia-kinh-doanh.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-bao-cao.svg" alt="" width="36" height="36" loading="lazy" /><small>Kinh doanh AI</small><h3>Kinh doanh AI: quản lý cả doanh nghiệp trên một ứng dụng</h3><p>Doanh số, dòng tiền, kho, khuyến mại, khiếu nại và kế toán về một nơi. AI phân tích, cảnh báo và chuẩn bị việc, giám đốc duyệt trên điện thoại.</p></div></a><a class="bai" href="tin-tuc/c-cut-dung-video-tren-dien-thoai.html"><img src="assets/ung-dung/bia-c-cut-2.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-c-cut.png" alt="" width="36" height="36" loading="lazy" /><small>C-Cut</small><h3>C-Cut: đưa việc dựng video về tay người hiểu sản phẩm nhất</h3><p>Cắt đoạn thừa, chèn cảnh phụ, làm phụ đề và ảnh bìa ngay trên điện thoại với công cụ do Đại Bách Lâm phát triển.</p></div></a><a class="bai" href="tin-tuc/robot-ghim-live.html"><img src="assets/ung-dung/bia-robot-2.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-robot.png" alt="" width="36" height="36" loading="lazy" /><small>Robot ghim LIVE</small><h3>Robot ghim LIVE: hiểu câu hỏi của khách, ghim đúng sản phẩm</h3><p>Cách robot đọc bình luận, nghe giọng người dẫn và gợi ý mẫu thay thế trong phiên LIVE TikTok, kèm giao diện thật và những giới hạn cần biết.</p></div></a><a class="bai" href="tin-tuc/quan-ly-live-tiktok-shop.html"><img src="assets/ung-dung/bia-live-2.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-live.svg" alt="" width="36" height="36" loading="lazy" /><small>Quản lý LIVE</small><h3>Quản lý LIVE nhiều kênh: từ lịch ca đến doanh số thực tế</h3><p>Phát hiện lỗi ngay khi xếp lịch, đo kết quả sau huỷ và hoàn, phân quyền rõ cho từng vai trò.</p></div></a><a class="bai" href="tin-tuc/tro-ly-ai-theo-phong-ban.html"><img src="assets/ung-dung/bia-ai-2.jpg" alt="" width="1200" height="675" loading="lazy" /><div><img class="lg" src="assets/ung-dung/logo-ai.svg" alt="" width="36" height="36" loading="lazy" /><small>Trợ lý AI theo phòng ban</small><h3>Trợ lý AI theo phòng ban: việc nào giao cho AI, việc nào con người giữ</h3><p>Ranh giới quyền hạn, bốn bài học và lộ trình triển khai từ kinh nghiệm thực tế tại Đại Bách Lâm.</p></div></a>
           <a class="bai justify-center bg-brand !border-brand" style="background:#B4000C" href="tin-tuc/"><div><h3 class="display !text-2xl" style="color:#fff">Xem tất cả bài viết →</h3><p style="color:rgba(255,255,255,.88)">Thành tựu, ứng dụng và kinh nghiệm bán hàng đa kênh.</p></div></a></div>
 <!-- /TIN-MOI -->
       </div>
@@ -1490,9 +1482,9 @@
         document.getElementById('next-label').textContent = next.textContent;
         document.title = i ? `${cur.textContent} | Đại Bách Lâm` : siteTitle;
       };
-      const APP_IDS = ['c-cut', 'robot-ghim-live', 'quan-ly-live', 'ton-kho', 'bao-cao', 'tro-ly-ai'];
+      const APP_IDS = ['kinh-doanh-ai', 'c-cut', 'robot-ghim-live', 'quan-ly-live', 'tro-ly-ai'], APP_CU = { 'ton-kho': 'kinh-doanh-ai', 'bao-cao': 'kinh-doanh-ai' }, appSo = (id) => APP_IDS.indexOf(APP_CU[id] || id);
       const scrollToId = (id, behavior) => {
-        const k = APP_IDS.indexOf(id);
+        const k = appSo(id);
         if (k >= 0) document.getElementById('app-t' + k).click();
         const el = document.getElementById(k >= 0 ? 'app-tabs' : id);
         const top = id === root.dataset.v || !el ? 0 : el.getBoundingClientRect().top + window.scrollY - header.offsetHeight;
@@ -1536,7 +1528,7 @@
           if (d) { e.preventDefault(); pickApp((i + d + appTabs.length) % appTabs.length, true); }
         });
       });
-      pickApp(Math.max(0, APP_IDS.indexOf(location.hash.slice(1))));
+      pickApp(Math.max(0, appSo(location.hash.slice(1))));
 
       /* ---------- Bản dùng thử ứng dụng (dữ liệu mẫu, chạy ngay trong trang) ---------- */
       const $ = (id) => document.getElementById(id);
