@@ -24,7 +24,7 @@
 
   <script>
     /* Tab nào chứa mục nào: đặt trước khi vẽ trang để không bị nháy */
-    window.DBL_VIEWS = { 'kinh-doanh-ai': 'ung-dung', 'hanh-trinh': 've-chung-toi', 'doi-tac': 'he-sinh-thai', 'tu-van-ai': 'cong-nghe-ai', 'lien-he': 'hop-tac', 'showroom': 'he-sinh-thai',
+    window.DBL_VIEWS = { 'phap-ly': 've-chung-toi', 'kinh-doanh-ai': 'ung-dung', 'hanh-trinh': 've-chung-toi', 'doi-tac': 'he-sinh-thai', 'tu-van-ai': 'cong-nghe-ai', 'lien-he': 'hop-tac', 'showroom': 'he-sinh-thai',
       'c-cut': 'ung-dung', 'robot-ghim-live': 'ung-dung', 'quan-ly-live': 'ung-dung', 'ton-kho': 'ung-dung', 'bao-cao': 'ung-dung', 'tro-ly-ai': 'ung-dung' };
     (function () {
       var tabs = 'trang-chu giai-phap cong-nghe-ai ung-dung ve-chung-toi he-sinh-thai tin-tuc tuyen-dung hop-tac'.split(' ');
@@ -739,91 +739,37 @@
 
 
     <section id="ve-chung-toi" data-view="ve-chung-toi" class="py-12 lg:py-16 bg-paper">
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-        <!-- Image -->
-        <div class="reveal reveal-left relative">
-          <div class="relative rounded-3xl overflow-hidden shadow-card aspect-[4/5] sm:aspect-[4/3] lg:aspect-[1/1]">
-            <img src="assets/showroom-lining-dong-anh-giay.jpg" alt="Không gian trưng bày giày tại showroom Li-Ning Đông Anh" class="w-full h-full object-cover" loading="lazy" />
-            <div class="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/10 to-transparent"></div>
-            <div class="absolute bottom-5 left-5 right-5 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 p-4 text-white flex items-center gap-4">
-              <div class="grid place-items-center w-12 h-12 rounded-xl bg-brand shrink-0">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg>
-              </div>
-              <div>
-                <p class="font-bold">Vận hành thông minh bằng AI</p>
-                <p class="text-xs text-slate-200">Tồn kho · Quảng cáo · Chăm sóc khách hàng</p>
-              </div>
-            </div>
-          </div>
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy leading-tight"><span class="inline-block">Phân phối thể thao chính hãng,</span> <span class="inline-block">làm nghề từ năm 2015</span></h2>
+          <p class="mt-5 text-slate-700 text-lg leading-relaxed">Đại Bách Lâm cung ứng giày, trang phục và dụng cụ thể thao chính hãng cho chuỗi bán lẻ, doanh nghiệp, cửa hàng và người chơi thể thao trên toàn quốc.</p>
+          <p class="mt-4 text-slate-600 leading-relaxed">Chúng tôi trực tiếp vận hành showroom, website, gian hàng TikTok Shop và Shopee. Vì tự bán lẻ mỗi ngày, đội ngũ hiểu mẫu nào bán được, size nào thiếu và đối tác cần gì sau khi nhập hàng.</p>
+          <p class="mt-4 text-slate-600 leading-relaxed">Đội ngũ sáng lập làm nghề từ năm 2015. Công ty TNHH Đầu tư Thương mại Đại Bách Lâm được thành lập ngày 21/07/2026 để phục vụ đối tác với đầy đủ hợp đồng, hoá đơn và chứng từ.</p>
+          <div class="mt-7 flex flex-wrap gap-4"><a href="#hop-tac" class="btn btn-red">Trao đổi hợp tác</a><a href="#phap-ly" class="inline-flex items-center px-2 py-3 font-bold text-navy underline underline-offset-4">Xem thông tin pháp lý</a></div>
         </div>
-
-        <!-- Content -->
-        <div class="reveal reveal-right">
-          <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold text-navy leading-tight">Tầm nhìn tập đoàn – Nền tảng từ thực chiến</h2>
-          <p class="mt-5 text-slate-600 leading-relaxed">
-            Công ty TNHH Đầu tư Thương mại Đại Bách Lâm là đơn vị phân phối đa kênh hàng thể thao chính hãng, kết nối thương hiệu quốc tế với người tiêu dùng và đối tác trên toàn quốc qua showroom, website và các sàn thương mại điện tử.
-          </p>
-
-          <div class="mt-8 space-y-5">
-            <div class="lift flex gap-4 rounded-2xl bg-white border border-slate-200 p-5">
-              <div class="grid place-items-center w-12 h-12 rounded-xl bg-brand/10 text-brand shrink-0">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/></svg>
-              </div>
-              <div>
-                <h3 class="font-bold text-navy text-lg">Triết lý cốt lõi</h3>
-                <p class="mt-1 text-slate-600"><strong class="text-navy">Tư duy kinh doanh</strong> – <strong class="text-navy">Sáng tạo đột phá</strong> – <strong class="text-navy">Hợp tác cùng phát triển</strong>.</p>
-              </div>
-            </div>
-
-            <div class="lift flex gap-4 rounded-2xl bg-white border border-slate-200 p-5">
-              <div class="grid place-items-center w-12 h-12 rounded-xl bg-brand/10 text-brand shrink-0">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg>
-              </div>
-              <div>
-                <h3 class="font-bold text-navy text-lg">Định hướng tương lai</h3>
-                <p class="mt-1 text-slate-600">Trở thành tập đoàn đa ngành nghề, tiên phong ứng dụng AI để tối ưu trải nghiệm khách hàng và hiệu quả kinh doanh cho đại lý.</p>
-              </div>
-            </div>
-
-            <div class="lift flex gap-4 rounded-2xl bg-navy text-white p-5">
-              <div class="grid place-items-center w-12 h-12 rounded-xl bg-brand text-white shrink-0">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z"/></svg>
-              </div>
-              <div>
-                <h3 class="font-bold text-lg">Văn hóa lãnh đạo</h3>
-                <p class="mt-1 text-slate-300">Dưới sự dẫn dắt của <strong class="text-brand">CEO &amp; Nhà sáng lập Đào Văn Công</strong> – người truyền lửa tiên phong, xây dựng tập thể đoàn kết, vững mạnh.</p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <figure><a href="tin-tuc/dai-ly-xuat-sac-nhat-2026-li-ning.html"><img src="tin-tuc/assets/pq2026-vinh-danh-dai-ly-xuat-sac.jpg" alt="Ông Đào Văn Công cùng các đại lý nhận kỷ niệm chương trên sân khấu Gala Dinner của Li-Ning tại Phú Quốc" width="1280" height="854" class="w-full aspect-[4/3] object-cover rounded-2xl shadow-card" /></a><figcaption class="mt-3 text-sm text-slate-600">Lễ vinh danh đại lý của Li-Ning Việt Nam, Phú Quốc, tháng 12/2026.</figcaption></figure>
       </div>
 
-      <!-- CEO -->
-      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 mt-20 lg:mt-28">
-        <div class="reveal relative rounded-3xl bg-navy text-white overflow-hidden shadow-card">
-          <div class="relative grid md:grid-cols-5 items-stretch">
-            <div class="md:col-span-2 relative bg-gradient-to-b from-slate-200 to-slate-300">
-              <img src="assets/ceo-dao-van-cong.jpg" alt="Ông Đào Văn Công – CEO &amp; Nhà sáng lập Đại Bách Lâm" class="w-full h-full max-h-[520px] md:max-h-none object-cover object-top" loading="lazy" width="794" height="1058" />
-              <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy/70 to-transparent md:hidden"></div>
-            </div>
-            <div class="md:col-span-3 p-7 sm:p-10 lg:p-14 flex flex-col justify-center">
-              <svg class="mt-5 w-12 h-12 text-brand/60" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.6 6C6 7.4 4 10.3 4 14.2V18h6v-6H7.2c.2-2.2 1.4-3.7 3.4-4.6L9.6 6zm10 0C16 7.4 14 10.3 14 14.2V18h6v-6h-2.8c.2-2.2 1.4-3.7 3.4-4.6L19.6 6z"/></svg>
-              <blockquote class="mt-4 text-xl sm:text-2xl font-semibold leading-relaxed text-slate-100">
-                Chúng tôi không chỉ bán sản phẩm chính hãng – chúng tôi xây dựng một hệ sinh thái nơi đối tác cùng lớn mạnh, nơi công nghệ và con người cùng tạo ra giá trị thực.
-              </blockquote>
-              <div class="mt-8 flex items-center gap-4">
-                <span class="w-12 h-1 rounded bg-brand"></span>
-                <div>
-                  <p class="text-lg font-extrabold">Ông Đào Văn Công</p>
-                  <p class="text-sm text-slate-400">CEO &amp; Nhà sáng lập – Giám đốc Công ty TNHH Đầu tư Thương mại Đại Bách Lâm</p>
-                </div>
-              </div>
-              <div class="mt-8 grid grid-cols-3 gap-3 text-center">
-                <div class="rounded-xl bg-white/5 border border-white/10 py-3"><p class="text-2xl font-extrabold text-brand">11+</p><p class="text-xs text-slate-400 mt-0.5">Năm thực chiến</p></div>
-                <div class="rounded-xl bg-white/5 border border-white/10 py-3"><p class="text-2xl font-extrabold text-brand">2</p><p class="text-xs text-slate-400 mt-0.5">Showroom</p></div>
-                <div class="rounded-xl bg-white/5 border border-white/10 py-3"><p class="text-2xl font-extrabold text-brand">Top 3</p><p class="text-xs text-slate-400 mt-0.5">TikTok Shop</p></div>
-              </div>
-            </div>
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 mt-16 lg:mt-20">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy">Những điều có thể kiểm chứng</h2>
+        <ul class="mt-8 grid md:grid-cols-3 gap-5">
+          <li class="bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col"><img src="tin-tuc/assets/pq2026-trao-ky-niem-chuong-1.jpg" alt="" width="1280" height="854" loading="lazy" class="w-full aspect-[16/9] object-cover" style="object-position:50% 35%" /><div class="p-6 flex flex-col flex-1"><p class="display text-2xl text-brand">Năm 2026</p><h3 class="mt-1 font-bold text-navy text-lg leading-snug">Một trong hai Đại lý xuất sắc nhất</h3><p class="mt-2 text-slate-600 leading-relaxed">Ngành hàng cầu lông của Li-Ning Việt Nam, vinh danh tại Gala Dinner ở Phú Quốc.</p><a href="tin-tuc/dai-ly-xuat-sac-nhat-2026-li-ning.html" class="mt-auto pt-4 font-bold text-brand underline underline-offset-4">Xem ảnh và video buổi lễ</a></div></li>
+          <li class="bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col"><img src="assets/showroom-lining-dong-anh-giay.jpg" alt="" width="1200" height="800" loading="lazy" class="w-full aspect-[16/9] object-cover" style="object-position:70% 50%" /><div class="p-6 flex flex-col flex-1"><p class="display text-2xl text-brand">Năm 2024</p><h3 class="mt-1 font-bold text-navy text-lg leading-snug">Top 3 doanh thu trên TikTok Shop</h3><p class="mt-2 text-slate-600 leading-relaxed">Gian hàng Li-Ning Đông Anh, ngành Thể thao Dã ngoại, đồng thời là Mall đầu tiên của Li-Ning trên TikTok Shop.</p><a href="https://www.tiktok.com/@liningdonganh" target="_blank" rel="noopener" class="mt-auto pt-4 font-bold text-brand underline underline-offset-4">Xem kênh @liningdonganh</a></div></li>
+          <li class="bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col"><img src="assets/showroom-herosport.jpg" alt="" width="1200" height="676" loading="lazy" class="w-full aspect-[16/9] object-cover" style="object-position:50% 50%" /><div class="p-6 flex flex-col flex-1"><p class="display text-2xl text-brand">2 showroom</p><h3 class="mt-1 font-bold text-navy text-lg leading-snug">Có địa chỉ để đến xem hàng</h3><p class="mt-2 text-slate-600 leading-relaxed">Li-Ning Đông Anh tại 105 Cao Lỗ và HEROSPORT tại khu đô thị Nam An Khánh, Hà Nội.</p><a href="#showroom" class="mt-auto pt-4 font-bold text-brand underline underline-offset-4">Xem địa chỉ và đường đi</a></div></li>
+        </ul>
+        <h3 class="mt-12 font-bold text-navy text-xl">Doanh nghiệp đã chọn chúng tôi cho đồng phục và quà tặng</h3>
+        <ul class="mt-5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3"><li class="grid place-items-center h-20 px-4 bg-white border border-slate-200 rounded-xl"><img src="assets/logos/hoaphat.png" alt="Tập đoàn Hòa Phát" loading="lazy" class="h-8 w-auto max-w-full object-contain" /></li><li class="grid place-items-center h-20 px-4 bg-white border border-slate-200 rounded-xl"><img src="assets/logos/techcombank.png" alt="Techcombank" loading="lazy" class="h-8 w-auto max-w-full object-contain" /></li><li class="grid place-items-center h-20 px-4 bg-white border border-slate-200 rounded-xl"><img src="assets/logos/vpbank.svg" alt="VPBank" loading="lazy" class="h-8 w-auto max-w-full object-contain" /></li><li class="grid place-items-center h-20 px-4 bg-white border border-slate-200 rounded-xl"><img src="assets/logos/vietinbank.svg" alt="VietinBank" loading="lazy" class="h-8 w-auto max-w-full object-contain" /></li><li class="grid place-items-center h-20 px-4 bg-white border border-slate-200 rounded-xl"><img src="assets/logos/agribank.png" alt="Agribank" loading="lazy" class="h-8 w-auto max-w-full object-contain" /></li><li class="grid place-items-center h-20 px-4 bg-white border border-slate-200 rounded-xl"><img src="assets/logos/woori.svg" alt="Woori Bank" loading="lazy" class="h-8 w-auto max-w-full object-contain" /></li></ul>
+      </div>
+
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 mt-16 lg:mt-20">
+        <div class="rounded-2xl bg-navy text-white overflow-hidden grid md:grid-cols-5">
+          <img src="assets/ceo-dao-van-cong.jpg" alt="Ông Đào Văn Công, Giám đốc Đại Bách Lâm" class="md:col-span-2 w-full h-full max-h-[460px] md:max-h-none object-cover object-top" loading="lazy" width="794" height="1058" />
+          <div class="md:col-span-3 p-7 sm:p-10 lg:p-14 flex flex-col justify-center">
+            <h2 class="text-2xl sm:text-3xl">Ông Đào Văn Công</h2>
+            <p class="mt-1 font-semibold" style="color:var(--gold)">Nhà sáng lập, Giám đốc, người đại diện theo pháp luật</p>
+            <p class="mt-5 text-white/85 leading-relaxed">Bắt đầu từ vị trí cộng tác viên bán hàng Adidas và Li-Ning năm 2015, ông Công mở cửa hàng đầu tiên năm 2019 và đưa gian hàng Li-Ning Đông Anh vào Top 3 ngành Thể thao Dã ngoại trên TikTok Shop năm 2024. Hiện ông trực tiếp điều hành công ty và chỉ đạo phát triển các ứng dụng AI đang dùng trong vận hành.</p>
+            <blockquote class="mt-6 pl-5 border-l-4 text-lg sm:text-xl font-semibold leading-relaxed" style="text-wrap:pretty;border-color:var(--gold)">“Chúng tôi không chỉ bán sản phẩm chính hãng – chúng tôi xây dựng một hệ sinh thái nơi đối tác cùng lớn mạnh, nơi công nghệ và con người cùng tạo ra giá trị thực.”</blockquote>
+            <dl class="mt-7 grid sm:grid-cols-2 gap-5 text-[.95rem]"><div><dt class="font-bold">Triết lý</dt><dd class="mt-1 text-white/80">Tư duy kinh doanh, sáng tạo đột phá, hợp tác cùng phát triển.</dd></div><div><dt class="font-bold">Định hướng</dt><dd class="mt-1 text-white/80">Phát triển thành tập đoàn đa ngành, ứng dụng AI để đại lý kinh doanh hiệu quả hơn.</dd></div></dl>
           </div>
         </div>
       </div>
@@ -831,19 +777,33 @@
 
     <section id="hanh-trinh" data-view="ve-chung-toi" class="relative py-14 lg:py-20 bg-navy text-white overflow-hidden">
       <div class="relative max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 class="text-3xl sm:text-4xl">Hành trình 11 năm bứt phá</h2>
-        <p class="mt-3 text-white/80 max-w-2xl">Từ một cộng tác viên thực chiến đến doanh nghiệp phân phối đa kênh.</p>
+        <h2 class="text-3xl sm:text-4xl">Hành trình từ năm 2015</h2>
+        <p class="mt-3 text-white/80 max-w-2xl">Từ một cộng tác viên bán hàng đến doanh nghiệp phân phối đa kênh.</p>
         <ol class="mt-10 grid lg:grid-cols-6 border-l-2 lg:border-l-0 lg:border-t-2" style="border-color:var(--gold)">
-          <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">2015</p><h3 class="mt-1.5 font-bold text-lg leading-snug">Khởi đầu hành trình</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Cộng tác viên uy tín của Adidas, Li-Ning.</p></li>
-          <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">2019</p><h3 class="mt-1.5 font-bold text-lg leading-snug">100% chính hãng</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Khai trương store Adidas đầu tiên tại Hà Đông, Hà Nội.</p></li>
-          <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">2022</p><h3 class="mt-1.5 font-bold text-lg leading-snug">Mở rộng bán lẻ</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Store thứ hai tại Đông Anh, Hà Nội.</p></li>
+          <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">2015</p><h3 class="mt-1.5 font-bold text-lg leading-snug">Khởi đầu hành trình</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Cộng tác viên bán hàng Adidas và Li-Ning.</p></li>
+          <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">2019</p><h3 class="mt-1.5 font-bold text-lg leading-snug">Cửa hàng đầu tiên</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Khai trương cửa hàng Adidas tại Hà Đông, Hà Nội, chỉ bán hàng chính hãng.</p></li>
+          <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">2022</p><h3 class="mt-1.5 font-bold text-lg leading-snug">Mở rộng bán lẻ</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Mở cửa hàng thứ hai tại Đông Anh, Hà Nội.</p></li>
           <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">2024</p><h3 class="mt-1.5 font-bold text-lg leading-snug">Top 3 TikTok Shop</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Li-Ning Đông Anh vào Top 3 doanh thu ngành Thể thao Dã ngoại, là Mall đầu tiên của Li-Ning trên TikTok Shop.</p></li>
-          <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">7/2026</p><h3 class="mt-1.5 font-bold text-lg leading-snug">Thành lập Đại Bách Lâm</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Ra đời Công ty TNHH Đầu tư Thương mại Đại Bách Lâm, do CEO Đào Văn Công điều hành.</p></li>
+          <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">7/2026</p><h3 class="mt-1.5 font-bold text-lg leading-snug">Thành lập Đại Bách Lâm</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Công ty TNHH Đầu tư Thương mại Đại Bách Lâm được cấp đăng ký ngày 21/07/2026.</p></li>
           <li class="reveal relative pl-7 pb-8 lg:pl-0 lg:pr-6 lg:pt-7 lg:pb-0"><span class="absolute -left-[9px] top-2 lg:left-0 lg:-top-[9px] w-4 h-4 bg-brand border-2" style="border-color:var(--gold);transform:skewX(-16deg)"></span><p class="display text-3xl" style="color:var(--gold)">12/2026</p><h3 class="mt-1.5 font-bold text-lg leading-snug">Đại lý xuất sắc nhất</h3><p class="mt-1.5 text-[.95rem] text-white/80 leading-relaxed">Một trong hai Đại lý xuất sắc nhất năm ngành hàng cầu lông Li-Ning Việt Nam.</p></li>
         </ol>
       </div>
     </section>
 
+
+    <section id="phap-ly" data-view="ve-chung-toi" class="py-12 lg:py-16 bg-white">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16">
+        <div>
+          <h2 class="text-3xl font-extrabold text-navy">Khi làm việc với chúng tôi</h2>
+          <ul class="mt-7 space-y-5"><li class="flex gap-3"><svg class="w-6 h-6 text-brand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><div><h3 class="font-bold text-navy">Hàng chính hãng, đủ chứng từ</h3><p class="mt-0.5 text-slate-600 leading-relaxed">Hoá đơn và chứng từ đi kèm theo từng đơn hàng.</p></div></li><li class="flex gap-3"><svg class="w-6 h-6 text-brand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><div><h3 class="font-bold text-navy">Hợp đồng rõ ràng</h3><p class="mt-0.5 text-slate-600 leading-relaxed">Số lượng, giá, thời gian giao và trách nhiệm hai bên được ghi thành văn bản.</p></div></li><li class="flex gap-3"><svg class="w-6 h-6 text-brand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><div><h3 class="font-bold text-navy">Chính sách đại lý minh bạch</h3><p class="mt-0.5 text-slate-600 leading-relaxed">Chiết khấu theo sản lượng, thống nhất trước khi nhập hàng.</p></div></li><li class="flex gap-3"><svg class="w-6 h-6 text-brand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><div><h3 class="font-bold text-navy">Giao hàng toàn quốc</h3><p class="mt-0.5 text-slate-600 leading-relaxed">Phục vụ đơn sỉ, đồng phục, quà tặng và tài trợ giải đấu.</p></div></li><li class="flex gap-3"><svg class="w-6 h-6 text-brand shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><div><h3 class="font-bold text-navy">Có người chịu trách nhiệm</h3><p class="mt-0.5 text-slate-600 leading-relaxed">Liên hệ trực tiếp qua hotline 0866.556.514 hoặc 0971.415.565.</p></div></li></ul>
+        </div>
+        <div>
+          <h2 class="text-3xl font-extrabold text-navy">Thông tin pháp lý</h2>
+          <dl class="mt-7 border-b border-slate-200"><div class="py-3.5 border-t border-slate-200 sm:grid sm:grid-cols-[11rem_1fr] gap-4"><dt class="font-semibold text-navy">Tên công ty</dt><dd class="text-slate-700">Công ty TNHH Đầu tư Thương mại Đại Bách Lâm</dd></div><div class="py-3.5 border-t border-slate-200 sm:grid sm:grid-cols-[11rem_1fr] gap-4"><dt class="font-semibold text-navy">Mã số doanh nghiệp</dt><dd class="text-slate-700"><strong>0111577716</strong>, cấp lần đầu ngày 21/07/2026 tại Sở Tài chính TP. Hà Nội</dd></div><div class="py-3.5 border-t border-slate-200 sm:grid sm:grid-cols-[11rem_1fr] gap-4"><dt class="font-semibold text-navy">Người đại diện</dt><dd class="text-slate-700">Ông Đào Văn Công, Giám đốc</dd></div><div class="py-3.5 border-t border-slate-200 sm:grid sm:grid-cols-[11rem_1fr] gap-4"><dt class="font-semibold text-navy">Trụ sở chính</dt><dd class="text-slate-700">SH89 (TT152.09), Khu đô thị Nam An Khánh, Xã An Khánh, TP. Hà Nội</dd></div><div class="py-3.5 border-t border-slate-200 sm:grid sm:grid-cols-[11rem_1fr] gap-4"><dt class="font-semibold text-navy">Email</dt><dd class="text-slate-700"><a href="mailto:daibachlam.sport@gmail.com" class="underline underline-offset-4">daibachlam.sport@gmail.com</a></dd></div></dl>
+          <p class="mt-5 text-slate-600">Anh chị có thể nhập mã số trên vào <a href="https://tracuunnt.gdt.gov.vn/tcnnt/mstdn.jsp" target="_blank" rel="noopener" class="font-bold text-brand underline underline-offset-4">trang tra cứu của cơ quan Thuế</a> để đối chiếu.</p>
+        </div>
+      </div>
+    </section>
 
     <section id="he-sinh-thai" data-view="he-sinh-thai" class="py-12 lg:py-16 bg-paper">
       <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
